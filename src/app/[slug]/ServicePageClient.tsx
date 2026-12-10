@@ -379,6 +379,56 @@ export default function ServicePageClient() {
         <li><strong>Komşu İlçelerden Gelen Nakliyecilere Destek:</strong> Gürsu'ya şehir dışından yük getiren nakliye firmalarına 25 dakikada operatörlü mobil asansör temini.</li>
       </ul>
       <p>Net fiyat almak için WhatsApp'tan bina cephesi ve kat bilginizi paylaşabilirsiniz. İlgili sayfalar: <a href="/gursu-kiralik-asansor" class="text-primary font-semibold hover:underline">Gürsu kiralık asansör</a> ve <a href="/gursu-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Gürsu evden eve nakliyat</a>.</p>`;
+  } else if (district.slug === "bursa-merkez" && service.slug === "kiralik-asansor-fiyatlari") {
+    htmlContent = `<p><strong>2026 Bursa kiralık asansör fiyatları</strong>, <strong>mobil asansör kiralama fiyatları</strong> ve <strong>eşya taşıma asansörü kiralama fiyatları</strong>; kurulum yapılacak kat yüksekliğine (2. kattan 15. kata kadar), çalışma süresine (tek parça, saatlik, yarım gün veya tam gün), hizmet verilen ilçeye (Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu, Gemlik) ve taşınacak yükün niteliğine göre şeffaf şekilde belirlenir. <strong>Sertifikalı operatör, makine kurulumu ve yakıt kiralama ücretine dahildir;</strong> iş bitiminde sürpriz ek maliyet çıkarılmaz.</p>
+      <h2>2026 Bursa Mobil &amp; Eşya Taşıma Asansörü Kiralama Modelleri</h2>
+      <div class="my-6 overflow-x-auto rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-navy-light">
+        <table class="w-full text-left text-xs sm:text-sm my-0">
+          <thead class="bg-slate-100 dark:bg-navy text-slate-800 dark:text-slate-200 font-bold">
+            <tr>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Kiralama Modeli</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Kat &amp; Erişim</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Kullanım Alanı</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Ücrete Dahil Olanlar</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 dark:divide-white/10">
+            <tr>
+              <td class="p-3 font-semibold">Tek Parça / Kısa Süreli</td>
+              <td class="p-3">2. – 15. Kat</td>
+              <td class="p-3">Buzdolabı, L koltuk, piyano, cam balkon, çelik kapı</td>
+              <td class="p-3">Operatör + 25 Dk Kurulum</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold">Saatlik Asansör Kiralama</td>
+              <td class="p-3">2. – 15. Kat (45-50m)</td>
+              <td class="p-3">1+1 / 2+1 / 3+1 ev taşıma, nakliyecilere destek</td>
+              <td class="p-3">Operatör + Kurulum + Yakıt</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold">Yarım Gün / Tam Gün (B2B)</td>
+              <td class="p-3">2. – 15. Kat (400 kg)</td>
+              <td class="p-3">İnşaat malzemesi, alçıpan, parke, seramik, moloz indirme</td>
+              <td class="p-3">Tam Gün Operatör + Kesintisiz Çalışma</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold">Komple Asansörlü Nakliyat</td>
+              <td class="p-3">Tüm Katlar</td>
+              <td class="p-3">Ambalajlı, marangozlu, kamyon + ekip dahil anahtar teslim ev taşıma</td>
+              <td class="p-3">Asansör + Kamyon + Ekip + Marangoz</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>Bursa Taşıma Asansörü Kiralama Fiyatını Belirleyen 4 Temel Kriter</h2>
+      <ul>
+        <li><strong>Kat Yüksekliği (2–6. Kat vs. 12–15. Kat):</strong> 2 ile 7. kat arasındaki standart kurulumlar ile 10–15. kat (45-50 metre) yüksek erişimli teleskopik araçlarımız farklı bom konfigürasyonu gerektirir.</li>
+        <li><strong>Çalışma Süresi ve Yük Tipi:</strong> Kendi nakliye aracını ayarlayan bireyler veya şehir dışından Bursa'ya gelen nakliye firmaları için saatlik tarife uygulanır; inşaat ve tadilat ustalarına tam gün avantajlı kurumsal tarife sunulur.</li>
+        <li><strong>İlçe ve Bina Cephe Uygunluğu:</strong> WhatsApp üzerinden bina cephesi ve sokak fotoğrafını paylaştığınızda operatörümüz ağaç, tel veya bahçe mesafesini 5 dakikada ücretsiz değerlendirip net fiyat iletir.</li>
+        <li><strong>Sadece Asansör vs. Komple Evden Eve Nakliyat:</strong> Yalnızca operatörlü dış cephe asansörü kiralamak en ekonomik seçenektir. Kamyon, taşıma ekibi ve marangoz da gerekiyorsa <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfamızdan komple teklif alabilirsiniz.</li>
+      </ul>
+      <h2>6 Öncelikli İlçemiz İçin Güncel Kiralık Asansör Fiyat Sayfaları</h2>
+      <p>Bulunduğunuz ilçeye özel fiyatlandırma ve kurulum detaylarını inceleyin: <a href="/nilufer-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör fiyatları</a>, <a href="/mudanya-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Mudanya kiralık asansör fiyatları</a>, <a href="/osmangazi-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Osmangazi kiralık asansör fiyatları</a>, <a href="/yildirim-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör fiyatları</a>, <a href="/gursu-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gürsu kiralık asansör fiyatları</a> ve <a href="/gemlik-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gemlik kiralık asansör fiyatları</a>.</p>`;
   } else if (hasDistrictSearchContent && service.slug === "evden-eve-nakliyat") {
     htmlContent = `<p>${district.name} evden eve nakliyat talebinizde taşınacak eşya miktarı, iki adres arasındaki mesafe, katlar ve bina erişimi değerlendirilir. Evden eve taşıma için süre bazlı asansör kiralaması yerine, taşınmanın kapsamına göre ayrıca fiyat teklifi hazırlanır. Ücretsiz ekspertiz ve keşif ile ihtiyaç duyulan nakliye aracı, taşıma personeli ve asansör planlanır.</p>
       <h2>${district.name} ev taşıma teklifi için gerekli bilgiler</h2>
@@ -521,7 +571,12 @@ export default function ServicePageClient() {
     `;
   }
 
-  const targetedFaqs = district.slug === "mudanya" && service.slug === "evden-eve-nakliyat" ? [
+  const targetedFaqs = district.slug === "bursa-merkez" && service.slug === "kiralik-asansor-fiyatlari" ? [
+    { q: "2026 Bursa kiralık asansör ve eşya taşıma asansörü fiyatları neye göre hesaplanır?", a: "Fiyat; kurulum yapılacak kat yüksekliği (2. kattan 15. kata kadar), kullanım süresi (tek parça, saatlik, yarım gün veya tam gün), hizmet verilecek ilçe ve taşınacak yük türüne göre belirlenir. Adres ve kat bilgisini WhatsApp'tan paylaştığınızda 5 dakikada net fiyat verilir." },
+    { q: "Mobil asansör kiralama fiyatına operatör ve kurulum dahil mi?", a: "Evet. Tüm saatlik ve günlük kiralamalarımızda sertifikalı operatörümüz, aracın adrese gelmesi, 4 noktalı hidrolik denge kurulumu ve yakıt fiyata dahildir; iş bitiminde sürpriz ek ücret talep edilmez." },
+    { q: "Sadece tek parça koltuk, buzdolabı veya cam balkon için saatlik asansör kiralanabilir mi?", a: "Evet. Komple ev taşıma dışında merdivenden dönmeyen beyaz eşya, L koltuk, masif masa, çelik kapı, cam balkon ve parke/seramik çıkarımı için ekonomik tek seferlik veya saatlik kiralama yapıyoruz." },
+    { q: "Şehir dışından Bursa'ya gelen nakliye firmalarına saatlik asansör veriyor musunuz?", a: "Evet. Bursa dışından Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu veya Gemlik'e yük getiren tüm nakliye firmalarına 7/24 operatör dahil esnaf tarifesiyle saatlik mobil asansör desteği sağlıyoruz." },
+  ] : district.slug === "mudanya" && service.slug === "evden-eve-nakliyat" ? [
     { q: "Mudanya evden eve nakliyat fiyatları 2026 yılında nasıl hesaplanır?", a: "Taşınacak dairenin veya villanın oda sayısı (1+1, 2+1, 3+1, 4+1), alınacak ve bırakılacak mahalleler (Güzelyalı, Bademli, Halitpaşa, Ömerbey vb.), kat durumu, dış cephe asansörü kurulumu ve marangoz/ambalaj kapsamına göre ücretsiz ekspertiz sonrası net ve sabit fiyat verilir." },
     { q: "Güzelyalı ve Bademli'deki sitelerde dış cephe asansörüyle ev taşıyor musunuz?", a: "Evet. Güzelyalı sahil sitelerinde bina asansörünü kullanmadan 15. kata kadar dış cepheden yükleme yapıyoruz. Bademli ve Çağrışan'daki bahçeli villalarda ise yatay erişimli teleskopik asansörümüzle bahçe duvarı mesafesini aşarak balkon ve teraslara doğrudan ulaşıyoruz." },
     { q: "Mudanya'dan Bursa merkeze (Nilüfer, Osmangazi) veya şehir dışına nakliyat var mı?", a: "Evet. Mudanya içi taşınmaların yanı sıra Mudanya – Nilüfer – Osmangazi – Yıldırım arası ve İstanbul başta olmak üzere şehirler arası sigortalı, marangozlu evden eve nakliyat hizmeti sunuyoruz." },

@@ -589,11 +589,17 @@ export default function HomePageClient() {
                       </tbody>
                     </table>
                   </div>
-                  <div className="bg-white dark:bg-navy-light p-5 rounded-2xl border border-primary/20 shadow-sm">
+                  <div className="bg-white dark:bg-navy-light p-5 rounded-2xl border border-primary/20 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <p className="text-primary font-bold text-base flex items-center gap-3">
-                      <Phone className="w-5 h-5" />
+                      <Phone className="w-5 h-5 shrink-0" />
                       {t('home.call_for_exact_price', 'Net fiyat teklifi ve ücretsiz yerinde keşif için bizi arayın.')}
                     </p>
+                    <Link
+                      href="/bursa-merkez-kiralik-asansor-fiyatlari"
+                      className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-primary hover:bg-orange-600 text-white font-bold text-xs sm:text-sm whitespace-nowrap transition-colors shadow-sm"
+                    >
+                      2026 Fiyat Rehberi <ArrowRight className="w-4 h-4" />
+                    </Link>
                   </div>
                 </div>
               </div>

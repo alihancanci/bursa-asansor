@@ -76,6 +76,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (district.slug === "bursa-merkez") {
     const merkezB2BTitles: Record<string, string> = {
+      "kiralik-asansor-fiyatlari": "Bursa Kiralık Asansör Fiyatları 2026 | Saatlik & Günlük",
       "insaat-malzemesi-tasima-asansoru": "Bursa İnşaat Malzemesi Taşıma Asansörü Kiralama",
       "moloz-indirme-asansoru": "Bursa Moloz İndirme Asansörü Kiralama (Saatlik/Günlük)",
       "cam-ve-pencere-tasima-asansoru": "Bursa Cam Balkon & Pencere Taşıma Asansörü Kiralama",
@@ -139,6 +140,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       orhangazi: "Orhangazi kiralık asansör ve saatlik asansör kiralama. Arapzade, Muradiye, Hürriyet mahallelerinde 15. kata kadar kurulum: 0505 608 07 00.",
     };
     description = districtDescriptions[district.slug] ?? `${district.name} kiralık asansör ve saatlik mobil asansör kiralama. 15. kata kadar güvenli kurulum ve fiyat için arayın: 0505 608 07 00.`;
+  } else if (district.slug === "bursa-merkez" && service.slug === "kiralik-asansor-fiyatlari") {
+    description = "2026 Bursa kiralık asansör, mobil asansör ve eşya taşıma asansörü kiralama fiyatları. 15. kata operatör dahil saatlik/günlük teklif: 0505 608 07 00.";
   } else if (district.slug === "bursa-merkez" && BURSA_MERKEZ_B2B_SERVICES.includes(service.slug)) {
     const merkezB2BDescriptions: Record<string, string> = {
       "insaat-malzemesi-tasima-asansoru": "Bursa inşaat malzemesi taşıma asansörü kiralama. Şantiye, parke, seramik, alçıpan, fayans ve çatı malzemeleri için 15. kata kadar saatlik/günlük asansör.",
