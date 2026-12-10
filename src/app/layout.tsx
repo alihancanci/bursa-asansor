@@ -5,10 +5,10 @@ import { ClientProviders } from "./providers";
 
 export const metadata: Metadata = {
   title: {
-    default: "Bursa Kiralık Asansör & Asansör Kiralama Fiyatları (15. Kat)",
+    default: "Bursa Kiralık Asansör | 7/24 Asansör Kiralama Fiyatları",
     template: "%s",
   },
-  description: "Bursa kiralık asansör, ev taşıma asansörü ve eşya taşıma asansörü kiralama fiyatları. 15. kata kadar saatlik ve günlük 7/24 kurulum: 0505 608 07 00.",
+  description: "Bursa kiralık asansör, saatlik eşya taşıma asansörü ve mobil asansör kiralama fiyatları. Operatör dahil 15. kata 30 dk kurulum! Ara: 0505 608 07 00.",
   metadataBase: new URL("https://bursakiralikasansor.com"),
   alternates: {
     canonical: 'https://bursakiralikasansor.com/',

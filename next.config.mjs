@@ -44,6 +44,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: "/$",
+        destination: "/",
+        permanent: true,
+      },
+      {
         source: "/evden-eve-nakliye-bursa",
         destination: "/bursa-evden-eve-nakliyat",
         permanent: true,

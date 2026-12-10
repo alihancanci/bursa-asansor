@@ -310,14 +310,14 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: "7",
     slug: "tasinirken-asansor-zorunlu-mu",
-    title: "Apartman Asansöründe Eşya Taşımak Yasak mı? (2026 Cezası)",
-    excerpt: "Apartman ve bina asansöründe eşya taşımak yasak mı, yük taşıma cezası ne kadar? Asansörlü nakliyat zorunlu mu? Kat Mülkiyeti Kanunu ve dış cephe asansörü çözümleri.",
+    title: "Asansörlü Nakliyat Zorunlu mu? Apartman Asansörü Cezası",
+    excerpt: "Asansörlü nakliyat zorunlu mu, apartman asansöründe eşya taşımak yasak mı? 2026 Kat Mülkiyeti Kanunu, yük taşıma cezası ve saatlik dış cephe asansörü çözümü.",
     date: "30 Mart 2026",
     readTime: "6 dk okuma",
     category: "Taşınma Planlaması",
     author: "Bursa Kiralık Asansör ve Evden Eve Nakliyat Ekibi",
     image: "/images/hero-bg.png",
-    metaDescription: "Apartman ve bina asansöründe eşya taşımak yasak mı, yük taşıma cezası ne kadar? Asansörlü nakliyat zorunlu mu? Kat Mülkiyeti Kanunu ve dış cephe çözümü.",
+    metaDescription: "Asansörlü nakliyat zorunlu mu, apartman asansöründe eşya taşımak yasak mı? 2026 Kat Mülkiyeti Kanunu, yük taşıma cezası ve saatlik dış cephe asansörü çözümü.",
     keywords: ["apartman asansöründe eşya taşımak yasak mı", "asansörle eşya taşımak yasak mı", "asansörde eşya taşımak yasak mı", "asansörde yük taşıma cezası", "bina asansöründe eşya taşıma", "asansörlü nakliyat zorunlu mu", "taşınırken asansör zorunlu mu"],
     faqs: [
       { q: "Apartman asansöründe eşya veya yük taşımanın cezası var mı?", a: "Evet. Site yönetim planına aykırı şekilde yolcu asansöründe eşya taşındığında yönetim idari para cezası kesebilir ve asansörde meydana gelen tüm teknik arıza/bakım masraflarını taşınan kişiye fatura edebilir." },

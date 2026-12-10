@@ -62,11 +62,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const priorityDistricts = ["nilufer", "yildirim", "mudanya", "osmangazi", "gursu", "gemlik"];
   if (priorityDistricts.includes(district.slug)) {
     const districtServiceMetadata: Record<string, string> = {
-      "kiralik-asansor": `${district.name} Kiralık Asansör & Asansör Kiralama`,
-      "evden-eve-nakliyat": `${district.name} Evden Eve Nakliyat | Asansörlü Taşıma`,
+      "kiralik-asansor": `${district.name} Kiralık Asansör | 7/24 Saatlik & Günlük Fiyat`,
+      "evden-eve-nakliyat": `${district.name} Evden Eve Nakliyat | Asansörlü Ev Taşıma`,
       "evden-eve-asansorlu-nakliyat": `${district.name} Asansörlü Evden Eve Nakliyat`,
-      "saatlik-asansor-kiralama": `${district.name} Saatlik Asansör Kiralama | 7/24`,
-      "kiralik-asansor-fiyatlari": `${district.name} Kiralık Asansör Fiyatları (2026)`,
+      "saatlik-asansor-kiralama": `${district.name} Saatlik Asansör Kiralama | 30 Dk Kurulum`,
+      "kiralik-asansor-fiyatlari": `${district.name} Kiralık Asansör Fiyatları (2026 Saatlik)`,
     };
     const metadata = districtServiceMetadata[service.slug];
     if (metadata) {
