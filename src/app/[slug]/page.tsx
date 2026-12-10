@@ -77,6 +77,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (district.slug === "bursa-merkez") {
     const merkezB2BTitles: Record<string, string> = {
       "kiralik-asansor-fiyatlari": "Bursa Kiralık Asansör Fiyatları 2026 | Saatlik & Günlük",
+      "insaat-cephe-asansoru": "Bursa İnşaat Cephe Asansörü Kiralama | 15. Kata Kadar",
       "insaat-malzemesi-tasima-asansoru": "Bursa İnşaat Malzemesi Taşıma Asansörü Kiralama",
       "moloz-indirme-asansoru": "Bursa Moloz İndirme Asansörü Kiralama (Saatlik/Günlük)",
       "cam-ve-pencere-tasima-asansoru": "Bursa Cam Balkon & Pencere Taşıma Asansörü Kiralama",
@@ -144,6 +145,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description = "2026 Bursa kiralık asansör, mobil asansör ve eşya taşıma asansörü kiralama fiyatları. 15. kata operatör dahil saatlik/günlük teklif: 0505 608 07 00.";
   } else if (district.slug === "bursa-merkez" && BURSA_MERKEZ_B2B_SERVICES.includes(service.slug)) {
     const merkezB2BDescriptions: Record<string, string> = {
+      "insaat-cephe-asansoru": "Bursa inşaat cephe asansörü kiralama. Şantiye, dış cephe tadilatı, parke, seramik ve alçıpan çıkarımı için 15. kata operatörlü kurulum: 0505 608 07 00.",
       "insaat-malzemesi-tasima-asansoru": "Bursa inşaat malzemesi taşıma asansörü kiralama. Şantiye, parke, seramik, alçıpan, fayans ve çatı malzemeleri için 15. kata kadar saatlik/günlük asansör.",
       "moloz-indirme-asansoru": "Bursa moloz indirme asansörü kiralama. Daire tadilatı ve kentsel dönüşümde 15. kata kadar çuvallı moloz ve yıkım malzemesi indirme: 0505 608 07 00.",
       "cam-ve-pencere-tasima-asansoru": "Bursa cam balkon ve pencere taşıma asansörü kiralama. PVC doğrama, kış bahçesi ve büyük cephe camlarını 15. kata sarsıntısız çıkarma: 0505 608 07 00.",

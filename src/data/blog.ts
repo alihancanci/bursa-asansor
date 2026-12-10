@@ -130,15 +130,15 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: "4",
     slug: "asansor-kiralama-nasil-yapilir",
-    title: "Asansör Kiralama Nasıl Yapılır? Adım Adım Rehber",
-    excerpt: "Dış cephe mobil asansör kurulumu, operatör belgesi zorunlulukları ve adım adım güvenli rezervasyon sürecinin tüm teknik detayları.",
+    title: "Bursa Kiralık Asansör Nasıl Kiralanır? 3 Adımda Rehber",
+    excerpt: "Bursa kiralık asansör ve dış cephe mobil asansör nasıl kiralanır? 3 adımda ücretsiz cephe keşfi, operatör belgesi zorunluluğu, 25 dk kurulum ve saatlik kiralama süreci.",
     date: "27 Mart 2026",
     readTime: "7 dk okuma",
     category: "Lojistik & Teknoloji",
     author: "Bursa Kiralık Asansör ve Evden Eve Nakliyat Ekibi",
     image: "/images/service-abstract.png",
-    metaDescription: "Asansör kiralama nasıl yapılır? Dış cephe asansörü kurulumu, operatör belgesi ve güvenlik adımları. Bursa'da hızlı kiralama rehberi.",
-    keywords: ["asansör kiralama nasıl yapılır", "operatör belgesi", "dış cephe asansörü", "mobil asansör kurulumu", "bursa asansör kiralama"],
+    metaDescription: "Bursa kiralık asansör ve dış cephe mobil asansör nasıl kiralanır? 3 adımda keşif, operatör belgesi, 25 dk kurulum ve saatlik kiralama rehberi.",
+    keywords: ["asansör kiralama nasıl yapılır", "kiralık asansör bursa", "bursa kiralık asansör", "operatör belgesi", "dış cephe asansörü", "mobil asansör kurulumu", "bursa asansör kiralama"],
     faqs: [
       { q: "Asansörü ben kullanabilir miyim?", a: "Hayır. Yasal zorunluluklar ve iş güvenliği gereği asansörü sadece kurumumuzun yetkili ve belgeli operatörü kullanabilir." },
       { q: "Sistemin kurulması ne kadar sürer?", a: "Sokak veya cadde uygunsa, hidrolik ayakların sabitlenmesi ve platformun uzatılması ortalama 15-25 dakika sürer." },
@@ -155,12 +155,12 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Özellikle ana caddelerde veya dar sokaklarda kurulum yapılacaksa, trafiğin güvenliğini sağlamak esastır. Gerekirse duba ve emniyet şeritleriyle çalışma alanı izole edilir. Yüksek ağırlık merkezine sahip olan <strong>teleskopik asansör</strong> kasası, şasedeki dört hidrolik "denge ayağı" sayesinde milimetrik olarak sabitlenir. Bu ayaklardan biri bile tam basmazsa sistem güvenlik sensörleri sebebiyle çalışmaya başlamaz. Bu kapsamda <a href="/mudanya-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Mudanya asansörlü nakliyat</a> hizmetlerimizden de faydalanabilirsiniz.</p>
 
       <h3>3. Adım: Kurulum ve Operatör Belgesi Zorunluluğu</h3>
-      <p>Önemli bir teknik detay: Piyasada ucuza iş yapan yetkisiz kişilerin iddialarının aksine, bu makineleri herkes kullanamaz. Sektör standardı olan iş güvenliği kanunları gereğince <strong>operatör belgesi</strong> (kaldırma ve yükleme emniyeti sertifikasyonu) zorunludur. İşlem esnasında operatör başından bir saniye bile ayrılmaz; rüzgar şiddetini, sepetin ağırlık dağılımını (load distribution) ve halat gerginliğini sürekli monitöründen takip eder. Bu kapsamda <a href="/bursa-merkez-kiralik-asansor" class="text-primary font-semibold hover:underline">Bursa asansör kiralama</a> hizmetlerimizden de faydalanabilirsiniz.</p>
+      <p>Önemli bir teknik detay: Piyasada ucuza iş yapan yetkisiz kişilerin iddialarının aksine, bu makineleri herkes kullanamaz. Sektör standardı olan iş güvenliği kanunları gereğince <strong>operatör belgesi</strong> (kaldırma ve yükleme emniyeti sertifikasyonu) zorunludur. İşlem esnasında operatör başından bir saniye bile ayrılmaz; rüzgar şiddetini, sepetin ağırlık dağılımını (load distribution) ve halat gerginliğini sürekli monitöründen takip eder. Detaylı bilgi için <a href="/" class="text-primary font-semibold hover:underline">Bursa kiralık asansör</a> ve <a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">2026 Bursa kiralık asansör fiyatları</a> sayfalarımızı inceleyebilirsiniz.</p>
 
       <h2>Mobil Kurulum ve Taşıma Aşaması</h2>
       <p>Dış cephe sisteminin balkona veya sökülmüş bir pencere kasasına sıfır açıyla yanaştırılması özel bir ustalık ister. Asansörün taşıyıcı kızakları binaya <em>değmez</em>, aralarında birkaç santimetrelik kritik bir boşluk (emniyet payı) bırakılarak binanın boyasına, camlarına ve mantolamasına (yalıtımına) kesinlikle zarar verilmez.</p>
       
-      <p>Yükleme yapacak ekibiniz veya <a href="/bursa-merkez-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">evden eve nakliyat</a> personelimiz, eşyaları sepete güvenlik kuralları dahilinde dizer. Genellikle sepetin taşıma kapasitesi (modeline göre değişmekle birlikte) 300 ile 400 kg arasındadır. Kırılacak eşyalar için önceden muhakkak <strong>taşıma güvenliği (paketleme)</strong> detaylarını görüşmenizi tavsiye ederiz.</p>
+      <p>Yükleme yapacak ekibiniz veya <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> personelimiz, eşyaları sepete güvenlik kuralları dahilinde dizer. Genellikle sepetin taşıma kapasitesi (modeline göre değişmekle birlikte) 300 ile 400 kg arasındadır. Kırılacak eşyalar için önceden muhakkak <strong>taşıma güvenliği (paketleme)</strong> detaylarını görüşmenizi tavsiye ederiz.</p>
     `
   },
   {
@@ -245,25 +245,29 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: "6",
     slug: "asansor-vs-vinc-karsilastirma",
-    title: "Asansör vs. Vinç? İnşaat Lojistiğinde Karşılaştırma",
-    excerpt: "Ağır malzeme transferinde hangisi daha kârli? Dış cephe asansörlerinin kule vinç veya mobil vinçlere göre avantajları, hız testi ve fiyat/performans tablosu.",
+    title: "Ev Taşıma Vinci mi Mobil Asansör mü? 2026 Fiyat Farkı",
+    excerpt: "Asansörlü vinç (ev taşıma vinci) ile dış cephe mobil asansörü farkı nedir? Hız, güvenlik, 15. kata erişim ve 2026 saatlik kiralama fiyat karşılaştırma tablosu.",
     date: "29 Mart 2026",
     readTime: "8 dk okuma",
     category: "Lojistik & Teknoloji",
     author: "Bursa Kiralık Asansör ve Evden Eve Nakliyat Ekibi",
     image: "/images/service-abstract.png",
-    metaDescription: "Asansör mü vinç mi? İnşaat lojistiğinde dış cephe asansörlerinin hız, maliyet ve iş güvenliği avantajları. Kapsamlı mobil asansör vs vinç karşılaştırması.",
-    keywords: ["asansör vs vinç", "inşaat asansörü", "dış cephe asansörü", "moloz indirme asansörü", "eşya taşıma vinç fiyatları", "cephe camı taşıma"],
+    metaDescription: "Ev taşıma vinci (asansörlü vinç) ile dış cephe mobil asansörü farkı nedir? 2026 hız, güvenlik ve saatlik kiralama fiyat karşılaştırma tablosu.",
+    keywords: ["asansörlü vinç", "asansör vinç", "ev taşıma vinci", "asansör vs vinç", "eşya taşıma vinç fiyatları", "inşaat cephe asansörü", "moloz indirme asansörü"],
     faqs: [
       { q: "Kaç tona kadar malzeme çıkarabilir?", a: "Vinçler tonlarca ağırlığı kaldırabilirken, mobil asansörlerin sepeti yaklaşık 300-400 kg kapasitelidir. Fakat asansörler peşpeşe sürekli tur atarak (seri transfer) günlük tonaja ulaşmada vinçleri yenebilir." },
       { q: "Kurulum süresi hangisinde daha kısadır?", a: "Tartışmasız mobil asansör. Araç sokağa girer, 20 dakikada kurulur ve anında malzeme taşıtmaya başlar. Vinçlerde denge ve sapan bağlama işlemleri uzun sürer." },
       { q: "Risk açısından hangisi daha emniyetlidir?", a: "Asansörler kapalı/korkuluklu bir platformda ray üzerinde gidip geldiği için, malzemelerin sallanarak çarpma riski sıfırdır. Vinçlerde havada salınım riski yüksektir." }
     ],
     content: `
-      <h2>Yüksek Kat Maliyet Savaşları: Asansör mü, Vinç mi?</h2>
-      <p>Özellikle inşaat projelerinde, restorasyonlarda ve hacimli ofis taşımalarında projeyi yöneten mühendislerin ve yöneticilerin aklında tek soru vardır: <strong>Malzemeyi vinçle mi basmalıyım, yoksa dış cephe asansörü mü kiralamalıyım?</strong> Bu kapsamda <a href="/gursu-kiralik-asansor" class="text-primary font-semibold hover:underline">Gürsu asansör kiralama</a> hizmetlerimizden de faydalanabilirsiniz.</p>
+      <div class="bg-blue-50 dark:bg-blue-950/30 border-l-4 border-primary p-5 rounded-r-xl my-6">
+        <p class="mb-3 font-medium"><strong>Kısa Yanıt:</strong> Ev eşyası, mobilya, cam balkon, alçıpan, parke, seramik ve çuvallı moloz taşımada <strong>dış cephe mobil asansörü (halk arasında asansörlü vinç / ev taşıma vinci)</strong>, klasik sepetli veya halatlı vinçlere göre <strong>%50 daha ekonomik ve %100 daha güvenlidir</strong>. 15. kata kadar 25 dakikada kurulan sistemlerimiz için <a href="/" class="text-primary font-bold underline">Bursa kiralık asansör</a> veya <a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="text-primary font-bold underline">2026 saatlik fiyat rehberi</a> sayfalarımıza göz atabilirsiniz.</p>
+      </div>
 
-      <p>Türkiye pazarında (<a href="/osmangazi-insaat-cephe-asansoru" class="text-primary font-semibold hover:underline">İnşaat cephe asansörü ihtiyaçlarında</a>) geleneksel alışkanlıklar vinçlerden yana olsa da, teknoloji odaklı yeni nesil müteahhitler ibreyi <strong>teleskopik asansör</strong> kullanımına çevirmiştir. Aralarındaki farkı detaylıca masaya yatıralım.</p>
+      <h2>Yüksek Kat Maliyet Savaşları: Asansörlü Vinç mi, Klasik Vinç mi?</h2>
+      <p>Özellikle ev taşımalarında, şantiye projelerinde, restorasyonlarda ve hacimli ofis taşımalarında herkesin aklında tek soru vardır: <strong>Eşyayı veya malzemeyi klasik vinçle mi çıkarmalıyım, yoksa raylı dış cephe mobil asansörü mü kiralamalıyım?</strong> Bu kapsamda <a href="/gursu-kiralik-asansor" class="text-primary font-semibold hover:underline">Gürsu asansör kiralama</a> ve <a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör</a> hizmetlerimizden de 7/24 faydalanabilirsiniz.</p>
+
+      <p>Türkiye pazarında (<a href="/bursa-merkez-insaat-cephe-asansoru" class="text-primary font-semibold hover:underline">Bursa inşaat cephe asansörü ihtiyaçlarında</a>) geleneksel alışkanlıklar vinçlerden yana olsa da, teknoloji odaklı yeni nesil müteahhitler ve ev taşıyanlar ibreyi <strong>teleskopik mobil asansör</strong> kullanımına çevirmiştir. Aralarındaki farkı detaylıca masaya yatıralım.</p>
 
       <h3>Karşılaştırma Tablosu: Maliyet ve Verimlilik</h3>
 
@@ -302,9 +306,9 @@ export const BLOG_POSTS: BlogPost[] = [
       </div>
 
       <h3>Hasar İhtimali ve Sorumluluk</h3>
-      <p>Özellikle cephe camı, ağır dolaplar veya <a href="/yildirim-piyano-tasima-asansoru" class="text-primary font-semibold hover:underline">piyano gibi hassas ürünler</a> taşınırken denge mekanizması hayati önem taşır. Vinç halatının rüzgarla hafif bir salınım yapması, yükün binanın cephesine gürültüyle çarpmasına sebep olabilir. Ancak dış cephe asansörünün alüminyum rayları üzerinde hareket eden sepeti, milimetrik kontrol sağlar.</p>
+      <p>Özellikle <a href="/bursa-merkez-cam-ve-pencere-tasima-asansoru" class="text-primary font-semibold hover:underline">cephe camı ve cam balkon</a>, ağır dolaplar veya <a href="/bursa-merkez-beyaz-esya-tasima-asansoru" class="text-primary font-semibold hover:underline">beyaz eşya, mobilya ve piyano gibi hassas ürünler</a> taşınırken denge mekanizması hayati önem taşır. Vinç halatının rüzgarla hafif bir salınım yapması, yükün binanın cephesine gürültüyle çarpmasına sebep olabilir. Ancak dış cephe asansörünün alüminyum rayları üzerinde hareket eden sepeti, milimetrik kontrol sağlar.</p>
 
-      <p>Sonuç olarak; kaba inşaatta demir bağlamları, beton blokların konulması gibi <em>tonajlı</em> işlerde vinç hala kraldır. Ancak alçıpan, tuğla, çimento sevkinde veya (<a href="/kestel-moloz-indirme-asansoru" class="text-primary font-semibold hover:underline">katlardan moloz indirme</a>) işlerinde asansörler kıyaslanamaz bir verimlilik sağlar.</p>
+      <p>Sonuç olarak; kaba inşaatta demir bağlamları, beton blokların konulması gibi <em>tonajlı</em> işlerde vinç hala kraldır. Ancak alçıpan, tuğla, çimento sevkinde veya (<a href="/bursa-merkez-moloz-indirme-asansoru" class="text-primary font-semibold hover:underline">katlardan çuvallı moloz indirme</a>) işlerinde mobil asansörler kıyaslanamaz bir verimlilik sağlar.</p>
     `
   },
   {

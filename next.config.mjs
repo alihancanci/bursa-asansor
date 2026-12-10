@@ -133,6 +133,11 @@ const nextConfig = {
         destination: "/gemlik-evden-eve-nakliyat",
         permanent: true,
       },
+      {
+        source: "/gemlik-asansorlu-ev-tasima",
+        destination: "/gemlik-evden-eve-nakliyat",
+        permanent: true,
+      },
       ...districts.map((d) => ({
         source: `/${d}-kiralik-mobil-asansor`,
         destination: `/${d}-kiralik-asansor`,

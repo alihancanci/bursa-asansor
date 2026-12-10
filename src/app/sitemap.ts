@@ -34,6 +34,7 @@ export const FOCUS_DISTRICT_SERVICES = [
 
 // Bursa Merkezde Şirketler, Ustalar ve Bireyler İçin İndekslenecek B2B & Özel Hizmetler
 export const BURSA_MERKEZ_B2B_SERVICES = [
+  "insaat-cephe-asansoru",
   "insaat-malzemesi-tasima-asansoru",
   "moloz-indirme-asansoru",
   "cam-ve-pencere-tasima-asansoru",
@@ -150,6 +151,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
           "gursu-asansorlu-ev-tasima",
           "inegol-evden-eve-asansorlu-nakliyat",
           "gemlik-evden-eve-asansorlu-nakliyat",
+          "gemlik-asansorlu-ev-tasima",
         ].includes(pageSlug)
       ) {
         continue;
