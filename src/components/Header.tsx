@@ -43,22 +43,36 @@ export function Header() {
 
           <div className="flex items-center gap-2 md:gap-4">
             <Link
-              href="/hakkimizda"
-              className="hidden md:flex items-center text-sm font-bold text-slate-700 dark:text-slate-200 hover:text-primary transition-colors pr-2"
+              href="/bursa-evden-eve-nakliyat"
+              className="hidden lg:flex items-center text-sm font-bold text-slate-700 dark:text-slate-200 hover:text-primary transition-colors pr-1"
             >
-              Hakkımızda
+              Evden Eve Nakliyat
+            </Link>
+
+            <Link
+              href="/bursa-merkez-kiralik-asansor-fiyatlari"
+              className="hidden md:flex items-center text-sm font-bold text-slate-700 dark:text-slate-200 hover:text-primary transition-colors pr-1"
+            >
+              Fiyatlar
             </Link>
 
             <Link
               href="/hizmet-bolgelerimiz"
-              className="hidden md:flex items-center text-sm font-bold text-slate-700 dark:text-slate-200 hover:text-primary transition-colors pr-2"
+              className="hidden md:flex items-center text-sm font-bold text-slate-700 dark:text-slate-200 hover:text-primary transition-colors pr-1"
             >
               Hizmet Bölgelerimiz
+            </Link>
+
+            <Link
+              href="/hakkimizda"
+              className="hidden xl:flex items-center text-sm font-bold text-slate-700 dark:text-slate-200 hover:text-primary transition-colors pr-1"
+            >
+              Hakkımızda
             </Link>
             
             <Link
               href="/blog"
-              className="hidden md:flex items-center text-sm font-bold text-slate-700 dark:text-slate-200 hover:text-primary transition-colors pr-2"
+              className="hidden md:flex items-center text-sm font-bold text-slate-700 dark:text-slate-200 hover:text-primary transition-colors pr-1"
             >
               {t('nav.blog')}
             </Link>
@@ -100,11 +114,18 @@ export function Header() {
         <div className="md:hidden absolute top-full left-0 w-full bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 shadow-xl shadow-black/5 animate-in slide-in-from-top-2">
           <nav className="flex flex-col p-4 bg-slate-50 dark:bg-slate-900">
             <Link
-              href="/hakkimizda"
+              href="/bursa-evden-eve-nakliyat"
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="px-4 py-3 text-base font-bold text-primary border-b border-slate-200 dark:border-slate-800 hover:text-orange-600 transition-colors"
+            >
+              Evden Eve Nakliyat
+            </Link>
+            <Link
+              href="/bursa-merkez-kiralik-asansor-fiyatlari"
               onClick={() => setIsMobileMenuOpen(false)}
               className="px-4 py-3 text-base font-semibold text-slate-700 dark:text-slate-200 border-b border-slate-200 dark:border-slate-800 hover:text-primary transition-colors"
             >
-              Hakkımızda
+              Kiralık Asansör Fiyatları
             </Link>
             <Link
               href="/hizmet-bolgelerimiz"
@@ -112,6 +133,13 @@ export function Header() {
               className="px-4 py-3 text-base font-semibold text-slate-700 dark:text-slate-200 border-b border-slate-200 dark:border-slate-800 hover:text-primary transition-colors"
             >
               Hizmet Bölgelerimiz
+            </Link>
+            <Link
+              href="/hakkimizda"
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="px-4 py-3 text-base font-semibold text-slate-700 dark:text-slate-200 border-b border-slate-200 dark:border-slate-800 hover:text-primary transition-colors"
+            >
+              Hakkımızda
             </Link>
             <Link
               href="/blog"
@@ -124,7 +152,10 @@ export function Header() {
               href={WHATSAPP_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={() => setIsMobileMenuOpen(false)}
+              onClick={() => {
+                trackWhatsAppClick('Header Mobile');
+                setIsMobileMenuOpen(false);
+              }}
               className="flex items-center gap-2 px-4 py-3 mt-2 text-base font-semibold text-[#25D366] bg-[#25D366]/10 rounded-xl"
             >
               <MessageCircle className="h-5 w-5" />

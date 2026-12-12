@@ -77,7 +77,8 @@ const jsonLd = {
         { "@type": "AdministrativeArea", "name": "Osmangazi", "containedInPlace": { "@type": "City", "name": "Bursa" } },
         { "@type": "AdministrativeArea", "name": "Yıldırım", "containedInPlace": { "@type": "City", "name": "Bursa" } },
         { "@type": "AdministrativeArea", "name": "Mudanya", "containedInPlace": { "@type": "City", "name": "Bursa" } },
-        { "@type": "AdministrativeArea", "name": "Gürsu", "containedInPlace": { "@type": "City", "name": "Bursa" } }
+        { "@type": "AdministrativeArea", "name": "Gürsu", "containedInPlace": { "@type": "City", "name": "Bursa" } },
+        { "@type": "AdministrativeArea", "name": "Gemlik", "containedInPlace": { "@type": "City", "name": "Bursa" } }
       ]
     }
   ]
@@ -85,13 +86,11 @@ const jsonLd = {
 
 const districtLinks = [
   { name: 'Nilüfer', slug: 'nilufer' },
+  { name: 'Mudanya', slug: 'mudanya' },
   { name: 'Osmangazi', slug: 'osmangazi' },
   { name: 'Yıldırım', slug: 'yildirim' },
-  { name: 'Mudanya', slug: 'mudanya' },
-  { name: 'Gemlik', slug: 'gemlik' },
-  { name: 'Kestel', slug: 'kestel' },
   { name: 'Gürsu', slug: 'gursu' },
-  { name: 'İnegöl', slug: 'inegol' },
+  { name: 'Gemlik', slug: 'gemlik' },
 ];
 
 export default function BursaEvdenEveNakliyatPage() {
@@ -339,7 +338,7 @@ export default function BursaEvdenEveNakliyatPage() {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
               {districtLinks.map((d) => (
                 <div
                   key={d.slug}
