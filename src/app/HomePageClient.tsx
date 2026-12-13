@@ -527,7 +527,14 @@ export default function HomePageClient() {
                   {t('home.guide_title', 'Bursa Asansör Kiralama Rehberi: Nelere Dikkat Etmeli?')}
                 </h3>
                 <p className="text-slate-600 dark:text-slate-300 leading-relaxed text-lg italic border-l-4 border-primary/30 pl-6">
-                  {t('home.guide_desc', "Bursa'nın dar sokakları ve yüksek binalarında asansör kurulumu teknik uzmanlık gerektirir...")}
+                  {t('home.guide_desc', "Bursa'nın dar sokakları ve yüksek binalarında asansör kurulumu teknik uzmanlık gerektirir.")}{" "}
+                  Özellikle{" "}
+                  <Link href="/osmangazi-kiralik-asansor" className="text-primary font-semibold not-italic hover:underline">Osmangazi kiralık asansör</Link>{" "}
+                  ve{" "}
+                  <Link href="/yildirim-kiralik-asansor" className="text-primary font-semibold not-italic hover:underline">Yıldırım kiralık asansör</Link>{" "}
+                  kurulumlarında sokak eğimi ve kablo mesafesi;{" "}
+                  <Link href="/nilufer-kiralik-asansor" className="text-primary font-semibold not-italic hover:underline">Nilüfer kiralık asansör</Link>{" "}
+                  bölgelerinde ise site içi yanaşma alanı önceden değerlendirilir.
                 </p>
               </div>
             </motion.div>
@@ -608,7 +615,15 @@ export default function HomePageClient() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-3xl md:text-4xl font-display font-bold mb-4">{t('home.service_network', 'Hizmet Ağımız')}</h2>
-            <p className="dark:text-slate-300 text-lg text-slate-700">{t('home.service_network_desc', "Bursa merkez konuşlu filomuzla öncelikli olarak Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu ve Gemlik ilçelerinde aktif hizmet veriyoruz.")}</p>
+            <p className="dark:text-slate-300 text-lg text-slate-700">
+              {t('home.service_network_desc', "Bursa merkez konuşlu filomuzla öncelikli olarak Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu ve Gemlik ilçelerinde aktif hizmet veriyoruz.")}{" "}
+              Sahil hattında{" "}
+              <Link href="/mudanya-kiralik-asansor" className="text-primary font-semibold hover:underline">Mudanya kiralık asansör</Link>{" "}
+              ve{" "}
+              <Link href="/gemlik-kiralik-asansor" className="text-primary font-semibold hover:underline">Gemlik kiralık asansör</Link>, doğu aksında ise{" "}
+              <Link href="/gursu-kiralik-asansor" className="text-primary font-semibold hover:underline">Gürsu kiralık asansör</Link>{" "}
+              operasyonlarımızla 15. kata kadar aynı gün kurulum sağlıyoruz.
+            </p>
           </div>
           <div ref={mapSentinelRef}>
             {shouldLoadMap ? (
