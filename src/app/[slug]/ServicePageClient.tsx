@@ -428,6 +428,56 @@ export default function ServicePageClient() {
       </ul>
       <h2>6 Öncelikli İlçemiz İçin Güncel Kiralık Asansör Fiyat Sayfaları</h2>
       <p>Bulunduğunuz ilçeye özel fiyatlandırma ve kurulum detaylarını inceleyin: <a href="/nilufer-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör fiyatları</a>, <a href="/mudanya-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Mudanya kiralık asansör fiyatları</a>, <a href="/osmangazi-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Osmangazi kiralık asansör fiyatları</a>, <a href="/yildirim-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör fiyatları</a>, <a href="/gursu-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gürsu kiralık asansör fiyatları</a> ve <a href="/gemlik-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gemlik kiralık asansör fiyatları</a>.</p>`;
+  } else if (district.slug === "karacabey" && service.slug === "kiralik-asansor") {
+    htmlContent = `<p><strong>Karacabey kiralık asansör</strong> ve <strong>Karacabey mobil asansör kiralama</strong> taleplerinizde; Emirsultan, Runguşpaşa, Tabaklar, Yenice, Esentepe ve Bayramdere başta olmak üzere ilçe genelinde <strong>15. kata kadar</strong> operatör dahil dış cephe asansörü kiralama hizmeti sunuyoruz.</p>
+      <h2>Karacabey'de Dış Cephe Mobil Asansör Kiralama Kapsamı</h2>
+      <ul>
+        <li><strong>Ev Eşyası ve Mobilya Transferi:</strong> Dar apartman merdivenlerinden veya bina içi asansörden geçmeyen koltuk takımı, gardırop ve beyaz eşyaların doğrudan balkon ya da uygun pencereden güvenli şekilde indirilmesi ve çıkarılması.</li>
+        <li><strong>Tadilat ve Yapı Malzemesi Çıkarımı:</strong> Üst kat daire tadilatlarında parke, seramik, alçıpan, cam balkon ve çuvallı moloz transferinde dış cepheden pratik kullanım.</li>
+        <li><strong>Operatör Dahil Kurulum:</strong> Kiralama hizmetine makineyi kullanan operatör dahildir; kurulum öncesinde sokak genişliği, yanaşma alanı ve çevredeki engeller değerlendirilir.</li>
+      </ul>
+      <h2>Karacabey Kiralık Asansör Fiyatı ve Randevu</h2>
+      <p>Kiralama ücreti; mahalle/mesafe, kurulacak kat yüksekliği, taşınacak yükün niteliği ve çalışma süresine göre belirlenir. Adres, kat ve bina cephesi fotoğrafını WhatsApp üzerinden paylaşarak uygunluk ve net fiyat teklifi alabilirsiniz. Komple taşıma desteği için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a>, genel ücret kriterleri için <a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Bursa kiralık asansör fiyatları</a> sayfamızı inceleyebilirsiniz.</p>`;
+  } else if (district.slug === "inegol" && service.slug === "kiralik-asansor") {
+    htmlContent = `<p><strong>İnegöl kiralık asansör</strong> ve <strong>İnegöl mobil asansör kiralama</strong> hizmetimizde; Alanyurt, Mesudiye, Kemalpaşa, Mahmudiye, Hamidiye, Yenice ve Akhisar mahallelerinde <strong>15. kata kadar</strong> operatörlü dış cephe asansörü kiralama desteği sunuyoruz.</p>
+      <h2>İnegöl'de Mobil Asansör Hangi İhtiyaçlarda Tercih Edilir?</h2>
+      <ul>
+        <li><strong>Ev Taşıma ve Büyük Mobilya Teslimatı:</strong> Apartman merdiven boşluklarına sığmayan koltuk takımı, yemek masası, gardırop ve beyaz eşyaların bina ortak alanlarına zarar vermeden doğrudan balkondan taşınması.</li>
+        <li><strong>Nakliye Ekiplerine ve Bireysel Taşınmalara Destek:</strong> Kendi taşıma aracını ayarlayan müşteriler veya şehir dışından İnegöl'e yük getiren nakliyeciler için operatörlü dış cephe asansörü temini.</li>
+        <li><strong>Tadilat ve Malzeme Sevkiyatı:</strong> Üst katlara cam balkon, PVC doğrama, parke, seramik ve alçıpan gibi malzemelerin düzenli şekilde çıkarılması.</li>
+      </ul>
+      <h2>İnegöl Kiralık Asansör Fiyatı Nasıl Netleştirilir?</h2>
+      <p>Ücretlendirme; kurulacak kat, çalışma süresi, mesafe ve taşınacak yük bilgisine göre yapılır. Bina cephesi fotoğrafı ve kat bilginizi WhatsApp hattımızdan ileterek kurulum uygunluğunu ve net fiyatı önceden öğrenebilirsiniz. İlgili sayfalar: <a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Bursa kiralık asansör fiyatları</a> ve <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a>.</p>`;
+  } else if (district.slug === "orhangazi" && service.slug === "kiralik-asansor") {
+    htmlContent = `<p><strong>Orhangazi kiralık asansör</strong> ve <strong>Orhangazi asansör kiralama</strong> hizmetimizde; Arapzade, Muradiye, Fatih, Hürriyet, Gedelek ve Yenisölöz çevresindeki çok katlı binalarda <strong>15. kata kadar</strong> operatör dahil mobil dış cephe asansörü kiralıyoruz.</p>
+      <h2>Orhangazi'de Dış Cephe Asansörü Kullanmanın Avantajları</h2>
+      <ul>
+        <li><strong>Bina İçi Asansör ve Merdiven Koruması:</strong> Site ve apartman yönetimlerinin yük taşıma kısıtlarına takılmadan, eşyaların doğrudan balkon veya uygun pencereden aktarılması.</li>
+        <li><strong>Tek Parça ve Komple Yükleme Seçenekleri:</strong> Sadece tek bir beyaz eşya/mobilya çıkarımından tam daire yüklemesine ve tadilat malzemesi sevkiyatına kadar ihtiyaca göre planlama.</li>
+        <li><strong>Ön Değerlendirme ile Güvenli Kurulum:</strong> Randevu öncesi adres, kat ve bina cephesi fotoğrafı incelenerek aracın duracağı alan ve balkon erişimi netleştirilir.</li>
+      </ul>
+      <h2>Orhangazi Kiralık Asansör Teklifi İçin Gerekli Bilgiler</h2>
+      <p>Net fiyat teklifi; mahalle, kat sayısı, çalışma süresi ve taşınacak yük türüne göre belirlenir. WhatsApp veya telefon üzerinden adres ve cephe fotoğrafı paylaşarak aynı gün planlama ve fiyat bilgisi alabilirsiniz. Ayrıca <a href="/gemlik-kiralik-asansor" class="text-primary font-semibold hover:underline">Gemlik kiralık asansör</a> ve <a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Bursa kiralık asansör fiyatları</a> sayfalarımızı inceleyebilirsiniz.</p>`;
+  } else if (district.slug === "yenisehir" && service.slug === "kiralik-asansor") {
+    htmlContent = `<p><strong>Yenişehir kiralık asansör</strong> ve <strong>Yenişehir mobil asansör kiralama</strong> taleplerinizde; Yenigün, Kurtuluş, Çayır, Tabakhane, Ulucami ve Yolören mahallelerinde <strong>15. kata kadar</strong> operatörlü dış cephe asansörü kiralama hizmeti veriyoruz.</p>
+      <h2>Yenişehir'de Kiralık Mobil Asansör Kullanım Alanları</h2>
+      <ul>
+        <li><strong>Apartman ve Site Taşınmaları:</strong> Merdivenden indirilmesi zor ve çizilme riski yüksek mobilya, yatak odası takımı ve beyaz eşyaların dış cepheden güvenli şekilde taşınması.</li>
+        <li><strong>Kendi Aracıyla Taşınanlar İçin Operatörlü Destek:</strong> Nakliye kamyonunu kendisi organize eden aileler veya il dışından gelen taşıyıcılar için yalnızca dış cephe asansörü kiralama imkânı.</li>
+        <li><strong>İnşaat ve Daire Tadilatı:</strong> Üst katlara seramik, parke, alçıpan, pencere doğrama ve benzeri yapı malzemelerinin çıkarılması.</li>
+      </ul>
+      <h2>Yenişehir Kiralık Asansör Fiyatı Nasıl Belirlenir?</h2>
+      <p>Fiyatlandırma; mesafe, kat yüksekliği, tahmini çalışma süresi ve yük kapsamına göre hesaplanır. Kurulum uygunluğunu teyit etmek ve net fiyat almak için mahalle, kat ve bina cephesi fotoğrafını WhatsApp'tan paylaşabilirsiniz. Genel detaylar için <a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Bursa kiralık asansör fiyatları</a> ve <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfalarımıza göz atabilirsiniz.</p>`;
+  } else if (district.slug === "iznik" && service.slug === "kiralik-asansor") {
+    htmlContent = `<p><strong>İznik kiralık asansör</strong> ve <strong>İznik mobil asansör kiralama</strong> hizmetimizde; Selçuk Mahallesi, Eşrefzade, Mahmut Çelebi, Sur Dışı, Boyalıca ve Elbeyli çevresindeki konut ve iş yerleri için <strong>15. kata kadar</strong> operatör dahil dış cephe asansörü kiralama desteği sunuyoruz.</p>
+      <h2>İznik'te Dış Cephe Asansörü Kurulumunda Nelere Dikkat Edilir?</h2>
+      <ul>
+        <li><strong>Sokak Genişliği ve Yanaşma Kontrolü:</strong> İznik merkez ve göl çevresindeki dar sokaklı veya bahçeli binalarda, aracın konumlanacağı alan ve balkon/pencere açıklığı randevu öncesinde cephe fotoğrafı üzerinden değerlendirilir.</li>
+        <li><strong>Ev Eşyası, Beyaz Eşya ve Yazlık Taşıma:</strong> Merdivenlerden dönmeyen büyük mobilyalar ve beyaz eşyalar bina içine hasar vermeden doğrudan dış cepheden taşınır.</li>
+        <li><strong>Tadilat ve Malzeme Transferi:</strong> Üst kat daire tadilatlarında parke, fayans, cam balkon ve yapı malzemelerinin çıkarılmasında zaman ve iş gücü tasarrufu sağlar.</li>
+      </ul>
+      <h2>İznik Kiralık Asansör Fiyatı ve İletişim</h2>
+      <p>Ücret; adres/mesafe, kat sayısı, çalışma süresi ve taşınacak yükün türüne göre belirlenir. Mahalle, kat ve cephe fotoğrafınızı WhatsApp üzerinden göndererek uygunluk ve net fiyat bilgisi alabilirsiniz. Ayrıca <a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Bursa kiralık asansör fiyatları</a> ve <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfalarımızı inceleyebilirsiniz.</p>`;
   } else if (hasDistrictSearchContent && service.slug === "evden-eve-nakliyat") {
     htmlContent = `<p>${district.name} evden eve nakliyat talebinizde taşınacak eşya miktarı, iki adres arasındaki mesafe, katlar ve bina erişimi değerlendirilir. Evden eve taşıma için süre bazlı asansör kiralaması yerine, taşınmanın kapsamına göre ayrıca fiyat teklifi hazırlanır. Ücretsiz ekspertiz ve keşif ile ihtiyaç duyulan nakliye aracı, taşıma personeli ve asansör planlanır.</p>
       <h2>${district.name} ev taşıma teklifi için gerekli bilgiler</h2>
@@ -623,11 +673,12 @@ export default function ServicePageClient() {
     { q: "Teklif almak için cephe fotoğrafı gönderebilir miyim?", a: "Evet. Sokak ve bina cephesinin güncel fotoğrafı kurulum uygunluğunu önceden değerlendirmeye yardımcı olur." },
   ];
 
-  // İlçe içi çapraz otorite akışı (Ana buton kendi sitemizdeki tamamlayıcı hizmet sayfasına gider)
+  // İlçe içi çapraz otorite akışı (Ana buton kendi sitemizdeki indekslenen tamamlayıcı hizmet sayfasına gider)
+  const isFocusDistrict = ["bursa-merkez", "nilufer", "osmangazi", "yildirim", "mudanya", "gursu", "gemlik"].includes(district.slug);
   const isNakliyat = service.slug.includes("nakliyat") || service.slug.includes("tasima") || service.slug.includes("ev-tasima");
   const internalCrossHref = isNakliyat
     ? (district.slug === "bursa-merkez" ? "/" : `/${district.slug}-kiralik-asansor`)
-    : (district.slug === "bursa-merkez" ? "/bursa-evden-eve-nakliyat" : `/${district.slug}-evden-eve-nakliyat`);
+    : (!isFocusDistrict || district.slug === "bursa-merkez" ? "/bursa-evden-eve-nakliyat" : `/${district.slug}-evden-eve-nakliyat`);
 
   const internalCrossLabel = isNakliyat
     ? `${district.name} Kiralık Asansör & Saatlik Kiralama`
@@ -1013,19 +1064,38 @@ export default function ServicePageClient() {
             </div>
 
             <div className="bg-white dark:bg-navy-light rounded-2xl p-5 border-2 border-gray-200 dark:border-white/10">
-              <h3 className="font-display font-bold text-base text-gray-900 dark:text-white mb-4 pb-3 border-b-2 border-gray-200 dark:border-white/10">{district.name} {t('service_page.other_services', 'Diğer Hizmetler')}</h3>
+              <h3 className="font-display font-bold text-base text-gray-900 dark:text-white mb-4 pb-3 border-b-2 border-gray-200 dark:border-white/10">
+                {isFocusDistrict ? `${district.name} ${t('service_page.other_services', 'Diğer Hizmetler')}` : "Bursa Ana Hizmetlerimiz"}
+              </h3>
               <ul className="space-y-2">
-                {SERVICES.filter(s => s.slug !== service.slug && (
-                  ["kiralik-asansor", "saatlik-asansor-kiralama", "kiralik-asansor-fiyatlari", "evden-eve-nakliyat", "dis-cephe-esya-asansoru", "mobilya-tasima-asansoru"].includes(s.slug) ||
-                  (district.slug === "bursa-merkez" && ["insaat-malzemesi-tasima-asansoru", "moloz-indirme-asansoru", "cam-ve-pencere-tasima-asansoru", "beyaz-esya-tasima-asansoru", "ofis-tasimaciligi", "parca-esya-tasima"].includes(s.slug))
-                )).map(s => (
-                  <li key={s.slug}>
-                    <Link href={`/${district.slug}-${s.slug}`} className="flex items-center justify-between group py-1.5 text-gray-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium">
-                      <span className="truncate pr-4">{t(`services.${s.slug}.name`, s.name)}</span>
-                      <ArrowRight className="h-4 w-4 shrink-0 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all text-primary" />
-                    </Link>
-                  </li>
-                ))}
+                {isFocusDistrict ? (
+                  SERVICES.filter(s => s.slug !== service.slug && (
+                    ["kiralik-asansor", "saatlik-asansor-kiralama", "kiralik-asansor-fiyatlari", "evden-eve-nakliyat", "dis-cephe-esya-asansoru", "mobilya-tasima-asansoru"].includes(s.slug) ||
+                    (district.slug === "bursa-merkez" && ["insaat-malzemesi-tasima-asansoru", "moloz-indirme-asansoru", "cam-ve-pencere-tasima-asansoru", "beyaz-esya-tasima-asansoru", "ofis-tasimaciligi", "parca-esya-tasima"].includes(s.slug))
+                  )).map(s => (
+                    <li key={s.slug}>
+                      <Link href={`/${district.slug}-${s.slug}`} className="flex items-center justify-between group py-1.5 text-gray-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium">
+                        <span className="truncate pr-4">{t(`services.${s.slug}.name`, s.name)}</span>
+                        <ArrowRight className="h-4 w-4 shrink-0 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all text-primary" />
+                      </Link>
+                    </li>
+                  ))
+                ) : (
+                  [
+                    { href: "/", label: "Bursa Kiralık Asansör" },
+                    { href: "/bursa-merkez-kiralik-asansor-fiyatlari", label: "Kiralık Asansör Fiyatları" },
+                    { href: "/bursa-merkez-saatlik-asansor-kiralama", label: "Saatlik Asansör Kiralama" },
+                    { href: "/bursa-evden-eve-nakliyat", label: "Bursa Evden Eve Nakliyat" },
+                    { href: "/hizmet-bolgelerimiz", label: "Tüm Hizmet Bölgelerimiz" },
+                  ].map(item => (
+                    <li key={item.href}>
+                      <Link href={item.href} className="flex items-center justify-between group py-1.5 text-gray-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium">
+                        <span className="truncate pr-4">{item.label}</span>
+                        <ArrowRight className="h-4 w-4 shrink-0 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all text-primary" />
+                      </Link>
+                    </li>
+                  ))
+                )}
               </ul>
             </div>
 

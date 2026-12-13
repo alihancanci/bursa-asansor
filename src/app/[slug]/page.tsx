@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 import { DISTRICTS, SERVICES } from '@/data';
-import { FOCUS_DISTRICTS, FOCUS_DISTRICT_SERVICES, BURSA_MERKEZ_B2B_SERVICES } from '@/app/sitemap';
+import { FOCUS_DISTRICTS, FOCUS_DISTRICT_SERVICES, BURSA_MERKEZ_B2B_SERVICES, OUTER_KIRALIK_ASANSOR_DISTRICTS } from '@/app/sitemap';
 import ServicePageClient from './ServicePageClient';
 
 export const revalidate = 604800; // Sayfaları arka planda haftada 1 kez (7 gün) otomatik yenileyerek taze tutar.
@@ -135,10 +135,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       yildirim: "Yıldırım kiralık asansör ve saatlik mobil asansör kiralama. Millet, Erikli, Mesken, Teleferik'te 15. kata kadar taşıma: 0505 608 07 00.",
       mudanya: "Mudanya kiralık asansör ve saatlik asansör kiralama. Güzelyalı, Burgaz, Bademli, Halitpaşa'da 15. kata kadar operatörlü kurulum: 0505 608 07 00.",
       gursu: "Gürsu kiralık asansör ve mobil asansör kiralama. Kurtuluş, Yenidoğan, Zafer mahallelerinde 15. kata kadar güvenli kurulum: 0505 608 07 00.",
-      inegol: "İnegöl kiralık asansör ve saatlik asansör kiralama. Mobilya OSB, Ertuğrulgazi, Alanyurt ve Kemalpaşa'da 15. kata kadar kurulum: 0505 608 07 00.",
+      inegol: "İnegöl kiralık asansör ve mobil dış cephe asansörü kiralama. Alanyurt, Kemalpaşa, Mesudiye ve Akhisar'da 15. kata kadar kurulum: 0505 608 07 00.",
       gemlik: "Gemlik kiralık asansör ve saatlik asansör kiralama. Kumla, Kurşunlu, Hisar ve Eşref Dinçer'de 15. kata kadar operatörlü taşıma: 0505 608 07 00.",
-      yenisehir: "Yenişehir kiralık asansör ve saatlik asansör kiralama. Yenigün, Kurtuluş, Çayır mahallelerinde 15. kata kadar güvenli kurulum: 0505 608 07 00.",
-      orhangazi: "Orhangazi kiralık asansör ve saatlik asansör kiralama. Arapzade, Muradiye, Hürriyet mahallelerinde 15. kata kadar kurulum: 0505 608 07 00.",
+      karacabey: "Karacabey kiralık asansör ve mobil dış cephe asansörü kiralama. Emirsultan, Runguşpaşa, Yenice ve Esentepe'de 15. kata kadar kurulum: 0505 608 07 00.",
+      iznik: "İznik kiralık asansör ve mobil dış cephe asansörü kiralama. Selçuk, Eşrefzade, Mahmut Çelebi ve Boyalıca'da 15. kata kadar kurulum: 0505 608 07 00.",
+      yenisehir: "Yenişehir kiralık asansör ve mobil dış cephe asansörü kiralama. Yenigün, Kurtuluş ve Çayır mahallelerinde 15. kata kadar kurulum: 0505 608 07 00.",
+      orhangazi: "Orhangazi kiralık asansör ve mobil dış cephe asansörü kiralama. Arapzade, Muradiye ve Hürriyet mahallelerinde 15. kata kadar kurulum: 0505 608 07 00.",
     };
     description = districtDescriptions[district.slug] ?? `${district.name} kiralık asansör ve saatlik mobil asansör kiralama. 15. kata kadar güvenli kurulum ve fiyat için arayın: 0505 608 07 00.`;
   } else if (district.slug === "bursa-merkez" && service.slug === "kiralik-asansor-fiyatlari") {
@@ -188,10 +190,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // Uzak ilçeleri (İnegöl, Orhangazi, Kestel, Karacabey, Yenişehir vb.) ve zayıf kombinasyonları noindex yaparak
   // sitenin tüm otoritesini Bursa Merkez ve 6 Ana Hedef İlçenin (Mudanya, Nilüfer, Osmangazi, Yıldırım, Gürsu, Gemlik) sayfalarına odaklıyoruz.
   const isFocusDistrict = FOCUS_DISTRICTS.includes(district.slug);
+  const isOuterKiralikDistrict = OUTER_KIRALIK_ASANSOR_DISTRICTS.includes(district.slug);
   const allowedServices = district.slug === "bursa-merkez"
     ? [...FOCUS_DISTRICT_SERVICES, ...BURSA_MERKEZ_B2B_SERVICES]
     : isFocusDistrict
     ? FOCUS_DISTRICT_SERVICES
+    : isOuterKiralikDistrict
+    ? ["kiralik-asansor"]
     : [];
   const isCannibalizingNakliyat =
     ["mudanya", "nilufer", "osmangazi", "yildirim", "gursu", "inegol", "gemlik"].includes(district.slug) &&
@@ -235,6 +240,8 @@ export default async function ServicePage({ params }: Props) {
     return <ServicePageClient />;
   }
 
+  const isFocusDistrict = FOCUS_DISTRICTS.includes(district.slug);
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -244,12 +251,19 @@ export default async function ServicePage({ params }: Props) {
         "@id": `https://bursakiralikasansor.com/${fullSlug}#webpage`,
         "url": `https://bursakiralikasansor.com/${fullSlug}`,
         "name": `${district.name} ${service.name} | Bursa Kiralık Asansör CNC Evden Eve Nakliyat`,
-        "relatedLink": [
-          `https://bursakiralikasansor.com/${district.slug === "bursa-merkez" ? "" : `${district.slug}-kiralik-asansor`}`,
-          `https://bursakiralikasansor.com/${district.slug}-saatlik-asansor-kiralama`,
-          `https://bursakiralikasansor.com/${district.slug}-kiralik-asansor-fiyatlari`,
-          `https://bursakiralikasansor.com/${district.slug === "bursa-merkez" ? "bursa-evden-eve-nakliyat" : `${district.slug}-evden-eve-nakliyat`}`
-        ]
+        "relatedLink": isFocusDistrict
+          ? [
+              `https://bursakiralikasansor.com/${district.slug === "bursa-merkez" ? "" : `${district.slug}-kiralik-asansor`}`,
+              `https://bursakiralikasansor.com/${district.slug}-saatlik-asansor-kiralama`,
+              `https://bursakiralikasansor.com/${district.slug}-kiralik-asansor-fiyatlari`,
+              `https://bursakiralikasansor.com/${district.slug === "bursa-merkez" ? "bursa-evden-eve-nakliyat" : `${district.slug}-evden-eve-nakliyat`}`
+            ]
+          : [
+              `https://bursakiralikasansor.com/${district.slug}-kiralik-asansor`,
+              "https://bursakiralikasansor.com/",
+              "https://bursakiralikasansor.com/bursa-merkez-kiralik-asansor-fiyatlari",
+              "https://bursakiralikasansor.com/bursa-evden-eve-nakliyat"
+            ]
       },
       // Sayfaya özgü hizmet bilgisi; işletme kimliği ana sayfadaki Organization kaydına bağlanır.
       {
@@ -279,40 +293,51 @@ export default async function ServicePage({ params }: Props) {
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": `${district.name} Asansör Kiralama ve Nakliyat Çözümleri`,
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": `${district.name} Kiralık Asansör & Mobil Asansör Kiralama`,
-                "url": `https://bursakiralikasansor.com/${district.slug}-kiralik-asansor`
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": `${district.name} Saatlik Asansör Kiralama`,
-                "url": `https://bursakiralikasansor.com/${district.slug}-saatlik-asansor-kiralama`
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": `${district.name} Kiralık Asansör Fiyatları`,
-                "url": `https://bursakiralikasansor.com/${district.slug}-kiralik-asansor-fiyatlari`
-              }
-            },
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "Service",
-                "name": `${district.name} Evden Eve Nakliyat & Asansörlü Ev Taşıma`,
-                "url": `https://bursakiralikasansor.com/${district.slug}-evden-eve-nakliyat`
-              }
-            }
-          ]
+          "itemListElement": isFocusDistrict
+            ? [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": `${district.name} Kiralık Asansör & Mobil Asansör Kiralama`,
+                    "url": `https://bursakiralikasansor.com/${district.slug}-kiralik-asansor`
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": `${district.name} Saatlik Asansör Kiralama`,
+                    "url": `https://bursakiralikasansor.com/${district.slug}-saatlik-asansor-kiralama`
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": `${district.name} Kiralık Asansör Fiyatları`,
+                    "url": `https://bursakiralikasansor.com/${district.slug}-kiralik-asansor-fiyatlari`
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": `${district.name} Evden Eve Nakliyat & Asansörlü Ev Taşıma`,
+                    "url": `https://bursakiralikasansor.com/${district.slug}-evden-eve-nakliyat`
+                  }
+                }
+              ]
+            : [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": `${district.name} Kiralık Asansör & Mobil Asansör Kiralama`,
+                    "url": `https://bursakiralikasansor.com/${district.slug}-kiralik-asansor`
+                  }
+                }
+              ]
         }
       },
       // Breadcrumb navigasyonu

@@ -20,6 +20,15 @@ export const FOCUS_DISTRICTS = [
   "gemlik",
 ];
 
+// Yalnızca tek ana kiralik-asansor sayfası indekslenecek 5 dış ilçe
+export const OUTER_KIRALIK_ASANSOR_DISTRICTS = [
+  "karacabey",
+  "inegol",
+  "orhangazi",
+  "yenisehir",
+  "iznik",
+];
+
 // Ana Hedef İlçelerde İndekslenecek Ticari Hizmetler
 export const FOCUS_DISTRICT_SERVICES = [
   "kiralik-asansor",
@@ -117,12 +126,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const servicePages: MetadataRoute.Sitemap = [];
   for (const district of DISTRICTS) {
     const isFocusDistrict = FOCUS_DISTRICTS.includes(district.slug);
-    // Uzak ilçeleri (İnegöl, Orhangazi, Kestel, Yenişehir, Dağ ilçeleri vb.) indeks ve sitemap dışı bırakarak
-    // tüm Google tarama bütçesini ve yerel otoriteyi 6 ana hedef ilçeye (Mudanya, Nilüfer, Osmangazi, Yıldırım, Gürsu, Gemlik) odaklıyoruz.
+    const isOuterKiralikDistrict = OUTER_KIRALIK_ASANSOR_DISTRICTS.includes(district.slug);
     const allowedServices = district.slug === "bursa-merkez"
       ? [...FOCUS_DISTRICT_SERVICES, ...BURSA_MERKEZ_B2B_SERVICES]
       : isFocusDistrict
       ? FOCUS_DISTRICT_SERVICES
+      : isOuterKiralikDistrict
+      ? ["kiralik-asansor"]
       : [];
 
     for (const service of SERVICES) {
@@ -157,7 +167,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         continue;
       }
 
-      let pagePriority = isFocusDistrict ? 0.8 : 0.65;
+      let pagePriority = isFocusDistrict ? 0.8 : isOuterKiralikDistrict ? 0.75 : 0.65;
 
       if (PRIMARY_AUTHORITY_SLUGS.includes(pageSlug)) {
         pagePriority = 0.98;

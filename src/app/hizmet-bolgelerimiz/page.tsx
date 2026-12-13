@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { DISTRICTS, SERVICES } from '@/data';
-import { FOCUS_DISTRICTS, FOCUS_DISTRICT_SERVICES, CORE_SERVICES_ALL_DISTRICTS } from '@/app/sitemap';
+import { FOCUS_DISTRICTS, FOCUS_DISTRICT_SERVICES, CORE_SERVICES_ALL_DISTRICTS, OUTER_KIRALIK_ASANSOR_DISTRICTS } from '@/app/sitemap';
 import { ArrowRight, MapPin } from 'lucide-react';
 import { getCanonicalUrl } from '@/lib/seo';
 
@@ -58,6 +58,8 @@ export default function ServiceAreasPage() {
                 {SERVICES.filter((service) => {
                   const allowed = FOCUS_DISTRICTS.includes(district.slug)
                     ? FOCUS_DISTRICT_SERVICES
+                    : OUTER_KIRALIK_ASANSOR_DISTRICTS.includes(district.slug)
+                    ? ["kiralik-asansor"]
                     : CORE_SERVICES_ALL_DISTRICTS;
                   return allowed.includes(service.slug);
                 }).map((service) => {
