@@ -24,14 +24,14 @@ export default function AboutPageClient() {
         <div className="absolute inset-0 opacity-20 bg-cover bg-center" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&q=80')" }} />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/80 to-transparent" />
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
+          <div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white mb-6">
               Hakkımızda | <span className="text-primary">Bursa Kiralık Asansör CNC Evden Eve Nakliyat</span>
             </h1>
             <p className="text-xl text-slate-200 max-w-2xl mx-auto font-light">
               <span className="text-primary font-semibold">Bursa Kiralık Asansör CNC</span> Evden Eve Nakliyat
             </p>
-          </motion.div>
+          </div>
         </div>
       </section>
 

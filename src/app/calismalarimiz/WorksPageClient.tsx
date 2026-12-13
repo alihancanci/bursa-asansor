@@ -86,12 +86,12 @@ export default function WorksPageClient() {
             <ImageIcon className="w-4 h-4" />
             <span className="text-xs font-bold uppercase tracking-wider">{t('references.title', 'Çalışmalarımız')}</span>
           </motion.div>
-          <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="text-4xl md:text-6xl font-display font-black text-black dark:text-white mb-6 italic">
+          <h1 className="text-4xl md:text-6xl font-display font-black text-black dark:text-white mb-6 italic">
             Bursa Kiralık Asansör Çalışmalarımız &amp; Saha Referansları
-          </motion.h1>
-          <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="text-xl text-gray-800 dark:text-slate-300 max-w-3xl">
+          </h1>
+          <p className="text-xl text-gray-800 dark:text-slate-300 max-w-3xl">
             Nilüfer, Mudanya, Osmangazi, Yıldırım ve Gürsu başta olmak üzere Bursa&apos;nın 17 ilçesinde 15. kata kadar gerçekleştirdiğimiz mobil asansör kurulumları ve evden eve nakliyat operasyonlarımız.
-          </motion.p>
+          </p>
         </div>
         <h2 className="sr-only">Çalışma Örneklerimiz</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">

@@ -33,7 +33,7 @@ export default function BlogPostClient({ post }: { post: BlogPost }) {
           <div className="flex items-center gap-3 mb-6">
             <span className="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-bold">{post.category}</span>
           </div>
-          <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="text-3xl md:text-5xl font-display font-bold mb-8 text-secondary dark:text-white leading-tight">{post.title}</motion.h1>
+          <h1 className="text-3xl md:text-5xl font-display font-bold mb-8 text-secondary dark:text-white leading-tight">{post.title}</h1>
           <div className="flex flex-wrap items-center gap-6 text-sm text-slate-600 dark:text-slate-400">
             <span className="flex items-center gap-2"><User className="w-4 h-4" /> {post.author}</span>
             <span className="flex items-center gap-2"><Calendar className="w-4 h-4" /> {post.date}</span>

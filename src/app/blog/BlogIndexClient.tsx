@@ -13,12 +13,12 @@ export default function BlogIndexClient() {
       <Breadcrumbs items={[{ name: "Blog", path: "/blog" }]} />
       <section className="pt-32 pb-16 bg-slate-50 dark:bg-navy/30 border-b border-slate-200 dark:border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <motion.h1 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="text-4xl md:text-5xl font-display font-bold mb-6 text-secondary dark:text-white">
+          <h1 className="text-4xl md:text-5xl font-display font-bold mb-6 text-secondary dark:text-white">
             Nakliyat & <span className="text-primary">Taşınma Rehberi</span>
-          </motion.h1>
-          <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="text-lg text-slate-700 dark:text-slate-300 max-w-2xl mx-auto">
+          </h1>
+          <p className="text-lg text-slate-700 dark:text-slate-300 max-w-2xl mx-auto">
             Türkiye&apos;nin en kapsamlı asansörlü taşımacılık ve evden eve nakliyat bilgi arşivi. Sorunsuz bir taşınma süreci için uzman tavsiyeleri.
-          </motion.p>
+          </p>
         </div>
       </section>
       <section className="py-20 bg-white dark:bg-background">

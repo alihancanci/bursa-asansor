@@ -9,7 +9,6 @@ import { CTASection } from "@/components/CTASection";
 import { FeaturesBar } from "@/components/FeaturesBar";
 import { Testimonials } from "@/components/Testimonials";
 import { ChevronRight, ArrowRight, CheckCircle2, Phone, MessageCircle, AlertTriangle, MapPin, Truck, UserCheck, Zap, Building2, ShieldCheck, ExternalLink } from "lucide-react";
-import { motion } from "framer-motion";
 import {  } from "@/lib/seo";
 import { trackPhoneClick, trackWhatsAppClick } from "@/lib/analytics";
 
@@ -685,16 +684,16 @@ export default function ServicePageClient() {
           />
         </div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <motion.h1 initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="text-4xl sm:text-5xl md:text-6xl font-display font-extrabold text-white leading-tight mb-4">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-display font-extrabold text-white leading-tight mb-4">
             {district.name} <span className="text-primary">{service.slug === 'kiralik-asansor' ? 'Kiralık Asansör' : serviceName}</span>
             <span className="block text-2xl sm:text-3xl font-semibold text-slate-300 mt-2 leading-snug">{neighborhoodStr} ve çevresi</span>
-          </motion.h1>
-          <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="text-xl text-slate-200 leading-relaxed max-w-2xl mb-8">
+          </h1>
+          <p className="text-xl text-slate-200 leading-relaxed max-w-2xl mb-8">
             {service.slug === 'kiralik-asansor' 
               ? `${district.name} için mobil dış cephe asansörü kiralama. Kurulum uygunluğu; adres, bina cephesi, kat ve taşınacak yüke göre değerlendirilir.`
               : serviceShortDesc}
-          </motion.p>
-          <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }} className="flex flex-col sm:flex-row gap-4 max-w-lg">
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 max-w-lg">
             <a 
               href={`tel:${PHONE_NUMBER.replace(/\D/g, '')}`} 
               onClick={() => trackPhoneClick(`${district.name} Hero`)}
@@ -711,7 +710,7 @@ export default function ServicePageClient() {
             >
               <MessageCircle className="w-6 h-6" /> {t('common.whatsapp_message', 'WhatsApp')}
             </a>
-          </motion.div>
+          </div>
         </div>
       </div>
       
