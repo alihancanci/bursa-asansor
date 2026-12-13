@@ -80,7 +80,7 @@ export function Footer() {
                     <Star className="w-3.5 h-3.5 fill-amber-400" />
                     <Star className="w-3.5 h-3.5 fill-amber-400" />
                   </div>
-                  <span className="text-xs text-amber-300 font-bold">4.9 / 5.0 Google Puanı</span>
+                  <span className="text-xs text-amber-300 font-bold">5.0 / 5.0 · 14 Yorum</span>
                 </div>
                 <span className="text-[11px] text-slate-300 underline group-hover:text-white transition-colors">Yorum Yaz ↗</span>
               </a>

@@ -96,12 +96,12 @@ export default function HomePageClient() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-5 inline-flex items-center gap-2 rounded-xl bg-white/95 px-4 py-2.5 text-sm font-bold text-slate-900 shadow-sm hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-                aria-label="Google İşletme Profilimizi açın: 5 üzerinden 5 yıldız, 11 yorum"
+                aria-label="Google İşletme Profilimizi açın: 5 üzerinden 5.0 yıldız, 14 yorum"
               >
                 <span className="inline-flex text-amber-500" aria-hidden="true">
                   {Array.from({ length: 5 }, (_, index) => <Star key={index} className="h-4 w-4 fill-current" />)}
                 </span>
-                <span>Google’da 5,0 / 5 · 11 yorum</span>
+                <span>Google’da 5.0 / 5 · 14 yorum</span>
                 <ExternalLink className="h-3.5 w-3.5 text-slate-500" aria-hidden="true" />
               </a>
 
