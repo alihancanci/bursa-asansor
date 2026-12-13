@@ -385,7 +385,7 @@ export default function HomePageClient() {
         </div>
       </section>
 
-      {/* Kardeş Kuruluş & VIP Evden Eve Nakliyat Backlink Bölümü (Anasayfa Otorite Bağlantısı) */}
+      {/* Bursa Evden Eve Nakliyat & 6 Ana İlçe İç Otorite Bölümü */}
       <section className="py-16 bg-gradient-to-br from-slate-900 via-[#071320] to-slate-950 text-white border-y border-white/10 relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="bg-white/5 border border-white/10 rounded-3xl p-6 sm:p-10 backdrop-blur-sm">
@@ -393,24 +393,14 @@ export default function HomePageClient() {
               <div className="max-w-3xl">
                 <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/20 text-primary text-xs font-bold uppercase tracking-wider mb-4 border border-primary/30">
                   <ShieldCheck className="w-4 h-4" />
-                  Resmi Kardeş Kuruluşumuz &amp; VIP Taşımacılık Çözüm Ortağımız
+                  15. Kata Kadar Asansörlü &amp; Marangozlu Ev Taşıma
                 </div>
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-display font-extrabold text-white mb-4">
-                  Bursa VIP Evden Eve Nakliyat
+                  Bursa Evden Eve Nakliyat ve Anahtar Teslim Taşıma
                 </h2>
                 <p className="text-slate-300 text-base sm:text-lg leading-relaxed mb-6">
-                  <strong>Bursa Kiralık Asansör CNC</strong> olarak dış cephe asansör filomuzla hizmet sunarken; komple anahtar teslim ev taşıma, lüks ambalajlama ve marangozlu mobilya demontaj/montaj işlemlerinde kardeş markamız{' '}
-                  <a 
-                    href="https://www.bursavipevdeneve.com" 
-                    target="_blank" 
-                    rel="noopener"
-                    className="text-primary font-bold hover:underline inline-flex items-center gap-1"
-                    title="Bursa VIP Evden Eve Nakliyat Resmi Sitesi"
-                  >
-                    Bursa VIP Evden Eve Nakliyat
-                    <ExternalLink className="w-4 h-4 inline" />
-                  </a>
-                  {' '}ile ortak çağrı merkezimiz (<a href="tel:05056080700" className="text-white font-bold hover:text-primary underline">0505 608 07 00</a>) üzerinden 7/24 koordineli çalışmaktayız.
+                  <strong>Bursa Kiralık Asansör CNC</strong> olarak yalnızca dış cephe mobil asansör kiralama değil; kapalı çelik kasa araçlarımız, ambalajlı taşıma ekibimiz ve marangoz desteğimizle 6 ana ilçede komple <strong>asansörlü evden eve nakliyat</strong> hizmeti de sunuyoruz. Ücretsiz keşif ve sabit fiyat teklifi için 7/24{' '}
+                  <a href="tel:05056080700" className="text-white font-bold hover:text-primary underline">0505 608 07 00</a> hattımızdan ulaşabilirsiniz.
                 </p>
                 <div className="flex flex-wrap items-center gap-2.5 text-xs font-semibold">
                   <span className="text-slate-400 py-1">6 Ana İlçe Nakliyat &amp; Asansör Sayfalarımız:</span>
@@ -425,15 +415,13 @@ export default function HomePageClient() {
               </div>
 
               <div className="shrink-0 flex flex-col sm:flex-row lg:flex-col gap-4 w-full sm:w-auto">
-                <a
-                  href="https://www.bursavipevdeneve.com"
-                  target="_blank"
-                  rel="noopener"
+                <Link
+                  href="/bursa-evden-eve-nakliyat"
                   className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-orange-600 text-white font-extrabold px-8 py-4 rounded-2xl transition-all shadow-xl shadow-primary/20 text-base text-center"
                 >
-                  <span>bursavipevdeneve.com Ziyaret Et</span>
+                  <span>Evden Eve Nakliyat Detayları</span>
                   <ArrowRight className="w-5 h-5" />
-                </a>
+                </Link>
                 <a
                   href="tel:05056080700"
                   className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-2xl transition-all border border-white/15 text-base text-center"

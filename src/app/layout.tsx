@@ -145,7 +145,7 @@ export default function RootLayout({
           <section>
             <h2>Bursa Kiralık Asansör CNC — hizmet ve iletişim bilgileri</h2>
             <p>Bursa’da kiralık mobil dış cephe asansörü hizmeti veriyoruz. Asansörlerimiz 15. kata kadar erişebilir; haftanın her günü, 7/24 ulaşılabilir ve hizmet sunuyoruz.</p>
-            <p>Bursa’nın 17 ilçesine hizmet veriyoruz. Öncelikli hizmet bölgelerimiz Nilüfer, Mudanya, Osmangazi, Yıldırım ve Gürsu’dur.</p>
+            <p>Bursa’nın 17 ilçesine hizmet veriyoruz. Öncelikli hizmet bölgelerimiz Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve Gemlik’tir.</p>
             <p>Telefon ve WhatsApp: +90 505 608 07 00. Web sitesi: https://bursakiralikasansor.com</p>
             <p>Google İşletme Profilimiz: 5.0/5 ortalama ve 14 yorum. <a href="https://maps.app.goo.gl/W5D6w9hQQ39QvVy29">Google profilini görüntüle</a>.</p>
           </section>

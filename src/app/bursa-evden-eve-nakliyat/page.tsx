@@ -8,7 +8,6 @@ import {
   Clock, 
   ShieldCheck, 
   Truck, 
-  ExternalLink, 
   ArrowRight, 
   Sparkles, 
   Boxes, 
@@ -79,6 +78,44 @@ const jsonLd = {
         { "@type": "AdministrativeArea", "name": "Mudanya", "containedInPlace": { "@type": "City", "name": "Bursa" } },
         { "@type": "AdministrativeArea", "name": "Gürsu", "containedInPlace": { "@type": "City", "name": "Bursa" } },
         { "@type": "AdministrativeArea", "name": "Gemlik", "containedInPlace": { "@type": "City", "name": "Bursa" } }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://bursakiralikasansor.com/bursa-evden-eve-nakliyat#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Bursa evden eve nakliyat fiyatları nasıl belirlenir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bursa Kiralık Asansör CNC'de fiyatlar eşyaların oda sayısı (1+1, 2+1, 3+1), kat yüksekliği, binaların dış cephe asansörü kurulum durumu ve iki adres arası mesafeye göre hesaplanır. Ücretsiz keşif ve sabit fiyat teklifi için 0505 608 07 00 numaramızdan ulaşabilirsiniz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bursa'da hangi ilçelerde asansörlü evden eve nakliyat yapıyorsunuz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve Gemlik başta olmak üzere Bursa'nın tüm ilçelerinde 7/24 asansörlü, marangozlu ve ambalajlı evden eve nakliyat hizmeti sunuyoruz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Taşınma günü ekstra bir masraf çıkar mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Yapılan keşif ve karşılıklı taşıma planlaması mutabakatında belirtilen rakam sabittir. Eşya yükleme sonrasında ek bir ücret talep edilmez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hangi katlara kadar asansörlü taşıma yapabiliyorsunuz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bursa genelinde 15. kata kadar (yaklaşık 45-50 metre) hidrolik teleskopik mobil asansörlerimizle operatörlü hizmet sunmaktayız."
+          }
+        }
       ]
     }
   ]
@@ -209,16 +246,7 @@ export default function BursaEvdenEveNakliyatPage() {
                 <strong>Bursa asansörlü nakliyat</strong> ve <strong>Bursa evden eve nakliyat</strong> süreçlerinde Nilüfer&apos;in yüksek katlı siteleri, Mudanya ve Güzelyalı&apos;nın sahil apartmanları ile Osmangazi ve Yıldırım&apos;ın dar sokakları profesyonel dış cephe ekipmanı gerektirir. Klasik merdiven taşıma yöntemleri hem apartman duvarlarında hasara hem de eşyaların sürtünerek çizilmesine yol açarken, <strong>Bursa evden eve asansör</strong> sistemimiz eşyalarınızı doğrudan balkondan kapalı çelik kasa nakliye kamyonumuza indirir.
               </p>
               <p>
-                <strong>Asansörlü taşımacılık fiyatları Bursa</strong> genelinde; taşınacak evin oda sayısına (1+1, 2+1, 3+1, 4+1 veya villa), iki adres arasındaki ilçe/mahalle mesafesine, kaçıncı kata (2. kattan 15. kata kadar) asansör kurulacağına ve marangozlu ambalaj kapsamına göre belirlenir. Yalnızca dış cephe asansörü kiralamak isteyen müşterilerimiz için <Link href="/" className="text-primary font-bold hover:underline">Bursa kiralık asansör</Link> saatlik/günlük kiralama seçeneğimiz; komple anahtar teslim ev taşıma arayan müşterilerimiz için ise kardeş kuruluşumuz{' '}
-                <a
-                  href="https://bursavipevdeneve.com"
-                  target="_blank"
-                  rel="noopener"
-                  className="text-primary font-bold hover:underline"
-                >
-                  Bursa VIP Evden Eve Nakliyat
-                </a>
-                {' '}ile entegre tam paket çözümlerimiz mevcuttur.
+                <strong>Asansörlü taşımacılık fiyatları Bursa</strong> genelinde; taşınacak evin oda sayısına (1+1, 2+1, 3+1, 4+1 veya villa), iki adres arasındaki ilçe/mahalle mesafesine, kaçıncı kata (2. kattan 15. kata kadar) asansör kurulacağına ve marangozlu ambalaj kapsamına göre belirlenir. Yalnızca dış cephe asansörü kiralamak isteyen müşterilerimiz için <Link href="/" className="text-primary font-bold hover:underline">Bursa kiralık asansör</Link> ve <Link href="/bursa-merkez-kiralik-asansor-fiyatlari" className="text-primary font-bold hover:underline">Bursa kiralık asansör fiyatları</Link> saatlik/günlük seçeneklerimiz; komple anahtar teslim ev taşıma arayan müşterilerimiz için ise <strong>Bursa Kiralık Asansör CNC</strong> uzman ekibimizle tam paket nakliyat çözümlerimiz mevcuttur.
               </p>
             </div>
 
@@ -377,8 +405,8 @@ export default function BursaEvdenEveNakliyatPage() {
                   a: 'Fiyatlar eşyaların oda sayısı (1+1, 2+1, 3+1), kat yüksekliği, binaların asansör kurulum durumu ve iki adres arası mesafeye göre hesaplanır. Net ve sabit fiyat için 0505 608 07 00 numaramızdan ücretsiz keşif alabilirsiniz.'
                 },
                 {
-                  q: 'Kardeş kuruluşunuz Bursa VIP Evden Eve Nakliyat ile nasıl çalışıyorsunuz?',
-                  a: 'Bursa Kiralık Asansör CNC ve Bursa VIP Evden Eve Nakliyat (bursavipevdeneve.com) aynı aileye ait entegre işletmelerdir. VIP standarttaki ev taşımalarında Bursa VIP Nakliyat ekibi ambalaj ve taşıma operasyonunu yönetirken, firmamız dış cephe mobil asansör desteğini kesintisiz sağlar.'
+                  q: 'Bursa\'da hangi ilçelerde asansörlü evden eve nakliyat yapıyorsunuz?',
+                  a: 'Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve Gemlik başta olmak üzere Bursa\'nın tüm ilçelerinde 7/24 asansörlü, marangozlu ve ambalajlı evden eve nakliyat hizmeti sunuyoruz.'
                 },
                 {
                   q: 'Taşınma günü ekstra bir masraf çıkar mı?',
@@ -404,40 +432,28 @@ export default function BursaEvdenEveNakliyatPage() {
             </div>
           </section>
 
-          {/* Sister Brand Reference Card (Moved below core content to preserve page authority) */}
+          {/* Sadece Asansör Kiralama Yönlendirme Kartı */}
           <section>
             <div className="bg-white dark:bg-slate-800 rounded-3xl p-6 sm:p-8 shadow-sm border border-slate-200 dark:border-slate-700 flex flex-col md:flex-row items-center justify-between gap-6">
               <div className="space-y-2 text-left">
                 <div className="inline-flex items-center gap-2 bg-orange-500/10 text-primary text-xs font-bold px-3 py-1 rounded-lg">
                   <ShieldCheck className="w-4 h-4" />
-                  Kardeş Kuruluş &amp; VIP Paket Desteği
+                  Saatlik &amp; Günlük Mobil Asansör Desteği
                 </div>
                 <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white">
-                  Bursa VIP Evden Eve Nakliyat
+                  Sadece Dış Cephe Asansörü mü Lazım?
                 </h2>
                 <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl">
-                  Aynı kurumsal çatıda ve aynı iletişim hattında (<strong>0505 608 07 00</strong>) çalıştığımız kardeş markamız{' '}
-                  <a 
-                    href="https://bursavipevdeneve.com" 
-                    target="_blank" 
-                    rel="noopener"
-                    className="text-primary font-bold hover:underline inline-flex items-center gap-1"
-                  >
-                    Bursa VIP Evden Eve Nakliyat
-                    <ExternalLink className="w-3.5 h-3.5 inline" />
-                  </a>
-                  , lüks ambalajlama ve anahtar teslim VIP taşımacılık paketlerinde çözüm ortağımızdır.
+                  Kendi nakliye aracınız veya taşıma ekibiniz varsa, <strong>Bursa Kiralık Asansör CNC</strong> üzerinden 15. kata kadar operatör dahil saatlik ya da günlük mobil asansör kiralayabilirsiniz. 7/24 çağrı hattı: <strong>0505 608 07 00</strong>.
                 </p>
               </div>
-              <a
-                href="https://bursavipevdeneve.com"
-                target="_blank"
-                rel="noopener"
+              <Link
+                href="/bursa-merkez-kiralik-asansor-fiyatlari"
                 className="shrink-0 inline-flex items-center gap-2 bg-slate-900 hover:bg-black text-white dark:bg-primary dark:hover:bg-orange-600 font-bold px-6 py-3.5 rounded-xl transition-all shadow-md text-sm sm:text-base"
               >
-                <span>VIP Nakliyat Detayları</span>
+                <span>Kiralık Asansör Fiyatları</span>
                 <ArrowRight className="w-4 h-4" />
-              </a>
+              </Link>
             </div>
           </section>
 

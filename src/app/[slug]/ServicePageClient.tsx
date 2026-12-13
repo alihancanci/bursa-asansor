@@ -8,8 +8,8 @@ import { DISTRICTS, PHONE_NUMBER, SERVICES, WHATSAPP_LINK, USPS } from "@/data";
 import { CTASection } from "@/components/CTASection";
 import { FeaturesBar } from "@/components/FeaturesBar";
 import { Testimonials } from "@/components/Testimonials";
-import { ChevronRight, ArrowRight, CheckCircle2, Phone, MessageCircle, AlertTriangle, MapPin, Truck, UserCheck, Zap, Building2, ShieldCheck, ExternalLink } from "lucide-react";
-import {  } from "@/lib/seo";
+import { ChevronRight, ArrowRight, CheckCircle2, Phone, MessageCircle, AlertTriangle, MapPin, Truck, UserCheck, Zap, Building2, ShieldCheck } from "lucide-react";
+import { getDistrictFaqs } from "@/lib/district-faqs";
 import { trackPhoneClick, trackWhatsAppClick } from "@/lib/analytics";
 
 export default function ServicePageClient() {
@@ -620,58 +620,7 @@ export default function ServicePageClient() {
     `;
   }
 
-  const targetedFaqs = district.slug === "bursa-merkez" && service.slug === "kiralik-asansor-fiyatlari" ? [
-    { q: "2026 Bursa kiralık asansör ve eşya taşıma asansörü fiyatları neye göre hesaplanır?", a: "Fiyat; kurulum yapılacak kat yüksekliği (2. kattan 15. kata kadar), kullanım süresi (tek parça, saatlik, yarım gün veya tam gün), hizmet verilecek ilçe ve taşınacak yük türüne göre belirlenir. Adres ve kat bilgisini WhatsApp'tan paylaştığınızda 5 dakikada net fiyat verilir." },
-    { q: "Mobil asansör kiralama fiyatına operatör ve kurulum dahil mi?", a: "Evet. Tüm saatlik ve günlük kiralamalarımızda sertifikalı operatörümüz, aracın adrese gelmesi, 4 noktalı hidrolik denge kurulumu ve yakıt fiyata dahildir; iş bitiminde sürpriz ek ücret talep edilmez." },
-    { q: "Sadece tek parça koltuk, buzdolabı veya cam balkon için saatlik asansör kiralanabilir mi?", a: "Evet. Komple ev taşıma dışında merdivenden dönmeyen beyaz eşya, L koltuk, masif masa, çelik kapı, cam balkon ve parke/seramik çıkarımı için ekonomik tek seferlik veya saatlik kiralama yapıyoruz." },
-    { q: "Şehir dışından Bursa'ya gelen nakliye firmalarına saatlik asansör veriyor musunuz?", a: "Evet. Bursa dışından Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu veya Gemlik'e yük getiren tüm nakliye firmalarına 7/24 operatör dahil esnaf tarifesiyle saatlik mobil asansör desteği sağlıyoruz." },
-  ] : district.slug === "mudanya" && service.slug === "evden-eve-nakliyat" ? [
-    { q: "Mudanya evden eve nakliyat fiyatları 2026 yılında nasıl hesaplanır?", a: "Taşınacak dairenin veya villanın oda sayısı (1+1, 2+1, 3+1, 4+1), alınacak ve bırakılacak mahalleler (Güzelyalı, Bademli, Halitpaşa, Ömerbey vb.), kat durumu, dış cephe asansörü kurulumu ve marangoz/ambalaj kapsamına göre ücretsiz ekspertiz sonrası net ve sabit fiyat verilir." },
-    { q: "Güzelyalı ve Bademli'deki sitelerde dış cephe asansörüyle ev taşıyor musunuz?", a: "Evet. Güzelyalı sahil sitelerinde bina asansörünü kullanmadan 15. kata kadar dış cepheden yükleme yapıyoruz. Bademli ve Çağrışan'daki bahçeli villalarda ise yatay erişimli teleskopik asansörümüzle bahçe duvarı mesafesini aşarak balkon ve teraslara doğrudan ulaşıyoruz." },
-    { q: "Mudanya'dan Bursa merkeze (Nilüfer, Osmangazi) veya şehir dışına nakliyat var mı?", a: "Evet. Mudanya içi taşınmaların yanı sıra Mudanya – Nilüfer – Osmangazi – Yıldırım arası ve İstanbul başta olmak üzere şehirler arası sigortalı, marangozlu evden eve nakliyat hizmeti sunuyoruz." },
-    { q: "Eşyaların paketlenmesi ve mobilya söküm-kurulumu hizmete dahil mi?", a: "Anahtar teslim Mudanya evden eve nakliyat paketimizde tüm mobilyaların marangozumuz tarafından sökülüp yeni adreste kurulması, beyaz eşya ve koltukların balonlu patpat naylonla ambalajlanması fiyata dahildir." },
-  ] : district.slug === "mudanya" && (service.slug === "kiralik-asansor" || service.slug === "saatlik-asansor-kiralama" || service.slug === "kiralik-asansor-fiyatlari") ? [
-    { q: "Mudanya'da kiralık asansör kaçıncı kata kadar çıkıyor?", a: "Mudanya ve Güzelyalı'da hizmet veren teleskopik mobil asansör filomuz 2. kattan 15. kata (yaklaşık 45-50 metre yüksekliğe) ve 400 kg sepet kapasitesine kadar güvenli kurulum sağlamaktadır." },
-    { q: "Mudanya saatlik asansör kiralama ücretine operatör dahil mi?", a: "Evet. Saatlik veya günlük tüm mobil asansör kiralamalarımızda makineyi kullanan sertifikalı uzman operatörümüz fiyata dahildir; kurulum 20-30 dakikada tamamlanır." },
-    { q: "Güzelyalı ve Mudanya sahilinde rüzgarlı (poyraz) havalarda asansör kurulur mu?", a: "Araçlarımızda rüzgar hızı sensörü (anemometre) ve 4 noktalı hidrolik denge ayakları bulunur. Güvenli rüzgar limitleri dahilinde çelik ray sistemi balkona sabitlenerek sarsıntısız taşıma yapılır." },
-    { q: "Sadece tek parça koltuk, beyaz eşya, cam balkon veya inşaat malzemesi için asansör çağırabilir miyim?", a: "Kesinlikle evet. Komple ev taşıma dışında merdivenden sığmayan büyük mobilyalar, beyaz eşyalar, cam balkon panelleri, parke, seramik ve çatı/tadilat malzemeleri için saatlik kiralama yapabilirsiniz." },
-  ] : district.slug === "yildirim" && service.slug === "evden-eve-nakliyat" ? [
-    { q: "Yıldırım evden eve nakliyat fiyatı nasıl belirlenir?", a: "Eşya miktarı, iki adres arasındaki mesafe, katlar, erişim koşulları ve istenen taşıma hizmetleri değerlendirilir. Bu bilgileri paylaşarak adrese özel teklif isteyin." },
-    { q: "Yıldırım'da ev taşıma teklifi için hangi bilgileri göndermeliyim?", a: "Alınacak ve bırakılacak adresleri, katları, taşınma tarihini ve eşya listesini veya fotoğraflarını paylaşın. Asansör gerekiyorsa bina cephesi ve aracın duracağı alanın fotoğrafı uygunluk değerlendirmesine yardımcı olur." },
-    { q: "Evden eve nakliyat ile asansör kiralama aynı hizmet mi?", a: "Hayır. Asansör kiralama dış cepheden eşya taşıma ekipmanını ve operatörü kapsar. Komple ev taşıma için araç, taşıma personeli ve diğer ihtiyaçlar ayrıca planlanıp fiyatlandırılır." },
-  ] : district.slug === "nilufer" && hasDistrictSearchContent ? service.slug === "kiralik-asansor-fiyatlari" ? [
-    { q: "Nilüfer kiralık asansör fiyatı neden sitede yazmıyor?", a: "Ücret mesafeye, çalışma süresine ve kata göre değişir. Ücretsiz ekspertiz/keşif sonrası işinize özel teklif veriyoruz." },
-    { q: "Operatör ve taşıma ekibi fiyata dahil mi?", a: "Operatör asansör kiralamasına dahildir. İhtiyaca göre yükleme/taşıma personeli ve nakliye aracı da sağlayabiliriz." },
-    { q: "Saatlik ve günlük kiralama var mı?", a: "Evet. Mobil asansör saatlik veya günlük kiralanabilir. Evden eve taşıma için taşınmanın kapsamına göre ayrıca fiyat veriyoruz." },
-  ] : service.slug === "evden-eve-nakliyat" ? [
-    { q: "Nilüfer evden eve nakliyat fiyatı neye göre belirlenir?", a: "Mesafe, taşınmanın tahmini süresi, katlar ve taşınma kapsamı değerlendirilir. Fiyat öncesi ücretsiz ekspertiz/keşif yapıyoruz." },
-    { q: "Ekspertiz ve keşif ücretli mi?", a: "Hayır. Nilüfer’de fiyat teklifi hazırlamak için ekspertiz ve keşif ücretsizdir." },
-    { q: "Taşıma personeli ve nakliye aracı sağlıyor musunuz?", a: "Evet. Taşınma ihtiyacınıza göre yükleme/taşıma personeli ve nakliye aracı sağlayabiliyoruz." },
-  ] : [
-    { q: "Nilüfer’de asansör saatlik ve günlük kiralanıyor mu?", a: "Evet. Saatlik ve günlük kiralama seçeneklerimiz var; operatör kiralamaya dahildir." },
-    { q: "Nilüfer kiralık asansör fiyatı nasıl belirlenir?", a: "Ücret mesafe, çalışma süresi ve kata göre değişir. Ücretsiz ekspertiz/keşif sonrası size özel teklif sunuyoruz." },
-    { q: "Taşıma personeli ve araç da sağlayabilir misiniz?", a: "İhtiyaca göre yükleme/taşıma personeli ve nakliye aracı da sağlayabiliyoruz. Evden eve taşıma için ayrıca, taşınmanın kapsamına göre fiyat veriyoruz." },
-  ] : !hasDistrictSearchContent ? service.faqs : service.slug === "kiralik-asansor-fiyatlari" ? [
-    { q: `${district.name} kiralık asansör fiyatı neye göre hesaplanır?`, a: "Konum, kat, cephe ve kurulum koşulları, yükün türü ve miktarı ile kullanım süresi değerlendirilir." },
-    { q: "Fiyat teklifi için hangi bilgileri paylaşmalıyım?", a: "Mahalle veya adres, kat, yük bilgisi, tahmini süre ve talep edilen tarihi iletin. Cephe fotoğrafı ön değerlendirmeyi kolaylaştırır." },
-    { q: "Saatlik asansör kiralama seçeneği var mı?", a: "İşin kapsamını ve tahmini süreyi iletip saatlik veya farklı kullanım seçeneklerinin uygunluğunu sorun." },
-  ] : service.slug === "evden-eve-nakliyat" ? [
-    { q: `${district.name} evden eve nakliyat fiyatı neye göre belirlenir?`, a: "Eşya miktarı, iki adresin mesafesi, katlar, erişim koşulları, paketleme ve montaj ihtiyaçları birlikte değerlendirilir." },
-    { q: "Teklif almak için hangi bilgileri paylaşmalıyım?", a: "Alınacak ve bırakılacak adresleri, katları, eşya listesini veya fotoğraflarını ve taşınma tarihini paylaşın." },
-    { q: "Ev taşımada dış cephe asansörü kullanılabilir mi?", a: "Cephe erişimi, aracın duracağı alan ve çevredeki engeller uygunsa değerlendirilebilir. Uygunluk adres bazında teyit edilir." },
-  ] : service.slug === "evden-eve-asansorlu-nakliyat" ? [
-    { q: "Asansörlü nakliyat her binada yapılabilir mi?", a: "Hayır. Binanın cephesi, aracın kurulum alanı, balkon veya pencere erişimi ve çevredeki engeller önceden değerlendirilir." },
-    { q: "Fiyat teklifi için ne göndermeliyim?", a: "Mahalle veya adres, kat, taşınacak yükün türü ve miktarı, tarih ve cephe/sokak fotoğrafı paylaşın." },
-    { q: "Asansörlü nakliyat komple ev taşıma mıdır?", a: "Her zaman değil. Mobil asansör kullanımı ayrı bir hizmet olabilir; araç ve taşıma personeli ihtiyacınızı teklif talebinde belirtin." },
-  ] : service.slug === "saatlik-asansor-kiralama" ? [
-    { q: "Saatlik kiralama süresi ve ücreti nasıl belirlenir?", a: "Tahmini çalışma süresi ve işin kapsamı paylaşılınca fiyat ve minimum süre bilgisi verilir." },
-    { q: "Saatlik asansör her adreste kurulabilir mi?", a: "Hayır. Aracın duracağı alan, cephe erişimi ve çevredeki engeller kontrol edilir." },
-    { q: "Teklif için hangi bilgileri paylaşmalıyım?", a: "Konum, kat, yük türü ve miktarı, tahmini süre, tarih ve varsa cephe fotoğrafını iletin." },
-  ] : [
-    { q: "Mobil asansör her binaya kurulabilir mi?", a: "Hayır. Binanın cephesine erişim, aracın durabileceği alan ve çevredeki engeller kontrol edilmelidir." },
-    { q: "Kiralık asansör fiyatı için hangi bilgiler gerekli?", a: "Adres veya mahalle, kat, yükün türü ve miktarı, tahmini kullanım süresi ve planlanan tarih fiyat değerlendirmesine yardımcı olur." },
-    { q: "Teklif almak için cephe fotoğrafı gönderebilir miyim?", a: "Evet. Sokak ve bina cephesinin güncel fotoğrafı kurulum uygunluğunu önceden değerlendirmeye yardımcı olur." },
-  ];
+  const targetedFaqs = getDistrictFaqs(district.slug, district.name, service.slug, service.faqs);
 
   // İlçe içi çapraz otorite akışı (Ana buton kendi sitemizdeki indekslenen tamamlayıcı hizmet sayfasına gider)
   const isFocusDistrict = ["bursa-merkez", "nilufer", "osmangazi", "yildirim", "mudanya", "gursu", "gemlik"].includes(district.slug);
@@ -833,7 +782,7 @@ export default function ServicePageClient() {
               </div>
             )}
 
-            {/* İlçe İçi Çapraz Hizmet & Kardeş Marka Kartı */}
+            {/* İlçe İçi Çapraz Hizmet Kartı */}
             <section className="mb-14 p-6 md:p-8 bg-gradient-to-br from-slate-900 via-slate-900 to-[#071320] text-white border-2 border-primary/30 rounded-3xl shadow-xl relative overflow-hidden">
               <div className="absolute top-0 right-0 p-8 opacity-10 pointer-events-none">
                 <ShieldCheck className="w-32 h-32" />
@@ -845,7 +794,7 @@ export default function ServicePageClient() {
                     {vipBadge}
                   </div>
                   <span className="text-xs font-semibold text-slate-300">
-                    Ortak Çağrı Hattı: <a href="tel:05056080700" className="text-white hover:text-primary font-bold">0505 608 07 00</a>
+                    7/24 Çağrı Hattı: <a href={`tel:${PHONE_NUMBER.replace(/[^0-9+]/g, "")}`} className="text-white hover:text-primary font-bold">0505 608 07 00</a>
                   </span>
                 </div>
                 
@@ -855,7 +804,7 @@ export default function ServicePageClient() {
                 
                 <p className="text-slate-200 leading-relaxed mb-6 text-sm sm:text-base">
                   {vipDescription}{' '}
-                  {district.name} bölgesinde anahtar teslim VIP taşınma ayrıcalığı için uzman ekibimizle profesyonel nakliyat hizmetlerimizi tercih edebilirsiniz.
+                  {district.name} bölgesinde anahtar teslim taşınma ve dış cephe asansör desteği için Bursa Kiralık Asansör CNC uzman ekibimizi tercih edebilirsiniz.
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-center gap-3.5 pt-2">
@@ -866,15 +815,13 @@ export default function ServicePageClient() {
                     <span>{internalCrossLabel}</span>
                     <ArrowRight className="w-4 h-4" />
                   </Link>
-                  <a
-                    href="https://www.bursavipevdeneve.com"
-                    target="_blank"
-                    rel="noopener"
+                  <Link
+                    href="/bursa-merkez-kiralik-asansor-fiyatlari"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold px-5 py-3.5 rounded-xl transition-all border border-white/10 text-sm"
                   >
-                    <span>Bursa VIP Nakliyat Resmi Sitesi</span>
-                    <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
+                    <span>2026 Kiralık Asansör Fiyatları</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
                 </div>
               </div>
             </section>

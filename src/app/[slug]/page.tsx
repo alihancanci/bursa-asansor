@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import { DISTRICTS, SERVICES } from '@/data';
 import { FOCUS_DISTRICTS, FOCUS_DISTRICT_SERVICES, BURSA_MERKEZ_B2B_SERVICES, OUTER_KIRALIK_ASANSOR_DISTRICTS } from '@/app/sitemap';
+import { getDistrictFaqs } from '@/lib/district-faqs';
 import ServicePageClient from './ServicePageClient';
 
 export const revalidate = 604800; // Sayfaları arka planda haftada 1 kez (7 gün) otomatik yenileyerek taze tutar.
@@ -241,6 +242,7 @@ export default async function ServicePage({ params }: Props) {
   }
 
   const isFocusDistrict = FOCUS_DISTRICTS.includes(district.slug);
+  const pageFaqs = getDistrictFaqs(district.slug, district.name, service.slug, service.faqs);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -366,6 +368,20 @@ export default async function ServicePage({ params }: Props) {
           ] : [])
         ]
       },
+      ...(pageFaqs.length > 0 ? [
+        {
+          "@type": "FAQPage",
+          "@id": `https://bursakiralikasansor.com/${fullSlug}#faq`,
+          "mainEntity": pageFaqs.map((faq) => ({
+            "@type": "Question",
+            "name": faq.q,
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": faq.a
+            }
+          }))
+        }
+      ] : []),
     ]
   };
 

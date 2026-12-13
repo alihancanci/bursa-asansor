@@ -107,13 +107,42 @@ export default function HomePage() {
         ]
       },
       {
-        "@type": "Organization",
-        "@id": "https://bursavipevdeneve.com/#organization",
-        "name": "Bursa VIP Evden Eve Nakliyat",
-        "alternateName": "Bursa VIP Nakliyat",
-        "url": "https://bursavipevdeneve.com",
-        "telephone": "+905056080700",
-        "description": "Bursa VIP Evden Eve Nakliyat - Asansörlü, lüks ambalajlı, marangozlu ve VIP güvenceli ev taşıma hizmetleri. Bursa Kiralık Asansör güvencesiyle.",
+        "@type": "FAQPage",
+        "@id": "https://bursakiralikasansor.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Bursa'da kiralık asansör kaçıncı kata kadar çıkar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bursa Kiralık Asansör CNC filomuzdaki hidrolik teleskopik mobil dış cephe asansörleri 2. kattan 15. kata (yaklaşık 45–50 metre yüksekliğe) ve 400 kg sepet kapasitesine kadar güvenli kurulum sağlar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bursa kiralık asansör fiyatları nasıl belirlenir ve operatör dahil mi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fiyatlar kurulacak kat yüksekliği, ilçe/mahalle mesafesi, çalışma süresi (saatlik veya günlük) ve yük türüne göre belirlenir. Tüm kiralamalarda sertifikalı operatör ve kurulum fiyata dahildir. 7/24 net fiyat için +90 505 608 07 00 numarasından ulaşabilirsiniz."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bursa'nın hangi ilçelerinde 7/24 kiralık asansör ve nakliyat hizmeti veriyorsunuz?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve Gemlik öncelikli olmak üzere Bursa'nın tüm 17 ilçesinde 7/24 operatörlü mobil asansör kiralama ve asansörlü evden eve nakliyat hizmeti sunuyoruz."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sadece asansör mü kiralanıyor, evden eve nakliyat hizmeti de var mı?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Her iki hizmet de sunulmaktadır. Yalnızca saatlik/günlük operatörlü mobil asansör kiralayabileceğiniz gibi, kapalı çelik kasa kamyon, taşıma personeli ve marangoz dahil komple asansörlü evden eve nakliyat hizmeti de alabilirsiniz."
+            }
+          }
+        ]
       }
     ]
   };
