@@ -67,6 +67,16 @@ const DISTRICT_CASE_STUDIES = [
     asansorUrl: "/gursu-kiralik-asansor",
     fiyatUrl: "/gursu-kiralik-asansor-fiyatlari",
     nakliyatUrl: "/gursu-evden-eve-nakliyat"
+  },
+  {
+    district: "Gemlik",
+    neighborhood: "Kumla, Kurşunlu & Hisar Sahil Hattı",
+    floor: "10. Kat (Sahil & Eğimli Zemin)",
+    setupTime: "30 Dakika",
+    summary: "Gemlik merkez, Hisar ve Kumla sahil sitelerindeki çok katlı binalarda 4 bağımsız hidrolik denge ayağıyla tam terazi kurulumu yapılarak yazlık ve kışlık daire eşyaları bina içi dar merdivenlere sokulmadan güvenle taşındı.",
+    asansorUrl: "/gemlik-kiralik-asansor",
+    fiyatUrl: "/gemlik-kiralik-asansor-fiyatlari",
+    nakliyatUrl: "/gemlik-evden-eve-nakliyat"
   }
 ];
 
@@ -90,21 +100,23 @@ export default function WorksPageClient() {
             Bursa Kiralık Asansör Çalışmalarımız &amp; Saha Referansları
           </h1>
           <p className="text-xl text-gray-800 dark:text-slate-300 max-w-3xl">
-            Nilüfer, Mudanya, Osmangazi, Yıldırım ve Gürsu başta olmak üzere Bursa&apos;nın 17 ilçesinde 15. kata kadar gerçekleştirdiğimiz mobil asansör kurulumları ve evden eve nakliyat operasyonlarımız.
+            Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu ve Gemlik başta olmak üzere Bursa&apos;nın 17 ilçesinde 15. kata kadar gerçekleştirdiğimiz mobil asansör kurulumları ve evden eve nakliyat operasyonlarımız.
           </p>
         </div>
         <h2 className="sr-only">Çalışma Örneklerimiz</h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
           {WORKS.map((item, idx) => (
             <motion.div key={item.id} initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: idx * 0.1 }} className="group">
-              <div className="aspect-[4/3] relative overflow-hidden rounded-3xl border border-border dark:border-white/10 bg-white dark:bg-navy shadow-lg hover:shadow-2xl transition-all duration-500">
-                <Image
-                  src={item.image}
-                  alt={t(item.titleKey)}
-                  fill
-                  className="object-cover transition-transform duration-700 group-hover:scale-110"
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                />
+              <div className="overflow-hidden rounded-3xl border border-border dark:border-white/10 bg-white dark:bg-navy shadow-lg hover:shadow-2xl transition-all duration-500">
+                <div className="aspect-[4/3] relative overflow-hidden">
+                  <Image
+                    src={item.image}
+                    alt={t(item.titleKey)}
+                    fill
+                    className="object-cover transition-transform duration-700 group-hover:scale-110"
+                    sizes="(max-width: 640px) 100vw, 50vw"
+                  />
+                </div>
                 <div className="p-6">
                   <h3 className="font-bold text-xl text-black dark:text-white mb-2">{t(item.titleKey)}</h3>
                   <p className="text-gray-700 dark:text-slate-300 text-sm">{t(item.descKey)}</p>
@@ -114,14 +126,14 @@ export default function WorksPageClient() {
           ))}
         </div>
 
-        {/* 5 Ana İlçe Gerçek Saha Operasyon Örnekleri (E-E-A-T & İç Link Merkezi) */}
+        {/* 6 Ana İlçe Gerçek Saha Operasyon Örnekleri (E-E-A-T & İç Link Merkezi) */}
         <section className="mt-20">
           <div className="max-w-3xl mb-10">
             <h2 className="text-2xl sm:text-3xl font-display font-extrabold text-secondary dark:text-white mb-3">
               Bursa İlçelerinde Gerçekleştirdiğimiz Örnek Asansör Kurulumları
             </h2>
             <p className="text-slate-600 dark:text-slate-300 text-base">
-              Her ilçenin sokak genişliği, eğimi ve bina yüksekliği farklıdır. Aşağıda Bursa&apos;nın 5 merkez ilçesinde uyguladığımız standart kurulum prosedürlerini ve ilgili bölge sayfalarımızı inceleyebilirsiniz.
+              Her ilçenin sokak genişliği, eğimi ve bina yüksekliği farklıdır. Aşağıda Bursa&apos;nın 6 ana ilçesinde uyguladığımız standart kurulum prosedürlerini ve ilgili bölge sayfalarımızı inceleyebilirsiniz.
             </p>
           </div>
 
