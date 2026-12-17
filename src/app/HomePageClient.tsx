@@ -604,15 +604,14 @@ export default function HomePageClient() {
           <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-3xl md:text-4xl font-display font-bold mb-4">{t('home.service_network', 'Hizmet Ağımız')}</h2>
             <p className="dark:text-slate-300 text-lg text-slate-700">
-              {t('home.service_network_desc', "Bursa merkez konuşlu filomuzla öncelikli olarak Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu ve Gemlik ilçelerinde aktif hizmet veriyoruz.")}{" "}
-              Sahil hattında{" "}
+              {t('home.service_network_desc', "Bursa merkez konuşlu filomuzla öncelikli olarak Nilüfer, Osmangazi, Yıldırım, Mudanya ve Gürsu ilçelerinde aktif hizmet veriyoruz.")}{" "}
+              <Link href="/nilufer-kiralik-asansor" className="text-primary font-semibold hover:underline">Nilüfer kiralık asansör</Link>,{" "}
+              <Link href="/osmangazi-kiralik-asansor" className="text-primary font-semibold hover:underline">Osmangazi kiralık asansör</Link>,{" "}
+              <Link href="/yildirim-kiralik-asansor" className="text-primary font-semibold hover:underline">Yıldırım kiralık asansör</Link>,{" "}
               <Link href="/mudanya-kiralik-asansor" className="text-primary font-semibold hover:underline">Mudanya kiralık asansör</Link>{" "}
               ve{" "}
-              <Link href="/gemlik-kiralik-asansor" className="text-primary font-semibold hover:underline">Gemlik kiralık asansör</Link>, doğu aksında{" "}
               <Link href="/gursu-kiralik-asansor" className="text-primary font-semibold hover:underline">Gürsu kiralık asansör</Link>{" "}
-              ve{" "}
-              <Link href="/inegol-kiralik-asansor" className="text-primary font-semibold hover:underline">İnegöl kiralık asansör</Link>{" "}
-              operasyonlarımızla 15. kata kadar kurulum sağlıyor; site kuralları için{" "}
+              operasyonlarımızla 15. kata kadar 30 dakikada kurulum sağlıyor; site kuralları için{" "}
               <Link href="/blog/tasinirken-asansor-zorunlu-mu" className="text-primary font-semibold hover:underline">bina asansöründe eşya taşıma rehberimizle</Link>{" "}
               süreci kolaylaştırıyoruz.
             </p>

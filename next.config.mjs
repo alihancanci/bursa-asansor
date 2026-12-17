@@ -138,6 +138,18 @@ const nextConfig = {
         destination: "/gemlik-evden-eve-nakliyat",
         permanent: true,
       },
+      ...["nilufer", "osmangazi", "yildirim", "mudanya", "gursu"].flatMap((d) => [
+        {
+          source: `/${d}-dis-cephe-esya-asansoru`,
+          destination: `/${d}-kiralik-asansor`,
+          permanent: true,
+        },
+        {
+          source: `/${d}-mobilya-tasima-asansoru`,
+          destination: `/${d}-kiralik-asansor`,
+          permanent: true,
+        },
+      ]),
       ...districts.map((d) => ({
         source: `/${d}-kiralik-mobil-asansor`,
         destination: `/${d}-kiralik-asansor`,

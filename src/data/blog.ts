@@ -232,7 +232,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Biz, Bursa genelinde iş ve müşteri güvenliğini %100 oranında garanti edebildiğimiz, rüzgar ve zemin statiği sınırları içinde en yüksek emniyeti sunan <strong>15. kata (yaklaşık 45-50 metreye) kadar çıkabilen</strong> son teknoloji hidrolik araçlarla hizmet veriyoruz. Komple taşınma talepleriniz için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa asansörlü evden eve nakliyat</a> sayfamızı da inceleyebilirsiniz.</p>
 
       <h3>Rüzgâr Hızı ve Fizik Kuralları (Emniyet Limitleri)</h3>
-      <p>Yerden 45 metre yüksekte hava akımları, zemine kıyasla çok daha serttir. <strong>Dış cephe asansörü</strong> platformu açıldığında bir yelken görevi görür. Özellikle rüzgâr alan sahil kesimlerinde (<a href="/mudanya-kiralik-asansor" class="text-primary font-semibold hover:underline">Mudanya kiralık asansör</a> ve <a href="/gemlik-kiralik-asansor" class="text-primary font-semibold hover:underline">Gemlik kiralık asansör</a> kurulumlarında) ve yüksek katlı sitelerde (<a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör</a>) iş güvenliği limitleri titizlikle uygulanır:</p>
+      <p>Yerden 45 metre yüksekte hava akımları, zemine kıyasla çok daha serttir. <strong>Dış cephe asansörü</strong> platformu açıldığında bir yelken görevi görür. Özellikle rüzgâr alan sahil kesimlerinde (<a href="/mudanya-kiralik-asansor" class="text-primary font-semibold hover:underline">Mudanya kiralık asansör</a>), yüksek katlı sitelerde (<a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör</a>) ve eğimli yamaçlarda (<a href="/yildirim-kiralik-asansor" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör</a>) iş güvenliği limitleri titizlikle uygulanır:</p>
       <ul class="list-disc pl-5 mt-4 space-y-2">
         <li><strong>Güvenli Rüzgar Limitleri:</strong> Sistem, saniyede 10-12 metreden esen rüzgarlara kadar stabilitesini korur. Bu limitin üzerinde makine kullanılmaz, fırtınanın dinmesi beklenir.</li>
         <li><strong>Ağırlık Dağılımı:</strong> Bom ne kadar yükseğe açılırsa, sepetin taşıyabileceği maksimum yük o kadar düşer (Momentum prensibi). 3. katta 400 kg taşıyan bir sepet, 15. kata ulaştığında makine sağlığı için maksimum 200-250 kg yük ile gönderilmelidir. <a href="/osmangazi-kiralik-asansor" class="text-primary font-semibold hover:underline">Operatör belgesi</a> sahibi uzmanlarımız bu hesaplamaları milimetrik yapar.</li>
@@ -240,6 +240,18 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <h2>Balkon veya Pencere Uygunluğu</h2>
       <p>Asansörün yüksek kata çıkabilmesi yetmez; binanın cephesinin de bu işlemi kabul etmesi gerekir. Büyük hacimli (Örn: üçlü koltuk veya çift kapılı gardırop) eşyalar taşınacaksa apartmanın Fransız balkonu veya geniş sürgülü pencereleri olması şarttır. Dar pencereli binalarda cam ve pvc kasalarının sökülüp takılması ek maliyet (<a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">asansör kiralama fiyatları</a> haricinde) doğurur.</p>
+
+      <div class="bg-slate-100 dark:bg-slate-800/70 border border-primary/30 p-6 rounded-2xl my-8">
+        <h3 class="text-xl font-bold mb-2">5 Merkez İlçede 15. Kata Kadar Operatörlü Kurulum ve Fiyatlar</h3>
+        <p class="mb-4 text-sm">Bina cephenizin fotoğrafını <strong>0505 608 07 00</strong> WhatsApp hattımıza gönderin, 5 dakikada katınıza uygun asansör ve net fiyat bilgisi alın:</p>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 list-none pl-0 mb-0 text-sm">
+          <li>→ <a href="/nilufer-kiralik-asansor" class="text-primary font-bold hover:underline">Nilüfer Kiralık Asansör</a> · <a href="/nilufer-kiralik-asansor-fiyatlari" class="hover:underline">Nilüfer Fiyatları</a></li>
+          <li>→ <a href="/osmangazi-kiralik-asansor" class="text-primary font-bold hover:underline">Osmangazi Kiralık Asansör</a> · <a href="/osmangazi-kiralik-asansor-fiyatlari" class="hover:underline">Osmangazi Fiyatları</a></li>
+          <li>→ <a href="/yildirim-kiralik-asansor" class="text-primary font-bold hover:underline">Yıldırım Kiralık Asansör</a> · <a href="/yildirim-kiralik-asansor-fiyatlari" class="hover:underline">Yıldırım Fiyatları</a></li>
+          <li>→ <a href="/mudanya-kiralik-asansor" class="text-primary font-bold hover:underline">Mudanya Kiralık Asansör</a> · <a href="/mudanya-kiralik-asansor-fiyatlari" class="hover:underline">Mudanya Fiyatları</a></li>
+          <li>→ <a href="/gursu-kiralik-asansor" class="text-primary font-bold hover:underline">Gürsu Kiralık Asansör</a> · <a href="/gursu-kiralik-asansor-fiyatlari" class="hover:underline">Gürsu Fiyatları</a></li>
+        </ul>
+      </div>
     `
   },
   {
@@ -369,7 +381,19 @@ export const BLOG_POSTS: BlogPost[] = [
       
       <p>Maliyet olarak bakıldığında, "Taşımacılar elle merdivenden çıkarsın" diyebilirsiniz. Ancak bu sefer de 10. kattaki dairenize çıkartılan bir eşyanın çarpıp kırılması muhtemeldir. Dış cephe asansörü bu gibi kullanıcı (hamal) hatalarını engeller. Kendi yatırımınızı korumak için dış cephe sisteminin sağladığı güvenliğe sığınmak, uzun vadede daima "ucuz" bir yatırımdır. Bu kapsamda <a href="/yildirim-kiralik-asansor" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör</a> hizmetlerimizden de faydalanabilirsiniz.</p>
 
-      <p>Kurulum koşulları ilçeye ve adrese göre değişebilir. Bölgenize özel bilgi için <a href="/osmangazi-kiralik-asansor" class="text-primary font-semibold hover:underline">Osmangazi</a>, <a href="/mudanya-kiralik-asansor" class="text-primary font-semibold hover:underline">Mudanya</a>, <a href="/gemlik-kiralik-asansor" class="text-primary font-semibold hover:underline">Gemlik</a>, <a href="/gursu-kiralik-asansor" class="text-primary font-semibold hover:underline">Gürsu</a> ve <a href="/inegol-kiralik-asansor" class="text-primary font-semibold hover:underline">İnegöl kiralık asansör</a> sayfalarına göz atın; uygunluk bina cephesi ve aracın kurulacağı alan değerlendirilerek netleştirilir.</p>
+      <p>Kurulum koşulları ilçeye ve adrese göre değişebilir. Öncelikli 5 merkez ilçemiz için bölge sayfalarımıza göz atın: <a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör</a>, <a href="/osmangazi-kiralik-asansor" class="text-primary font-semibold hover:underline">Osmangazi kiralık asansör</a>, <a href="/yildirim-kiralik-asansor" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör</a>, <a href="/mudanya-kiralik-asansor" class="text-primary font-semibold hover:underline">Mudanya kiralık asansör</a> ve <a href="/gursu-kiralik-asansor" class="text-primary font-semibold hover:underline">Gürsu kiralık asansör</a>; uygunluk bina cephesi ve aracın kurulacağı alan değerlendirilerek netleştirilir.</p>
+
+      <div class="bg-slate-100 dark:bg-slate-800/70 border border-primary/30 p-6 rounded-2xl my-8">
+        <h3 class="text-xl font-bold mb-2">Site Yönetimi Cezası Ödemeden Hemen Fiyat Alın (5 Merkez İlçe)</h3>
+        <p class="mb-4 text-sm">Bina içi asansörle risk almayın; 15. kata kadar operatör dahil saatlik dış cephe asansörü için ilçenizi seçin:</p>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 list-none pl-0 mb-0 text-sm">
+          <li>→ <a href="/nilufer-kiralik-asansor-fiyatlari" class="text-primary font-bold hover:underline">Nilüfer Kiralık Asansör Fiyatları</a> · <a href="/nilufer-saatlik-asansor-kiralama" class="hover:underline">Saatlik</a></li>
+          <li>→ <a href="/osmangazi-kiralik-asansor-fiyatlari" class="text-primary font-bold hover:underline">Osmangazi Kiralık Asansör Fiyatları</a> · <a href="/osmangazi-saatlik-asansor-kiralama" class="hover:underline">Saatlik</a></li>
+          <li>→ <a href="/yildirim-kiralik-asansor-fiyatlari" class="text-primary font-bold hover:underline">Yıldırım Kiralık Asansör Fiyatları</a> · <a href="/yildirim-saatlik-asansor-kiralama" class="hover:underline">Saatlik</a></li>
+          <li>→ <a href="/mudanya-kiralik-asansor-fiyatlari" class="text-primary font-bold hover:underline">Mudanya Kiralık Asansör Fiyatları</a> · <a href="/mudanya-saatlik-asansor-kiralama" class="hover:underline">Saatlik</a></li>
+          <li>→ <a href="/gursu-kiralik-asansor-fiyatlari" class="text-primary font-bold hover:underline">Gürsu Kiralık Asansör Fiyatları</a> · <a href="/gursu-saatlik-asansor-kiralama" class="hover:underline">Saatlik</a></li>
+        </ul>
+      </div>
     `
   },
   {

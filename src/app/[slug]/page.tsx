@@ -91,13 +91,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     }
   }
 
-  if (district.slug === "osmangazi" && service.slug === "kiralik-asansor-fiyatlari") {
-    title = "Osmangazi Kiralık Asansör Fiyatları | Ücretsiz Keşif";
+  if (district.slug === "osmangazi") {
+    const osmangaziTitles: Record<string, string> = {
+      "kiralik-asansor": "Osmangazi Kiralık Asansör | 15. Kat & Saatlik Fiyat 2026",
+      "evden-eve-nakliyat": "Osmangazi Evden Eve Nakliyat | Asansörlü Ev Taşıma",
+      "saatlik-asansor-kiralama": "Osmangazi Saatlik Asansör Kiralama | 30 Dk Kurulum",
+      "kiralik-asansor-fiyatlari": "Osmangazi Kiralık Asansör Fiyatları 2026 | Saatlik & Günlük",
+    };
+    if (osmangaziTitles[service.slug]) {
+      title = osmangaziTitles[service.slug];
+    }
   }
 
   if (district.slug === "mudanya") {
     const mudanyaTitles: Record<string, string> = {
-      "kiralik-asansor": "Mudanya Kiralık Asansör & Asansör Kiralama (Güzelyalı)",
+      "kiralik-asansor": "Mudanya Kiralık Asansör | Güzelyalı & Bademli 7/24 Fiyat",
       "evden-eve-nakliyat": "Mudanya Evden Eve Nakliyat & Asansörlü Ev Taşıma",
       "saatlik-asansor-kiralama": "Mudanya Saatlik Asansör Kiralama | 15. Kata Kadar 7/24",
       "kiralik-asansor-fiyatlari": "Mudanya Kiralık Asansör Fiyatları 2026 | Saatlik & Günlük",
@@ -131,11 +139,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (service.slug === "kiralik-asansor") {
     const districtDescriptions: Record<string, string> = {
       "bursa-merkez": "Bursa kiralık asansör ve saatlik mobil asansör kiralama. Heykel, Çekirge, Demirtaş geneli 15. kata kadar güvenli taşıma: 0505 608 07 00.",
-      nilufer: "Nilüfer kiralık asansör ve mobil asansör kiralama. Özlüce, Balat, Görükle, Ataevler'de 15. kata kadar 7/24 fiyat alın: 0505 608 07 00.",
-      osmangazi: "Osmangazi kiralık asansör ve dış cephe asansör kiralama. Hamitler, Yunuseli, Emek, Çekirge'de ücretsiz keşif ve fiyat: 0505 608 07 00.",
-      yildirim: "Yıldırım kiralık asansör ve saatlik mobil asansör kiralama. Millet, Erikli, Mesken, Teleferik'te 15. kata kadar taşıma: 0505 608 07 00.",
-      mudanya: "Mudanya kiralık asansör ve saatlik asansör kiralama. Güzelyalı, Burgaz, Bademli, Halitpaşa'da 15. kata kadar operatörlü kurulum: 0505 608 07 00.",
-      gursu: "Gürsu kiralık asansör ve mobil asansör kiralama. Kurtuluş, Yenidoğan, Zafer mahallelerinde 15. kata kadar güvenli kurulum: 0505 608 07 00.",
+      nilufer: "Nilüfer kiralık asansör: Özlüce, Balat, Görükle, Ataevler'de 15. kata 30 dk operatörlü kurulum. Saatlik/günlük fiyat: 0505 608 07 00.",
+      osmangazi: "Osmangazi kiralık asansör: Hamitler, Yunuseli, Çekirge, Emek'te 15. kata 30 dk operatörlü kurulum. Saatlik/günlük fiyat: 0505 608 07 00.",
+      yildirim: "Yıldırım kiralık asansör: Millet, Erikli, Mesken, Teleferik'te 15. kata 30 dk operatörlü kurulum. Saatlik/günlük fiyat: 0505 608 07 00.",
+      mudanya: "Mudanya kiralık asansör: Güzelyalı, Bademli, Burgaz, Halitpaşa'da 15. kata 30 dk operatörlü kurulum. Saatlik net fiyat: 0505 608 07 00.",
+      gursu: "Gürsu kiralık asansör: Kurtuluş, Yenidoğan, Zafer ve TOKİ'de 15. kata 30 dk operatörlü kurulum. Saatlik/günlük fiyat: 0505 608 07 00.",
       inegol: "İnegöl kiralık asansör ve mobil dış cephe asansörü kiralama. Alanyurt, Kemalpaşa, Mesudiye ve Akhisar'da 15. kata kadar kurulum: 0505 608 07 00.",
       gemlik: "Gemlik kiralık asansör ve saatlik asansör kiralama. Kumla, Kurşunlu, Hisar ve Eşref Dinçer'de 15. kata kadar operatörlü taşıma: 0505 608 07 00.",
       karacabey: "Karacabey kiralık asansör ve mobil dış cephe asansörü kiralama. Emirsultan, Runguşpaşa, Yenice ve Esentepe'de 15. kata kadar kurulum: 0505 608 07 00.",

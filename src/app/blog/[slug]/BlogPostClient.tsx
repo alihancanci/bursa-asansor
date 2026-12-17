@@ -17,13 +17,11 @@ const CORE_COMMERCIAL_LINKS = [
 ];
 
 const CORE_DISTRICT_LINKS = [
-  { href: "/mudanya-kiralik-asansor", label: "Mudanya Kiralık Asansör" },
   { href: "/nilufer-kiralik-asansor", label: "Nilüfer Kiralık Asansör" },
   { href: "/osmangazi-kiralik-asansor", label: "Osmangazi Kiralık Asansör" },
   { href: "/yildirim-kiralik-asansor", label: "Yıldırım Kiralık Asansör" },
+  { href: "/mudanya-kiralik-asansor", label: "Mudanya Kiralık Asansör" },
   { href: "/gursu-kiralik-asansor", label: "Gürsu Kiralık Asansör" },
-  { href: "/gemlik-kiralik-asansor", label: "Gemlik Kiralık Asansör" },
-  { href: "/inegol-kiralik-asansor", label: "İnegöl Kiralık Asansör" },
 ];
 
 const PRIORITY_GUIDE_SLUGS = [
