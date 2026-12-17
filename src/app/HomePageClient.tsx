@@ -599,6 +599,38 @@ export default function HomePageClient() {
         </div>
       </section>
 
+      <section className="py-16 bg-white dark:bg-background">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-2xl md:text-3xl font-display font-bold text-secondary dark:text-white mb-3">
+            Bursa&apos;da Kiralık Asansör Firması Seçerken Bakılacak 5 Kriter
+          </h2>
+          <p className="text-slate-700 dark:text-slate-300 leading-relaxed mb-8">
+            Bursa asansör firmaları arasında karar verirken fiyattan önce aşağıdaki noktaları sorun. Biz bu 5 başlıkta nasıl çalıştığımızı açıkça yazıyoruz.
+          </p>
+          <ol className="space-y-4">
+            {[
+              { t: "Operatör kiralamaya dahil mi?", d: "Mobil asansörü kullanan operatör makinenin başında olmalı. Bizde operatör, kurulum ve yakıt kiralama ücretine dahildir." },
+              { t: "Fiyat neye göre belirleniyor?", d: "Ücret; kat yüksekliği, çalışma süresi, mesafe ve taşınacak yüke göre değişir. Teklif öncesi bu kalemleri size açıkça söyleriz, gizli ücret veya sürpriz maliyet çıkarmayız." },
+              { t: "Kurulum uygunluğu önceden kontrol ediliyor mu?", d: "Bina cephesi, aracın duracağı alan, ağaç ve elektrik teli gibi engeller önceden değerlendirilmeli. Cephe fotoğrafını WhatsApp'tan gönderebilir veya ücretsiz keşif isteyebilirsiniz." },
+              { t: "Gerektiğinde 7/24 ulaşabiliyor musunuz?", d: "Taşınma ve tadilat işleri çoğu zaman hafta sonu ve akşam saatlerine denk gelir. Biz haftanın 7 günü, 24 saat hizmet veriyoruz." },
+              { t: "Gerçek çalışma örnekleri var mı?", d: "Firmanın sahada yaptığı işleri görmek güven verir. Bursa'da yaptığımız kurulumları Çalışmalarımız sayfasında inceleyebilirsiniz." },
+            ].map((item, i) => (
+              <li key={item.t} className="flex gap-4 p-5 rounded-2xl bg-slate-50 dark:bg-navy-light border border-slate-200 dark:border-white/10">
+                <span className="shrink-0 w-9 h-9 rounded-full bg-primary text-white font-bold flex items-center justify-center">{i + 1}</span>
+                <div>
+                  <h3 className="font-bold text-secondary dark:text-white mb-1">{item.t}</h3>
+                  <p className="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">{item.d}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+            <Link href="/bursa-merkez-kiralik-asansor-fiyatlari" className="text-primary hover:underline">Kiralık asansör fiyatları nasıl belirlenir →</Link>
+            <Link href="/calismalarimiz" className="text-primary hover:underline">Çalışmalarımızı inceleyin →</Link>
+          </div>
+        </div>
+      </section>
+
       <section className="py-20 bg-slate-50 dark:bg-background">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-16">
