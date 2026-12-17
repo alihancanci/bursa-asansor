@@ -426,8 +426,9 @@ export default function ServicePageClient() {
         <li><strong>İlçe ve Bina Cephe Uygunluğu:</strong> WhatsApp üzerinden bina cephesi ve sokak fotoğrafını paylaştığınızda operatörümüz ağaç, tel veya bahçe mesafesini 5 dakikada ücretsiz değerlendirip net fiyat iletir.</li>
         <li><strong>Sadece Asansör vs. Komple Evden Eve Nakliyat:</strong> Yalnızca operatörlü dış cephe asansörü kiralamak en ekonomik seçenektir. Kamyon, taşıma ekibi ve marangoz da gerekiyorsa <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfamızdan komple teklif alabilirsiniz.</li>
       </ul>
-      <h2>6 Öncelikli İlçemiz İçin Güncel Kiralık Asansör Fiyat Sayfaları</h2>
-      <p>Bulunduğunuz ilçeye özel fiyatlandırma ve kurulum detaylarını inceleyin: <a href="/nilufer-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör fiyatları</a>, <a href="/mudanya-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Mudanya kiralık asansör fiyatları</a>, <a href="/osmangazi-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Osmangazi kiralık asansör fiyatları</a>, <a href="/yildirim-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör fiyatları</a>, <a href="/gursu-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gürsu kiralık asansör fiyatları</a> ve <a href="/gemlik-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gemlik kiralık asansör fiyatları</a>.</p>`;
+      <h2>İlçelere Göre Kiralık Asansör Fiyat ve Saatlik Kiralama Sayfaları</h2>
+      <p>Bulunduğunuz ilçeye özel fiyatlandırma kriterlerini inceleyin: <a href="/nilufer-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör fiyatları</a>, <a href="/osmangazi-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Osmangazi kiralık asansör fiyatları</a>, <a href="/yildirim-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör fiyatları</a>, <a href="/mudanya-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Mudanya kiralık asansör fiyatları</a>, <a href="/gursu-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gürsu kiralık asansör fiyatları</a> ve <a href="/gemlik-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gemlik kiralık asansör fiyatları</a>.</p>
+      <p>Kısa süreli tek parça eşya veya malzeme çıkarımı için saatlik seçeneklerimiz: <a href="/nilufer-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Nilüfer saatlik asansör</a>, <a href="/osmangazi-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Osmangazi saatlik asansör</a>, <a href="/yildirim-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Yıldırım saatlik asansör</a>, <a href="/mudanya-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Mudanya saatlik asansör</a>, <a href="/gursu-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Gürsu saatlik asansör</a>, <a href="/gemlik-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Gemlik saatlik asansör</a> ve doğu aksında <a href="/inegol-kiralik-asansor" class="text-primary font-semibold hover:underline">İnegöl kiralık asansör</a>. Bina yönetimi kuralları için <a href="/blog/tasinirken-asansor-zorunlu-mu" class="text-primary font-semibold hover:underline">apartman asansöründe eşya taşıma yasağı rehberimize</a> göz atabilirsiniz.</p>`;
   } else if (district.slug === "karacabey" && service.slug === "kiralik-asansor") {
     htmlContent = `<p><strong>Karacabey kiralık asansör</strong> ve <strong>Karacabey mobil asansör kiralama</strong> taleplerinizde; Emirsultan, Runguşpaşa, Tabaklar, Yenice, Esentepe ve Bayramdere başta olmak üzere ilçe genelinde <strong>15. kata kadar</strong> operatör dahil dış cephe asansörü kiralama hizmeti sunuyoruz.</p>
       <h2>Karacabey'de Dış Cephe Mobil Asansör Kiralama Kapsamı</h2>
@@ -751,7 +752,6 @@ export default function ServicePageClient() {
                 <h2 className="text-lg font-bold mb-3">{district.name} için hizmet seçenekleri</h2>
                 <ul className="flex flex-wrap gap-x-5 gap-y-2">
                   {service.slug !== "evden-eve-nakliyat" && <li><Link className="text-primary underline underline-offset-4" href={`/${district.slug}-evden-eve-nakliyat`}>{district.name} evden eve nakliyat</Link></li>}
-                  {!["mudanya", "inegol", "gemlik"].includes(district.slug) && service.slug !== "evden-eve-asansorlu-nakliyat" && <li><Link className="text-primary underline underline-offset-4" href={`/${district.slug}-evden-eve-asansorlu-nakliyat`}>{district.name} asansörlü nakliyat</Link></li>}
                   {service.slug !== "saatlik-asansor-kiralama" && <li><Link className="text-primary underline underline-offset-4" href={`/${district.slug}-saatlik-asansor-kiralama`}>{district.name} saatlik asansör kiralama</Link></li>}
                   {service.slug !== "kiralik-asansor" && <li><Link className="text-primary underline underline-offset-4" href={`/${district.slug}-kiralik-asansor`}>{district.name} kiralık asansör</Link></li>}
                   {service.slug !== "kiralik-asansor-fiyatlari" && <li><Link className="text-primary underline underline-offset-4" href={`/${district.slug}-kiralik-asansor-fiyatlari`}>{district.name} kiralık asansör fiyatları</Link></li>}
@@ -947,19 +947,24 @@ export default function ServicePageClient() {
                   }))
                   .sort((a, b) => a.distance - b.distance)
                   .slice(0, 4)
-                  .map(neighbor => (
+                  .map(neighbor => {
+                    const isCoreService = ["kiralik-asansor", "saatlik-asansor-kiralama", "kiralik-asansor-fiyatlari", "evden-eve-nakliyat"].includes(service.slug);
+                    const neighborServiceSlug = isCoreService ? service.slug : "kiralik-asansor";
+                    const neighborServiceLabel = isCoreService ? serviceName : "Kiralık Mobil Asansör";
+                    return (
                     <Link 
                       key={neighbor.slug} 
-                      href={`/${neighbor.slug}-${service.slug}`}
+                      href={`/${neighbor.slug}-${neighborServiceSlug}`}
                       className="group p-4 bg-white dark:bg-[#1e293b] border border-gray-200 dark:border-white/10 rounded-2xl hover:border-primary dark:hover:border-primary transition-all shadow-sm flex items-center justify-between"
                     >
                       <div>
                         <div className="font-bold text-[#0f172a] dark:text-white group-hover:text-primary transition-colors">{neighbor.name}</div>
-                        <div className="text-sm text-gray-500 dark:text-slate-400">{serviceName}</div>
+                        <div className="text-sm text-gray-500 dark:text-slate-400">{neighborServiceLabel}</div>
                       </div>
                       <ArrowRight className="h-5 w-5 text-gray-300 group-hover:text-primary group-hover:translate-x-1 transition-all" />
                     </Link>
-                  ))
+                    );
+                  })
                 }
               </div>
             </section>
@@ -1017,16 +1022,25 @@ export default function ServicePageClient() {
               <ul className="space-y-2">
                 {isFocusDistrict ? (
                   SERVICES.filter(s => s.slug !== service.slug && (
-                    ["kiralik-asansor", "saatlik-asansor-kiralama", "kiralik-asansor-fiyatlari", "evden-eve-nakliyat", "dis-cephe-esya-asansoru", "mobilya-tasima-asansoru"].includes(s.slug) ||
-                    (district.slug === "bursa-merkez" && ["insaat-malzemesi-tasima-asansoru", "moloz-indirme-asansoru", "cam-ve-pencere-tasima-asansoru", "beyaz-esya-tasima-asansoru", "ofis-tasimaciligi", "parca-esya-tasima"].includes(s.slug))
-                  )).map(s => (
+                    ["kiralik-asansor", "saatlik-asansor-kiralama", "kiralik-asansor-fiyatlari", "evden-eve-nakliyat"].includes(s.slug) ||
+                    (district.slug === "bursa-merkez" && ["insaat-cephe-asansoru", "insaat-malzemesi-tasima-asansoru", "moloz-indirme-asansoru", "cam-ve-pencere-tasima-asansoru", "beyaz-esya-tasima-asansoru", "ofis-tasimaciligi", "parca-esya-tasima"].includes(s.slug))
+                  )).map(s => {
+                    const pageSlug = `${district.slug}-${s.slug}`;
+                    let targetHref = `/${pageSlug}`;
+                    if (pageSlug === "bursa-merkez-kiralik-asansor") {
+                      targetHref = "/";
+                    } else if (pageSlug === "bursa-merkez-evden-eve-nakliyat") {
+                      targetHref = "/bursa-evden-eve-nakliyat";
+                    }
+                    return (
                     <li key={s.slug}>
-                      <Link href={`/${district.slug}-${s.slug}`} className="flex items-center justify-between group py-1.5 text-gray-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium">
+                      <Link href={targetHref} className="flex items-center justify-between group py-1.5 text-gray-700 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors text-sm font-medium">
                         <span className="truncate pr-4">{t(`services.${s.slug}.name`, s.name)}</span>
                         <ArrowRight className="h-4 w-4 shrink-0 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all text-primary" />
                       </Link>
                     </li>
-                  ))
+                    );
+                  })
                 ) : (
                   [
                     { href: "/", label: "Bursa Kiralık Asansör" },

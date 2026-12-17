@@ -608,9 +608,13 @@ export default function HomePageClient() {
               Sahil hattında{" "}
               <Link href="/mudanya-kiralik-asansor" className="text-primary font-semibold hover:underline">Mudanya kiralık asansör</Link>{" "}
               ve{" "}
-              <Link href="/gemlik-kiralik-asansor" className="text-primary font-semibold hover:underline">Gemlik kiralık asansör</Link>, doğu aksında ise{" "}
+              <Link href="/gemlik-kiralik-asansor" className="text-primary font-semibold hover:underline">Gemlik kiralık asansör</Link>, doğu aksında{" "}
               <Link href="/gursu-kiralik-asansor" className="text-primary font-semibold hover:underline">Gürsu kiralık asansör</Link>{" "}
-              operasyonlarımızla 15. kata kadar aynı gün kurulum sağlıyoruz.
+              ve{" "}
+              <Link href="/inegol-kiralik-asansor" className="text-primary font-semibold hover:underline">İnegöl kiralık asansör</Link>{" "}
+              operasyonlarımızla 15. kata kadar kurulum sağlıyor; site kuralları için{" "}
+              <Link href="/blog/tasinirken-asansor-zorunlu-mu" className="text-primary font-semibold hover:underline">bina asansöründe eşya taşıma rehberimizle</Link>{" "}
+              süreci kolaylaştırıyoruz.
             </p>
           </div>
           <div ref={mapSentinelRef}>

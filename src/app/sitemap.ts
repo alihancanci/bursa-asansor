@@ -5,9 +5,9 @@ import { BLOG_POSTS } from "@/data/blog";
 const BASE_URL = "https://bursakiralikasansor.com";
 
 // Sabit tarihler: Google'ın lastModified sinyalini doğru okuması için
-const SITE_LAST_UPDATED = new Date("2026-11-23");
-const BLOG_LAST_UPDATED = new Date("2026-11-23");
-const SERVICE_PAGES_UPDATED = new Date("2026-11-23");
+const SITE_LAST_UPDATED = new Date("2026-12-17");
+const BLOG_LAST_UPDATED = new Date("2026-12-17");
+const SERVICE_PAGES_UPDATED = new Date("2026-12-17");
 
 // 6 Ana Hedef İlçe (Merkez + Yakın Çevre) + Bursa Merkez
 export const FOCUS_DISTRICTS = [
@@ -35,10 +35,6 @@ export const FOCUS_DISTRICT_SERVICES = [
   "saatlik-asansor-kiralama",
   "kiralik-asansor-fiyatlari",
   "evden-eve-nakliyat",
-  "evden-eve-asansorlu-nakliyat",
-  "dis-cephe-esya-asansoru",
-  "asansorlu-ev-tasima",
-  "mobilya-tasima-asansoru",
 ];
 
 // Bursa Merkezde Şirketler, Ustalar ve Bireyler İçin İndekslenecek B2B & Özel Hizmetler
@@ -66,7 +62,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/bursa-evden-eve-nakliyat`, lastModified: SITE_LAST_UPDATED, changeFrequency: "daily", priority: 0.98 },
     { url: `${BASE_URL}/hizmet-bolgelerimiz`, lastModified: SITE_LAST_UPDATED, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE_URL}/hakkimizda`, lastModified: new Date("2026-09-26"), changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/calismalarimiz`, lastModified: new Date("2026-09-26"), changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/calismalarimiz`, lastModified: new Date("2026-12-17"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/blog`, lastModified: BLOG_LAST_UPDATED, changeFrequency: "weekly", priority: 0.85 },
   ];
 

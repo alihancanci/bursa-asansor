@@ -1,13 +1,13 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { DISTRICTS, SERVICES } from '@/data';
-import { FOCUS_DISTRICTS, FOCUS_DISTRICT_SERVICES, CORE_SERVICES_ALL_DISTRICTS, OUTER_KIRALIK_ASANSOR_DISTRICTS } from '@/app/sitemap';
+import { FOCUS_DISTRICTS, FOCUS_DISTRICT_SERVICES, BURSA_MERKEZ_B2B_SERVICES, OUTER_KIRALIK_ASANSOR_DISTRICTS } from '@/app/sitemap';
 import { ArrowRight, MapPin } from 'lucide-react';
 import { getCanonicalUrl } from '@/lib/seo';
 
 export const metadata: Metadata = {
   title: 'Bursa Hizmet Bölgelerimiz | Nilüfer, Osmangazi, Yıldırım',
-  description: 'Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve tüm Bursa ilçelerinde 15. kata kadar mobil kiralık asansör ve evden eve nakliyat: 0505 608 07 00.',
+  description: 'Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu, Gemlik ve tüm Bursa ilçelerinde 15. kata kadar mobil kiralık asansör ve evden eve nakliyat: 0505 608 07 00.',
   alternates: {
     canonical: getCanonicalUrl('/hizmet-bolgelerimiz'),
   },
@@ -54,44 +54,54 @@ export default function ServiceAreasPage() {
                 </div>
               </div>
               
-              <ul className="space-y-3 mb-8">
-                {SERVICES.filter((service) => {
-                  const allowed = FOCUS_DISTRICTS.includes(district.slug)
-                    ? FOCUS_DISTRICT_SERVICES
-                    : OUTER_KIRALIK_ASANSOR_DISTRICTS.includes(district.slug)
-                    ? ["kiralik-asansor"]
-                    : CORE_SERVICES_ALL_DISTRICTS;
-                  return allowed.includes(service.slug);
-                }).map((service) => {
-                  const pageSlug = `${district.slug}-${service.slug}`;
-                  let targetHref = `/${pageSlug}`;
-                  if (pageSlug === "bursa-merkez-kiralik-asansor") {
-                    targetHref = "/";
-                  } else if (
-                    [
-                      "bursa-merkez-evden-eve-nakliyat",
-                      "bursa-merkez-evden-eve-asansorlu-nakliyat",
-                      "bursa-merkez-asansorlu-ev-tasima",
-                    ].includes(pageSlug)
-                  ) {
-                    targetHref = "/bursa-evden-eve-nakliyat";
-                  }
+              {(() => {
+                const allowed = district.slug === "bursa-merkez"
+                  ? [...FOCUS_DISTRICT_SERVICES, ...BURSA_MERKEZ_B2B_SERVICES]
+                  : FOCUS_DISTRICTS.includes(district.slug)
+                  ? FOCUS_DISTRICT_SERVICES
+                  : OUTER_KIRALIK_ASANSOR_DISTRICTS.includes(district.slug)
+                  ? ["kiralik-asansor"]
+                  : [];
 
+                if (allowed.length === 0) {
                   return (
-                    <li key={service.slug}>
-                      <Link 
-                        href={targetHref}
-                        className="group flex items-center justify-between p-3 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors"
-                      >
-                        <span className="text-slate-600 dark:text-slate-300 group-hover:text-primary transition-colors text-sm font-medium">
-                          {district.name} {service.name}
-                        </span>
-                        <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-primary transition-colors transform group-hover:translate-x-1" />
+                    <div className="mb-8 p-4 rounded-2xl bg-slate-50 dark:bg-slate-700/40 text-xs sm:text-sm text-slate-600 dark:text-slate-300 space-y-2">
+                      <p>{district.name} ve mahalleleri için mesafe ve kat bilgisine göre planlı mobil asansör ile evden eve nakliyat hizmeti sunuyoruz.</p>
+                      <Link href="/bursa-merkez-kiralik-asansor-fiyatlari" className="inline-flex items-center gap-1 text-primary font-semibold hover:underline">
+                        Fiyat ve Uygunluk Bilgisi Alın <ArrowRight className="w-3.5 h-3.5" />
                       </Link>
-                    </li>
+                    </div>
                   );
-                })}
-              </ul>
+                }
+
+                return (
+                  <ul className="space-y-3 mb-8">
+                    {SERVICES.filter((service) => allowed.includes(service.slug)).map((service) => {
+                      const pageSlug = `${district.slug}-${service.slug}`;
+                      let targetHref = `/${pageSlug}`;
+                      if (pageSlug === "bursa-merkez-kiralik-asansor") {
+                        targetHref = "/";
+                      } else if (pageSlug === "bursa-merkez-evden-eve-nakliyat") {
+                        targetHref = "/bursa-evden-eve-nakliyat";
+                      }
+
+                      return (
+                        <li key={service.slug}>
+                          <Link 
+                            href={targetHref}
+                            className="group flex items-center justify-between p-3 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors"
+                          >
+                            <span className="text-slate-600 dark:text-slate-300 group-hover:text-primary transition-colors text-sm font-medium">
+                              {district.name} {service.name}
+                            </span>
+                            <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-primary transition-colors transform group-hover:translate-x-1" />
+                          </Link>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                );
+              })()}
               
               <div className="pt-6 border-t border-slate-100 dark:border-slate-700">
                 <h3 className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">

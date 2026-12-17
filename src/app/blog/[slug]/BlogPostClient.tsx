@@ -3,12 +3,18 @@
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Calendar, Clock, User, MessageCircle, Phone, MapPin } from "lucide-react";
+import { Calendar, Clock, User, MessageCircle, Phone, MapPin, ArrowRight } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { PHONE_NUMBER } from "@/data";
 import { trackPhoneClick, trackWhatsAppClick } from "@/lib/analytics";
 
-import { BlogPost } from "@/data/blog";
+import { BLOG_POSTS, BlogPost } from "@/data/blog";
+
+const CORE_COMMERCIAL_LINKS = [
+  { href: "/", label: "Bursa Kiralık Asansör" },
+  { href: "/bursa-merkez-kiralik-asansor-fiyatlari", label: "2026 Kiralık Asansör Fiyatları" },
+  { href: "/bursa-evden-eve-nakliyat", label: "Bursa Evden Eve Nakliyat" },
+];
 
 const CORE_DISTRICT_LINKS = [
   { href: "/mudanya-kiralik-asansor", label: "Mudanya Kiralık Asansör" },
@@ -17,9 +23,23 @@ const CORE_DISTRICT_LINKS = [
   { href: "/yildirim-kiralik-asansor", label: "Yıldırım Kiralık Asansör" },
   { href: "/gursu-kiralik-asansor", label: "Gürsu Kiralık Asansör" },
   { href: "/gemlik-kiralik-asansor", label: "Gemlik Kiralık Asansör" },
+  { href: "/inegol-kiralik-asansor", label: "İnegöl Kiralık Asansör" },
+];
+
+const PRIORITY_GUIDE_SLUGS = [
+  "tasinirken-asansor-zorunlu-mu",
+  "nilufer-kiralik-asansor-yuksek-kat-nakliyat",
+  "osmangazi-kiralik-asansor-dar-sokak-tasima",
+  "yildirim-kiralik-asansor-egimli-arazi-nakliyat",
+  "mudanya-kiralik-asansor-guzelyali-nakliyat",
+  "gursu-kiralik-asansor-evden-eve-nakliyat-rehberi",
 ];
 
 export default function BlogPostClient({ post }: { post: BlogPost }) {
+  const relatedPosts = [
+    ...BLOG_POSTS.filter((p) => p.slug !== post.slug && PRIORITY_GUIDE_SLUGS.includes(p.slug)),
+    ...BLOG_POSTS.filter((p) => p.slug !== post.slug && !PRIORITY_GUIDE_SLUGS.includes(p.slug)),
+  ].slice(0, 3);
 
   return (
     <>
@@ -104,23 +124,63 @@ export default function BlogPostClient({ post }: { post: BlogPost }) {
                 <MessageCircle className="w-5 h-5" /> WhatsApp&apos;tan Teklif Al
               </a>
             </div>
-            <div className="pt-6 border-t border-slate-200 dark:border-white/10">
-              <div className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3 flex items-center justify-center gap-1.5">
-                <MapPin className="w-3.5 h-3.5 text-primary" /> Öncelikli Hizmet Bölgelerimiz
-              </div>
+            <div className="pt-6 border-t border-slate-200 dark:border-white/10 space-y-4">
               <div className="flex flex-wrap justify-center gap-2">
-                {CORE_DISTRICT_LINKS.map((item) => (
+                {CORE_COMMERCIAL_LINKS.map((item) => (
                   <Link
                     key={item.href}
                     href={item.href}
-                    className="px-3 py-1.5 rounded-lg bg-white dark:bg-navy border border-slate-200 dark:border-white/10 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-primary hover:text-primary transition-colors"
+                    className="px-3.5 py-1.5 rounded-lg bg-primary/10 border border-primary/30 text-xs font-bold text-primary hover:bg-primary hover:text-white transition-colors"
                   >
                     {item.label}
                   </Link>
                 ))}
               </div>
+              <div>
+                <div className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3 flex items-center justify-center gap-1.5">
+                  <MapPin className="w-3.5 h-3.5 text-primary" /> Öncelikli Hizmet Bölgelerimiz
+                </div>
+                <div className="flex flex-wrap justify-center gap-2">
+                  {CORE_DISTRICT_LINKS.map((item) => (
+                    <Link
+                      key={item.href}
+                      href={item.href}
+                      className="px-3 py-1.5 rounded-lg bg-white dark:bg-navy border border-slate-200 dark:border-white/10 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:border-primary hover:text-primary transition-colors"
+                    >
+                      {item.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
             </div>
           </div>
+
+          <section className="mt-14">
+            <h3 className="text-xl md:text-2xl font-display font-bold text-secondary dark:text-white mb-5">
+              İlgili Taşınma ve Saha Rehberleri
+            </h3>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              {relatedPosts.map((related) => (
+                <Link
+                  key={related.slug}
+                  href={`/blog/${related.slug}`}
+                  className="group p-5 rounded-2xl bg-slate-50 dark:bg-navy-light border border-slate-200 dark:border-white/10 hover:border-primary transition-all flex flex-col justify-between gap-3"
+                >
+                  <div>
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-primary">
+                      {related.category}
+                    </span>
+                    <h4 className="text-sm font-bold text-secondary dark:text-white group-hover:text-primary transition-colors mt-1 line-clamp-2">
+                      {related.title}
+                    </h4>
+                  </div>
+                  <span className="inline-flex items-center gap-1 text-xs font-semibold text-primary">
+                    Rehberi İncele <ArrowRight className="w-3.5 h-3.5" />
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </section>
 
           <div className="mt-16 pt-8 border-t border-slate-200 dark:border-white/10">
             <h4 className="text-sm font-bold text-slate-500 uppercase tracking-wider mb-4">Etiketler</h4>
