@@ -3,14 +3,14 @@ import { DISTRICTS } from '@/data';
 import HomePageClient from './HomePageClient';
 
 export const metadata: Metadata = {
-  title: 'Bursa Kiralık Asansör | 7/24 Asansör Kiralama Fiyatları',
-  description: 'Bursa kiralık asansör, saatlik eşya taşıma asansörü ve mobil asansör kiralama fiyatları. Operatör dahil 15. kata 30 dk kurulum! Ara: 0505 608 07 00.',
+  title: 'Bursa Kiralık Asansör | 15. Kat Operatörlü 7/24 Fiyatlar',
+  description: 'Bursa kiralık asansör ve 15. kata kadar mobil eşya taşıma asansörü. Nilüfer, Osmangazi, Yıldırım, Mudanya ve Gürsu 30 dk kurulum: 0505 608 07 00.',
   alternates: {
     canonical: 'https://bursakiralikasansor.com/',
   },
   openGraph: {
-    title: 'Bursa Kiralık Asansör | 7/24 Asansör Kiralama Fiyatları',
-    description: 'Bursa kiralık asansör, saatlik eşya taşıma asansörü ve mobil asansör kiralama fiyatları. Operatör dahil 15. kata 30 dk kurulum! Ara: 0505 608 07 00.',
+    title: 'Bursa Kiralık Asansör | 15. Kat Operatörlü 7/24 Fiyatlar',
+    description: 'Bursa kiralık asansör ve 15. kata kadar mobil eşya taşıma asansörü. Nilüfer, Osmangazi, Yıldırım, Mudanya ve Gürsu 30 dk kurulum: 0505 608 07 00.',
     url: 'https://bursakiralikasansor.com/',
   }
 };

@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import { getCanonicalUrl } from '@/lib/seo';
 import { CTASection } from '@/components/CTASection';
+import { Testimonials } from '@/components/Testimonials';
 import { 
   CheckCircle, 
   Star, 
@@ -69,6 +71,7 @@ const jsonLd = {
       "@id": "https://bursakiralikasansor.com/bursa-evden-eve-nakliyat#service",
       "name": "Bursa Evden Eve Nakliyat",
       "description": "Bursa genelinde asansörlü, marangozlu, hijyenik ambalajlı ve güvenceli evden eve nakliyat hizmetleri.",
+      "image": "https://bursakiralikasansor.com/images/references/bursa-asansorlu-nakliyat-uygulamalari-referans-4.jpg",
       "provider": { "@id": "https://bursakiralikasansor.com/#organization" },
       "areaServed": [
         { "@type": "City", "name": "Bursa", "addressCountry": "TR" },
@@ -123,11 +126,37 @@ const jsonLd = {
 
 const districtLinks = [
   { name: 'Nilüfer', slug: 'nilufer' },
-  { name: 'Mudanya', slug: 'mudanya' },
   { name: 'Osmangazi', slug: 'osmangazi' },
   { name: 'Yıldırım', slug: 'yildirim' },
+  { name: 'Mudanya', slug: 'mudanya' },
   { name: 'Gürsu', slug: 'gursu' },
-  { name: 'Gemlik', slug: 'gemlik' },
+];
+
+const sahaPhotos = [
+  {
+    src: '/images/references/bursa-mobil-asansor-kiralama-referans-1.jpg',
+    alt: 'Nilüfer 12. kat dış cephe asansörlü evden eve nakliyat kurulumu',
+    title: 'Nilüfer Yüksek Kat Asansörlü Ev Taşıma',
+    desc: 'Özlüce ve Balat sitelerinde bina içi asansörü kullanmadan dış cepheden güvenli nakliyat.',
+  },
+  {
+    src: '/images/references/gece-asansorlu-tasimacilik-bursa-referans-2.jpg',
+    alt: 'Osmangazi gece vardiyası mobil asansörlü evden eve taşımacılık',
+    title: 'Osmangazi 7/24 Dar Sokak Nakliyatı',
+    desc: 'Trafiği aksatmadan kompakt mobil asansörlerimizle hızlı ve sessiz taşıma.',
+  },
+  {
+    src: '/images/references/yuksek-kat-esya-tasima-asansoru-referans-3.jpg',
+    alt: 'Yıldırım yüksek kat dış cephe eşya taşıma asansörü ve evden eve nakliyat',
+    title: 'Yıldırım Eğimli Sokak & Yüksek Kat Çözümü',
+    desc: '4 noktalı hidrolik denge sistemiyle 15. kata kadar sarsıntısız mobilya transferi.',
+  },
+  {
+    src: '/images/references/bursa-asansorlu-nakliyat-uygulamalari-referans-4.jpg',
+    alt: 'Bursa Mudanya ve Gürsu asansörlü evden eve nakliyat uygulaması',
+    title: 'Mudanya & Gürsu Anahtar Teslim Nakliyat',
+    desc: 'Marangozlu mobilya söküm-kurulumu, balonlu ambalaj ve kapalı çelik kasa araç.',
+  },
 ];
 
 export default function BursaEvdenEveNakliyatPage() {
@@ -355,14 +384,61 @@ export default function BursaEvdenEveNakliyatPage() {
             </div>
           </section>
 
+          {/* Gerçek Saha Fotoğrafları (E-E-A-T Görsel Kanıt) */}
+          <section>
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+              <div>
+                <h2 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mb-2">
+                  Bursa Asansörlü Nakliyat Çalışmalarımızdan Kareler
+                </h2>
+                <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
+                  Nilüfer, Osmangazi, Yıldırım, Mudanya ve Gürsu sahasında gerçekleştirdiğimiz gerçek dış cephe kurulumları.
+                </p>
+              </div>
+              <Link
+                href="/calismalarimiz"
+                className="shrink-0 inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:underline"
+              >
+                Tüm Çalışmalarımız <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              {sahaPhotos.map((photo) => (
+                <div
+                  key={photo.src}
+                  className="overflow-hidden rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm group"
+                >
+                  <div className="aspect-[4/3] relative overflow-hidden">
+                    <Image
+                      src={photo.src}
+                      alt={photo.alt}
+                      fill
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      sizes="(max-width: 640px) 100vw, 50vw"
+                    />
+                  </div>
+                  <div className="p-5">
+                    <h3 className="font-bold text-base sm:text-lg text-slate-900 dark:text-white mb-1">
+                      {photo.title}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                      {photo.desc}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+
           {/* Bursa Districts Grid */}
           <section>
             <div className="text-center max-w-2xl mx-auto mb-8">
               <h2 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mb-2">
-                Bursa&apos;nın Tüm İlçelerinde Hizmetinizdeyiz
+                5 Merkez İlçede Asansörlü Evden Eve Nakliyat
               </h2>
               <p className="text-slate-600 dark:text-slate-400 text-sm">
-                İlçe bazlı asansörlü nakliyat ve taşıma sayfalarımızı inceleyebilirsiniz.
+                Öncelikli hizmet bölgelerimizin ilçe bazlı asansörlü nakliyat ve kiralık asansör sayfalarını inceleyebilirsiniz.
               </p>
             </div>
 
@@ -391,6 +467,11 @@ export default function BursaEvdenEveNakliyatPage() {
               ))}
             </div>
           </section>
+
+          {/* Müşteri Yorumları (Doğrulanmış Sosyal Kanıt) */}
+          <div className="-mx-4 sm:-mx-6 lg:-mx-8">
+            <Testimonials />
+          </div>
 
           {/* SSS Section */}
           <section>

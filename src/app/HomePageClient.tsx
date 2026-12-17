@@ -81,12 +81,12 @@ export default function HomePageClient() {
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-7xl font-display font-bold text-white leading-[1.2] mb-6">
-                {t('hero.title1', "Bursa Kiralık")} <span className="text-gradient">{t('hero.title2', "Mobil Asansör")}</span> <br />
-                {t('hero.title3', "Ev & Eşya Taşıma Asansörü")}
+                {t('hero.title1', "Bursa")} <span className="text-gradient">{t('hero.title2', "Kiralık Asansör")}</span> <br />
+                {t('hero.title3', "15. Kata Mobil Eşya Taşıma Asansörü")}
               </h1>
 
               <p className="text-lg sm:text-xl text-slate-100/90 mb-10 leading-relaxed max-w-2xl">
-                {t('hero.subtitle', "Bursa ev taşıma asansörü ve saatlik eşya taşıma asansörü kiralama hizmetiyle 15. kata kadar güvenli kurulum. Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu ve Gemlik başta olmak üzere Bursa merkezde 7/24 operatörlü, net fiyat ve ücretsiz keşif garantisi.")}
+                {t('hero.subtitle', "Bursa kiralık asansör ve saatlik eşya taşıma asansörü kiralama hizmetiyle 15. kata kadar 30 dakikada güvenli kurulum. Nilüfer, Osmangazi, Yıldırım, Mudanya ve Gürsu başta olmak üzere tüm Bursa'da 7/24 operatörlü, sabit fiyat ve ücretsiz keşif.")}
               </p>
 
               <CTASection className="max-w-xl" />
