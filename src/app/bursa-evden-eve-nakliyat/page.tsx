@@ -167,7 +167,7 @@ export default function BursaEvdenEveNakliyatPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <main className="min-h-screen bg-slate-50 dark:bg-slate-900">
+      <div className="min-h-screen bg-slate-50 dark:bg-slate-900">
         {/* Breadcrumb Navigation */}
         <div className="bg-[#0b1626] border-b border-white/10 text-xs text-slate-400 py-3">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-2">
@@ -557,7 +557,7 @@ export default function BursaEvdenEveNakliyatPage() {
           </section>
 
         </div>
-      </main>
+      </div>
     </>
   );
 }

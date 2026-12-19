@@ -3,14 +3,14 @@ import WorksPageClient from './WorksPageClient';
 import { getCanonicalUrl } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Bursa Evden Eve Asansör & Kiralık Asansör Çalışmalarımız',
-  description: 'Bursa evden eve asansör ve 15. kata kadar kiralık asansör çalışmalarımız. Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu ve Gemlik referansları: 0505 608 07 00.',
+  title: 'Çalışmalarımız & Saha Referansları | Bursa CNC Asansör',
+  description: 'Nilüfer, Osmangazi, Yıldırım, Mudanya ve Gürsu sahasında 15. kata kadar gerçekleştirdiğimiz mobil asansör kurulum örnekleri: 0505 608 07 00.',
   alternates: {
     canonical: getCanonicalUrl('/calismalarimiz'),
   },
   openGraph: {
-    title: 'Bursa Evden Eve Asansör & Kiralık Asansör Çalışmalarımız',
-    description: 'Bursa evden eve asansör ve 15. kata kadar kiralık asansör çalışmalarımız. Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu ve Gemlik referansları.',
+    title: 'Çalışmalarımız & Saha Referansları | Bursa CNC Asansör',
+    description: 'Nilüfer, Osmangazi, Yıldırım, Mudanya ve Gürsu sahasında 15. kata kadar gerçekleştirdiğimiz mobil asansör kurulum örnekleri.',
     url: getCanonicalUrl('/calismalarimiz'),
   }
 };

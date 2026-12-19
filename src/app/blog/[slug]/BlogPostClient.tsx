@@ -60,7 +60,7 @@ export default function BlogPostClient({ post }: { post: BlogPost }) {
         </div>
       </header>
 
-      <main className="py-12 md:py-16 bg-white dark:bg-background">
+      <div className="py-12 md:py-16 bg-white dark:bg-background">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Üst Hızlı Dönüşüm Bandı (Mobil & Masaüstü) */}
           <div className="mb-8 p-4 sm:p-5 rounded-2xl bg-[#071320] text-white border border-primary/30 shadow-lg flex flex-col sm:flex-row items-center justify-between gap-4">
@@ -189,7 +189,7 @@ export default function BlogPostClient({ post }: { post: BlogPost }) {
             </div>
           </div>
         </div>
-      </main>
+      </div>
     </>
   );
 }

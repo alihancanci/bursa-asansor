@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 
 export default function ServiceAreasPage() {
   return (
-    <main className="min-h-screen bg-slate-50 dark:bg-slate-900 pb-20">
+    <div className="min-h-screen bg-slate-50 dark:bg-slate-900 pb-20">
       <div className="bg-[#071320] py-16 border-b-4 border-primary/40 relative overflow-hidden">
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-8">
           <h1 className="text-4xl md:text-5xl font-black text-white mb-6 tracking-tight">
@@ -138,6 +138,6 @@ export default function ServiceAreasPage() {
           </Link>
         </div>
       </div>
-    </main>
+    </div>
   );
 }
