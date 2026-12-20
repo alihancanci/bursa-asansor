@@ -97,10 +97,10 @@ export default function WorksPageClient() {
             <span className="text-xs font-bold uppercase tracking-wider">{t('references.title', 'Çalışmalarımız')}</span>
           </motion.div>
           <h1 className="text-4xl md:text-6xl font-display font-black text-black dark:text-white mb-6 italic">
-            Bursa Kiralık Asansör Çalışmalarımız &amp; Saha Referansları
+            Saha Çalışmalarımız &amp; 15. Kat Dış Cephe Kurulum Referansları
           </h1>
-          <p className="text-xl text-gray-800 dark:text-slate-300 max-w-3xl">
-            Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu ve Gemlik başta olmak üzere Bursa&apos;nın 17 ilçesinde 15. kata kadar gerçekleştirdiğimiz mobil asansör kurulumları ve evden eve nakliyat operasyonlarımız.
+          <p className="text-xl text-gray-800 dark:text-slate-300 max-w-3xl leading-relaxed">
+            Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu ve Gemlik başta olmak üzere sahada gerçekleştirdiğimiz gerçek <Link href="/" className="text-primary font-bold hover:underline">Bursa kiralık asansör</Link> kurulumları ve <Link href="/bursa-evden-eve-nakliyat" className="text-primary font-bold hover:underline">Bursa evden eve nakliyat</Link> operasyonlarımızdan örnekler.
           </p>
         </div>
         <h2 className="sr-only">Çalışma Örneklerimiz</h2>

@@ -60,6 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     { url: BASE_URL, lastModified: SITE_LAST_UPDATED, changeFrequency: "daily", priority: 1.0 },
     { url: `${BASE_URL}/bursa-evden-eve-nakliyat`, lastModified: SITE_LAST_UPDATED, changeFrequency: "daily", priority: 0.98 },
+    { url: `${BASE_URL}/asansor-ve-tasinma-hesaplayici`, lastModified: SITE_LAST_UPDATED, changeFrequency: "weekly", priority: 0.92 },
     { url: `${BASE_URL}/hizmet-bolgelerimiz`, lastModified: SITE_LAST_UPDATED, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE_URL}/hakkimizda`, lastModified: SITE_LAST_UPDATED, changeFrequency: "monthly", priority: 0.75 },
     { url: `${BASE_URL}/calismalarimiz`, lastModified: new Date("2026-12-17"), changeFrequency: "monthly", priority: 0.7 },

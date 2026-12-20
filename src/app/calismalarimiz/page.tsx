@@ -3,14 +3,14 @@ import WorksPageClient from './WorksPageClient';
 import { getCanonicalUrl } from '@/lib/seo';
 
 export const metadata: Metadata = {
-  title: 'Çalışmalarımız & Saha Referansları | Bursa CNC Asansör',
-  description: 'Nilüfer, Osmangazi, Yıldırım, Mudanya ve Gürsu sahasında 15. kata kadar gerçekleştirdiğimiz mobil asansör kurulum örnekleri: 0505 608 07 00.',
+  title: 'Saha Çalışmalarımız & Kurulum Referansları | CNC Bursa',
+  description: 'Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve Gemlik sahasında 15. kata gerçekleştirdiğimiz dış cephe kurulum örnekleri ve vaka özetleri: 0505 608 07 00.',
   alternates: {
     canonical: getCanonicalUrl('/calismalarimiz'),
   },
   openGraph: {
-    title: 'Çalışmalarımız & Saha Referansları | Bursa CNC Asansör',
-    description: 'Nilüfer, Osmangazi, Yıldırım, Mudanya ve Gürsu sahasında 15. kata kadar gerçekleştirdiğimiz mobil asansör kurulum örnekleri.',
+    title: 'Saha Çalışmalarımız & Kurulum Referansları | CNC Bursa',
+    description: 'Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve Gemlik sahasında 15. kata gerçekleştirdiğimiz dış cephe kurulum örnekleri.',
     url: getCanonicalUrl('/calismalarimiz'),
   }
 };

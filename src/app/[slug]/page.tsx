@@ -2,7 +2,6 @@ import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { DISTRICTS, SERVICES } from '@/data';
 import { FOCUS_DISTRICTS, FOCUS_DISTRICT_SERVICES, BURSA_MERKEZ_B2B_SERVICES, OUTER_KIRALIK_ASANSOR_DISTRICTS } from '@/app/sitemap';
-import { getDistrictFaqs } from '@/lib/district-faqs';
 import ServicePageClient from './ServicePageClient';
 
 export const revalidate = 604800; // Sayfaları arka planda haftada 1 kez (7 gün) otomatik yenileyerek taze tutar.
@@ -257,7 +256,6 @@ export default async function ServicePage({ params }: Props) {
   }
 
   const isFocusDistrict = FOCUS_DISTRICTS.includes(district.slug);
-  const pageFaqs = getDistrictFaqs(district.slug, district.name, service.slug, service.faqs);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -359,46 +357,63 @@ export default async function ServicePage({ params }: Props) {
               ]
         }
       },
+      // İşletme ana varlığı (#organization referansının sayfa içinde tam çözülmesi için)
+      {
+        "@type": ["LocalBusiness", "MovingCompany"],
+        "@id": "https://bursakiralikasansor.com/#organization",
+        "name": "Bursa Kiralık Asansör CNC Evden Eve Nakliyat",
+        "url": "https://bursakiralikasansor.com",
+        "logo": "https://bursakiralikasansor.com/icon.png",
+        "telephone": "+905056080700",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Nilüfer",
+          "addressRegion": "Bursa",
+          "addressCountry": "TR"
+        }
+      },
       // Breadcrumb navigasyonu
       {
         "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Bursa Kiralık Asansör",
-            "item": "https://bursakiralikasansor.com"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": `${district.name} Kiralık Asansör`,
-            "item": `https://bursakiralikasansor.com/${district.slug}-kiralik-asansor`
-          },
-          ...(service.slug !== "kiralik-asansor" ? [
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": service.name,
-              "item": `https://bursakiralikasansor.com/${fullSlug}`
-            }
-          ] : [])
-        ]
-      },
-      ...(pageFaqs.length > 0 ? [
-        {
-          "@type": "FAQPage",
-          "@id": `https://bursakiralikasansor.com/${fullSlug}#faq`,
-          "mainEntity": pageFaqs.map((faq) => ({
-            "@type": "Question",
-            "name": faq.q,
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": faq.a
-            }
-          }))
-        }
-      ] : []),
+        "@id": `https://bursakiralikasansor.com/${fullSlug}#breadcrumb`,
+        "itemListElement": district.slug === "bursa-merkez"
+          ? [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Bursa Kiralık Asansör",
+                "item": "https://bursakiralikasansor.com"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": service.name,
+                "item": `https://bursakiralikasansor.com/${fullSlug}`
+              }
+            ]
+          : [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Bursa Kiralık Asansör",
+                "item": "https://bursakiralikasansor.com"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": `${district.name} Kiralık Asansör`,
+                "item": `https://bursakiralikasansor.com/${district.slug}-kiralik-asansor`
+              },
+              ...(service.slug !== "kiralik-asansor" ? [
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": service.name,
+                  "item": `https://bursakiralikasansor.com/${fullSlug}`
+                }
+              ] : [])
+            ]
+      }
     ]
   };
 

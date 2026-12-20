@@ -8,8 +8,10 @@ import { DISTRICTS, PHONE_NUMBER, SERVICES, WHATSAPP_LINK, USPS } from "@/data";
 import { CTASection } from "@/components/CTASection";
 import { FeaturesBar } from "@/components/FeaturesBar";
 import { Testimonials } from "@/components/Testimonials";
-import { ChevronRight, ArrowRight, CheckCircle2, Phone, MessageCircle, AlertTriangle, MapPin, Truck, UserCheck, Zap, Building2, ShieldCheck } from "lucide-react";
+import { ChevronRight, ArrowRight, CheckCircle2, Phone, MessageCircle, AlertTriangle, MapPin, Truck, UserCheck, Zap, Building2, ShieldCheck, Star } from "lucide-react";
 import { getDistrictFaqs } from "@/lib/district-faqs";
+import { DISTRICT_FIELD_PROOF } from "@/lib/district-proof";
+import { REVIEWS } from "@/data/reviews";
 import { trackPhoneClick, trackWhatsAppClick } from "@/lib/analytics";
 
 export default function ServicePageClient() {
@@ -38,6 +40,15 @@ export default function ServicePageClient() {
   const priorityDistricts = ["nilufer", "yildirim", "mudanya", "osmangazi", "gursu", "gemlik"];
   const districtServiceSlugs = ["kiralik-asansor", "kiralik-asansor-fiyatlari", "evden-eve-nakliyat", "evden-eve-asansorlu-nakliyat", "saatlik-asansor-kiralama"];
   const hasDistrictSearchContent = priorityDistricts.includes(district.slug) && districtServiceSlugs.includes(service.slug);
+  const fieldProof = DISTRICT_FIELD_PROOF[district.slug];
+  const localDistrictReviews = REVIEWS.filter((r) => r.district === district.name).slice(0, 4);
+  const isB2BService = [
+    "insaat-cephe-asansoru",
+    "insaat-malzemesi-tasima-asansoru",
+    "moloz-indirme-asansoru",
+    "cam-ve-pencere-tasima-asansoru",
+    "ofis-tasimaciligi",
+  ].includes(service.slug);
 
   const topNeighborhoods = district.neighborhoods.slice(0, 3);
   const neighborhoodStr = topNeighborhoods.join(", ");
@@ -755,8 +766,127 @@ export default function ServicePageClient() {
                   {service.slug !== "saatlik-asansor-kiralama" && <li><Link className="text-primary underline underline-offset-4" href={`/${district.slug}-saatlik-asansor-kiralama`}>{district.name} saatlik asansör kiralama</Link></li>}
                   {service.slug !== "kiralik-asansor" && <li><Link className="text-primary underline underline-offset-4" href={`/${district.slug}-kiralik-asansor`}>{district.name} kiralık asansör</Link></li>}
                   {service.slug !== "kiralik-asansor-fiyatlari" && <li><Link className="text-primary underline underline-offset-4" href={`/${district.slug}-kiralik-asansor-fiyatlari`}>{district.name} kiralık asansör fiyatları</Link></li>}
+                  <li><Link className="text-emerald-600 dark:text-emerald-400 font-semibold underline underline-offset-4" href="/asansor-ve-tasinma-hesaplayici">Ücretsiz {district.name} Asansör &amp; m³ Hesaplayıcı</Link></li>
                 </ul>
               </nav>
+            )}
+
+            {/* Anti-Doorway Local Proof: Neighborhood Setup Matrix + 3 District Field Photos */}
+            {fieldProof && (
+              <section className="mb-14 space-y-8">
+                <div className="rounded-3xl bg-white dark:bg-[#1e293b] border border-slate-200 dark:border-slate-700 p-6 sm:p-8 shadow-sm space-y-5">
+                  <div>
+                    <span className="inline-block text-xs font-extrabold uppercase tracking-wider text-primary mb-1.5">
+                      {district.name} Mahalle &amp; Bina Analizi
+                    </span>
+                    <h2 className="text-2xl font-display font-bold text-[#0f172a] dark:text-white mb-2">
+                      {district.name} Mahallelerine Göre Dış Cephe Asansör ve Taşıma Rehberi
+                    </h2>
+                    <p className="text-sm sm:text-base text-[#334155] dark:text-slate-300 leading-relaxed">
+                      {fieldProof.operationalSummary}
+                    </p>
+                  </div>
+
+                  <div className="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-700">
+                    <table className="w-full text-left text-xs sm:text-sm">
+                      <thead className="bg-slate-100 dark:bg-slate-900 text-slate-900 dark:text-white font-bold">
+                        <tr>
+                          <th className="p-3 border-b border-slate-200 dark:border-slate-700">Mahalle / Bölge</th>
+                          <th className="p-3 border-b border-slate-200 dark:border-slate-700">Bina &amp; Kat Yapısı</th>
+                          <th className="p-3 border-b border-slate-200 dark:border-slate-700">Sokak &amp; Yönetim Kısıtı</th>
+                          <th className="p-3 border-b border-slate-200 dark:border-slate-700">Önerilen Ekipman</th>
+                          <th className="p-3 border-b border-slate-200 dark:border-slate-700">Kurulum</th>
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-slate-200 dark:divide-slate-700 text-slate-700 dark:text-slate-300">
+                        {fieldProof.neighborhoodMatrix.map((row) => (
+                          <tr key={row.neighborhood}>
+                            <td className="p-3 font-bold text-slate-900 dark:text-white">{row.neighborhood}</td>
+                            <td className="p-3">{row.buildingProfile}</td>
+                            <td className="p-3">{row.streetAndRuleConstraint}</td>
+                            <td className="p-3">{row.recommendedEquipment}</td>
+                            <td className="p-3 font-semibold text-primary whitespace-nowrap">{row.avgSetupTime}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <div className="rounded-2xl bg-amber-500/10 border border-amber-500/30 p-4 text-xs sm:text-sm text-slate-800 dark:text-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <p>
+                      <strong>Saha Planlama Notu:</strong> {fieldProof.capacityAndRuleNote}
+                    </p>
+                    <Link
+                      href="/asansor-ve-tasinma-hesaplayici"
+                      className="shrink-0 inline-flex items-center gap-1 font-bold text-primary hover:underline"
+                    >
+                      Kat &amp; m³ Hesapla <ArrowRight className="w-4 h-4" />
+                    </Link>
+                  </div>
+                </div>
+
+                <div>
+                  <h2 className="text-2xl font-display font-bold text-[#0f172a] dark:text-white mb-4">
+                    {district.name} Sahasından Gerçek Kurulum ve Taşıma Kareleri
+                  </h2>
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    {fieldProof.photos.map((photo) => (
+                      <figure
+                        key={photo.title}
+                        className="overflow-hidden rounded-2xl bg-white dark:bg-[#1e293b] border border-slate-200 dark:border-slate-700 shadow-sm flex flex-col"
+                      >
+                        <div className="aspect-[4/3] relative overflow-hidden">
+                          <Image
+                            src={photo.src}
+                            alt={photo.alt}
+                            fill
+                            className="object-cover"
+                            sizes="(max-width: 640px) 100vw, 33vw"
+                          />
+                        </div>
+                        <figcaption className="p-4 flex-1 flex flex-col justify-between">
+                          <div className="font-bold text-sm text-slate-900 dark:text-white mb-1">{photo.title}</div>
+                          <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">{photo.caption}</p>
+                        </figcaption>
+                      </figure>
+                    ))}
+                  </div>
+                </div>
+              </section>
+            )}
+
+            {/* Dedicated B2B / Contractor Commercial Path */}
+            {isB2BService && (
+              <section className="mb-14 rounded-3xl bg-[#071320] text-white p-6 sm:p-8 border-2 border-primary/40 space-y-4">
+                <div className="inline-flex items-center gap-2 bg-primary/20 border border-primary/30 text-primary px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+                  <Building2 className="w-4 h-4" />
+                  Şantiye, Usta &amp; Kurumsal Kiralama Hattı
+                </div>
+                <h2 className="text-xl sm:text-2xl font-display font-bold text-white">
+                  Ustalara, Cam/Doğrama Firmalarına ve Şantiyelere Özel Günlük &amp; Haftalık Tarife
+                </h2>
+                <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
+                  Konut taşımalarından ayrı olarak; inşaat şantiyeleri, cam balkon/PVC montaj ekipleri, parke-seramik ustaları ve mesai dışı (akşam/hafta sonu) plaza-ofis taşımaları için <strong>MYK belgeli operatör dahil yarım gün, tam gün ve haftalık kurumsal kiralama</strong> planlaması yapıyoruz.
+                </p>
+                <div className="flex flex-wrap gap-3 pt-1">
+                  <a
+                    href={`https://wa.me/90${PHONE_NUMBER.replace(/\D/g, "").replace(/^0/, "")}?text=${encodeURIComponent(`Merhaba, ${service.name} için şantiye/kurumsal günlük-saatlik kiralama teklifi almak istiyorum.`)}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackWhatsAppClick(`B2B ${service.slug}`)}
+                    className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold px-5 py-3 rounded-xl text-sm transition-colors"
+                  >
+                    <MessageCircle className="w-4 h-4" /> Kurumsal WhatsApp Teklifi Al
+                  </a>
+                  <a
+                    href={`tel:${PHONE_NUMBER.replace(/\D/g, "")}`}
+                    onClick={() => trackPhoneClick(`B2B ${service.slug}`)}
+                    className="inline-flex items-center gap-2 bg-primary hover:bg-orange-600 text-white font-bold px-5 py-3 rounded-xl text-sm transition-colors"
+                  >
+                    <Phone className="w-4 h-4" /> Şantiye Planlama: {PHONE_NUMBER}
+                  </a>
+                </div>
+              </section>
             )}
 
             {/* Dynamic Local Content */}
@@ -918,6 +1048,40 @@ export default function ServicePageClient() {
             </section>
 
             
+            {/* District-Specific Customer Reviews (Anti-Doorway Local Social Proof) */}
+            {localDistrictReviews.length > 0 && (
+              <section className="mb-14">
+                <h2 className="text-2xl font-display font-bold text-[#0f172a] dark:text-white mb-5 pb-3 border-b-2 border-[#e2e8f0] dark:border-white/10">
+                  {district.name} Bölgesi Müşteri Deneyimleri
+                </h2>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {localDistrictReviews.map((rev) => (
+                    <div
+                      key={rev.id}
+                      className="bg-white dark:bg-[#1e293b] border border-slate-200 dark:border-slate-700 rounded-2xl p-5 flex flex-col justify-between shadow-xs"
+                    >
+                      <div>
+                        <div className="flex items-center gap-1 mb-2.5">
+                          {Array.from({ length: rev.rating }, (_, i) => (
+                            <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
+                          ))}
+                        </div>
+                        <p className="text-sm text-slate-700 dark:text-slate-300 italic leading-relaxed mb-4">
+                          &quot;{rev.text}&quot;
+                        </p>
+                      </div>
+                      <div className="flex items-center justify-between text-xs pt-3 border-t border-slate-100 dark:border-slate-700">
+                        <span className="font-bold text-slate-900 dark:text-white">{rev.name}</span>
+                        <span className="px-2.5 py-0.5 rounded-full bg-primary/10 text-primary font-semibold">
+                          {rev.district}
+                        </span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
+
             {/* Testimonials (Review Schema Sinyalini Doğrulamak İçin) */}
             <section className="mb-14">
               <Testimonials />

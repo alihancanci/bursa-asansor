@@ -1,4 +1,6 @@
 import { Metadata } from 'next';
+import { notFound } from 'next/navigation';
+import { DISTRICTS } from '@/data';
 import { BLOG_POSTS } from '@/data/blog';
 import BlogPostClient from './BlogPostClient';
 
@@ -17,7 +19,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = BLOG_POSTS.find(p => p.slug === paramsSlug);
   
   if (!post) {
-    return { title: 'Yazı Bulunamadı | Blog' };
+    return {
+      title: 'Yazı Bulunamadı | Blog',
+      robots: { index: false, follow: false },
+    };
   }
 
   const description = post.metaDescription || post.excerpt;
@@ -27,7 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     title: {
-      absolute: post.title.length <= 62 ? post.title : `${post.title.substring(0, 59).trimEnd()}...`,
+      absolute: post.title.length <= 60 ? post.title : `${post.title.substring(0, 57).trimEnd()}...`,
     },
     description: snippetDescription,
     keywords: post.keywords,
@@ -54,10 +59,11 @@ export default async function BlogPost({ params }: Props) {
   const { slug } = await params;
   const post = BLOG_POSTS.find(p => p.slug === slug);
 
-  if (!post) return null;
+  if (!post) {
+    notFound();
+  }
 
-  // Güvenli Tarih Çevirici (Vercel Build Hatasını Engeller)
-  let isoDate = new Date().toISOString();
+  let isoDate = "2026-04-01T09:00:00.000Z";
   if (post.date) {
     const d = new Date(post.date);
     if (!isNaN(d.getTime())) {
@@ -65,38 +71,67 @@ export default async function BlogPost({ params }: Props) {
     }
   }
 
-  // Tüm yazılar için Zengin Şema (Topical Authority)
-  /* eslint-disable-next-line @typescript-eslint/no-explicit-any */
-  const graph: any[] = [
-    {
-      "@type": ["Article", "BlogPosting"],
-      "url": `https://bursakiralikasansor.com/blog/${post.slug}`,
-      "headline": post.title,
-      "description": post.metaDescription || post.excerpt,
-      "author": { "@type": "Person", "name": post.author },
-      "publisher": { 
-        "@type": "Organization", 
-        "name": "Bursa Kiralık Asansör CNC Evden Eve Nakliyat",
-        "logo": { "@type": "ImageObject", "url": "https://bursakiralikasansor.com/favicon.ico" }
-      },
-      "datePublished": isoDate,
-      "image": post.image
-    }
-  ];
+  const mentionedDistricts = DISTRICTS.filter(
+    (d) => d.slug !== "bursa-merkez" && (post.content.includes(d.name) || post.title.includes(d.name))
+  );
+
+  const imageUrl = post.image.startsWith("http")
+    ? post.image
+    : `https://bursakiralikasansor.com${post.image}`;
 
   const richSchema = {
     "@context": "https://schema.org",
-    "@graph": graph
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "@id": `https://bursakiralikasansor.com/blog/${post.slug}#breadcrumb`,
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://bursakiralikasansor.com" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://bursakiralikasansor.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": post.title, "item": `https://bursakiralikasansor.com/blog/${post.slug}` }
+        ]
+      },
+      {
+        "@type": ["Article", "BlogPosting"],
+        "@id": `https://bursakiralikasansor.com/blog/${post.slug}#article`,
+        "mainEntityOfPage": `https://bursakiralikasansor.com/blog/${post.slug}`,
+        "url": `https://bursakiralikasansor.com/blog/${post.slug}`,
+        "headline": post.title,
+        "description": post.metaDescription || post.excerpt,
+        "inLanguage": "tr-TR",
+        "author": { "@type": "Organization", "name": "Bursa Kiralık Asansör CNC Evden Eve Nakliyat", "url": "https://bursakiralikasansor.com/hakkimizda" },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://bursakiralikasansor.com/#organization",
+          "name": "Bursa Kiralık Asansör CNC Evden Eve Nakliyat",
+          "logo": { "@type": "ImageObject", "url": "https://bursakiralikasansor.com/icon.png", "width": 512, "height": 512 }
+        },
+        "datePublished": isoDate,
+        "dateModified": "2026-12-20T12:00:00.000Z",
+        "image": imageUrl,
+        "about": [
+          { "@type": "Thing", "name": post.keywords?.[0] || post.category },
+          { "@type": "Place", "name": "Bursa", "sameAs": "https://www.wikidata.org/wiki/Q40738" }
+        ],
+        ...(mentionedDistricts.length > 0
+          ? {
+              "mentions": mentionedDistricts.map((d) => ({
+                "@type": "AdministrativeArea",
+                "name": d.name,
+                ...(d.wikidataId ? { "sameAs": `https://www.wikidata.org/wiki/${d.wikidataId}` } : {})
+              }))
+            }
+          : {})
+      }
+    ]
   };
 
   return (
     <>
-      {richSchema && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(richSchema) }}
-        />
-      )}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(richSchema) }}
+      />
       <BlogPostClient post={post} />
     </>
   );

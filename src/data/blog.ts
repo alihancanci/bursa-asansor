@@ -257,15 +257,15 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: "6",
     slug: "asansor-vs-vinc-karsilastirma",
-    title: "Ev Taşıma Vinci mi Mobil Asansör mü? 2026 Fiyat Farkı",
-    excerpt: "Asansörlü vinç (ev taşıma vinci) ile dış cephe mobil asansörü farkı nedir? Hız, güvenlik, 15. kata erişim ve 2026 saatlik kiralama fiyat karşılaştırma tablosu.",
+    title: "Ev Taşıma Vinci & Eşya Taşıma Vinci Kiralama (2026 Farkı)",
+    excerpt: "Bursa ev taşıma vinci (mobil eşya taşıma asansörü) ile sepetli vinç farkı nedir? 15. kata 25 dk kurulum, güvenlik ve 2026 saatlik kiralama karşılaştırması.",
     date: "29 Mart 2026",
     readTime: "8 dk okuma",
     category: "Lojistik & Teknoloji",
     author: "Bursa Kiralık Asansör ve Evden Eve Nakliyat Ekibi",
     image: "/images/service-abstract.png",
-    metaDescription: "Ev taşıma vinci (asansörlü vinç) ile dış cephe mobil asansörü farkı nedir? 2026 hız, güvenlik ve saatlik kiralama fiyat karşılaştırma tablosu.",
-    keywords: ["asansörlü vinç", "asansör vinç", "ev taşıma vinci", "asansör vs vinç", "eşya taşıma vinç fiyatları", "inşaat cephe asansörü", "moloz indirme asansörü"],
+    metaDescription: "Bursa ev taşıma vinci (mobil eşya taşıma asansörü) saatlik kiralama ve sepetli vinç farkı: 15. kata 25 dk kurulum, %50 ekonomik: 0505 608 07 00.",
+    keywords: ["ev taşıma vinci", "eşya taşıma vinç", "evden eve vinç", "asansörlü vinç", "ev taşıma vinç kiralama bursa", "inşaat cephe asansörü", "moloz indirme asansörü"],
     faqs: [
       { q: "Kaç tona kadar malzeme çıkarabilir?", a: "Vinçler tonlarca ağırlığı kaldırabilirken, mobil asansörlerin sepeti yaklaşık 300-400 kg kapasitelidir. Fakat asansörler peşpeşe sürekli tur atarak (seri transfer) günlük tonaja ulaşmada vinçleri yenebilir." },
       { q: "Kurulum süresi hangisinde daha kısadır?", a: "Tartışmasız mobil asansör. Araç sokağa girer, 20 dakikada kurulur ve anında malzeme taşıtmaya başlar. Vinçlerde denge ve sapan bağlama işlemleri uzun sürer." },
@@ -273,7 +273,12 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     content: `
       <div class="bg-blue-50 dark:bg-blue-950/30 border-l-4 border-primary p-5 rounded-r-xl my-6">
-        <p class="mb-3 font-medium"><strong>Kısa Yanıt:</strong> Ev eşyası, mobilya, cam balkon, alçıpan, parke, seramik ve çuvallı moloz taşımada <strong>dış cephe mobil asansörü (halk arasında asansörlü vinç / ev taşıma vinci)</strong>, klasik sepetli veya halatlı vinçlere göre <strong>%50 daha ekonomik ve %100 daha güvenlidir</strong>. 15. kata kadar 25 dakikada kurulan sistemlerimiz için <a href="/" class="text-primary font-bold underline">Bursa kiralık asansör</a> veya <a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="text-primary font-bold underline">2026 saatlik fiyat rehberi</a> sayfalarımıza göz atabilirsiniz.</p>
+        <p class="mb-3 font-medium"><strong>Kısa Yanıt:</strong> Halk arasında <strong>ev taşıma vinci</strong>, <strong>eşya taşıma vinci</strong> veya <strong>evden eve vinç</strong> olarak aranan raylı dış cephe mobil asansörümüz; ev eşyası, mobilya, cam balkon, alçıpan, parke ve çuvallı moloz çıkarımında klasik halatlı/sepetli vinçlere göre <strong>%50 daha ekonomik ve sallantısız olduğu için %100 daha güvenlidir</strong>. Bursa genelinde 15. kata 25 dakikada operatörlü kurulum yapıyoruz:</p>
+        <div class="flex flex-wrap gap-3 pt-1">
+          <a href="/" class="inline-block bg-primary text-white text-sm font-bold px-4 py-2 rounded-lg hover:bg-orange-600 transition-colors">Saatlik Ev Taşıma Vinci / Asansör Kirala</a>
+          <a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="inline-block bg-orange-600 text-white text-sm font-bold px-4 py-2 rounded-lg hover:bg-orange-700 transition-colors">2026 Saatlik Kiralama Rehberi</a>
+          <a href="/bursa-evden-eve-nakliyat" class="inline-block bg-slate-900 text-white text-sm font-bold px-4 py-2 rounded-lg hover:bg-slate-800 transition-colors">Komple Evden Eve Nakliyat</a>
+        </div>
       </div>
 
       <h2>Yüksek Kat Maliyet Savaşları: Asansörlü Vinç mi, Klasik Vinç mi?</h2>
@@ -326,14 +331,14 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: "7",
     slug: "tasinirken-asansor-zorunlu-mu",
-    title: "Asansörlü Nakliyat Zorunlu mu? Apartman Asansörü Cezası",
-    excerpt: "Asansörlü nakliyat zorunlu mu, apartman asansöründe eşya taşımak yasak mı? 2026 Kat Mülkiyeti Kanunu, yük taşıma cezası ve saatlik dış cephe asansörü çözümü.",
+    title: "Asansörlü Nakliyat Zorunlu mu? Bina Asansörü Cezası 2026",
+    excerpt: "Asansörlü nakliyat zorunlu mu, bina asansöründe eşya taşımak yasak mı? 2026 yönetici kapatma hakkı, yük taşıma cezası ve 30 dk dış cephe asansörü çözümü.",
     date: "30 Mart 2026",
     readTime: "6 dk okuma",
     category: "Taşınma Planlaması",
     author: "Bursa Kiralık Asansör ve Evden Eve Nakliyat Ekibi",
     image: "/images/hero-bg.png",
-    metaDescription: "Asansörlü nakliyat zorunlu mu, apartman asansöründe eşya taşımak yasak mı? 2026 Kat Mülkiyeti Kanunu, yük taşıma cezası ve saatlik dış cephe asansörü çözümü.",
+    metaDescription: "Asansörlü nakliyat zorunlu mu, bina asansöründe eşya taşımak yasak mı? 2026 yönetici kapatma hakkı, yük taşıma cezası ve 30 dk dış cephe çözümü.",
     keywords: ["apartman asansöründe eşya taşımak yasak mı", "asansörle eşya taşımak yasak mı", "asansörde eşya taşımak yasak mı", "asansörde yük taşıma cezası", "bina asansöründe eşya taşıma", "asansörlü nakliyat zorunlu mu", "taşınırken asansör zorunlu mu"],
     faqs: [
       { q: "Apartman asansöründe eşya veya yük taşımanın cezası var mı?", a: "Evet. Site yönetim planına aykırı şekilde yolcu asansöründe eşya taşındığında yönetim idari para cezası kesebilir ve asansörde meydana gelen tüm teknik arıza/bakım masraflarını taşınan kişiye fatura edebilir." },

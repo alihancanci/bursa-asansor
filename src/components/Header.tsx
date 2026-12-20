@@ -57,6 +57,13 @@ export function Header() {
             </Link>
 
             <Link
+              href="/asansor-ve-tasinma-hesaplayici"
+              className="hidden lg:flex items-center text-sm font-bold text-primary hover:text-orange-600 transition-colors pr-1"
+            >
+              Hesaplayıcı
+            </Link>
+
+            <Link
               href="/hizmet-bolgelerimiz"
               className="hidden md:flex items-center text-sm font-bold text-slate-700 dark:text-slate-200 hover:text-primary transition-colors pr-1"
             >
@@ -126,6 +133,13 @@ export function Header() {
               className="px-4 py-3 text-base font-semibold text-slate-700 dark:text-slate-200 border-b border-slate-200 dark:border-slate-800 hover:text-primary transition-colors"
             >
               Kiralık Asansör Fiyatları
+            </Link>
+            <Link
+              href="/asansor-ve-tasinma-hesaplayici"
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="px-4 py-3 text-base font-bold text-emerald-600 dark:text-emerald-400 border-b border-slate-200 dark:border-slate-800 hover:text-primary transition-colors"
+            >
+              Ücretsiz Asansör &amp; Hacim (m³) Hesaplayıcı
             </Link>
             <Link
               href="/hizmet-bolgelerimiz"

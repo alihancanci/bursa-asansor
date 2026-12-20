@@ -251,6 +251,12 @@ export function Footer() {
                   Bursa Evden Eve Nakliyat
                 </Link>
               </li>
+              <li>
+                <Link href="/asansor-ve-tasinma-hesaplayici" className="text-emerald-300 hover:text-primary transition-colors text-sm flex items-center gap-2 font-semibold">
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0" />
+                  Ücretsiz Asansör &amp; Hacim (m³) Hesaplayıcı
+                </Link>
+              </li>
               {MOVING_SERVICES.map(s => (
                 <li key={s.slug}>
                   <Link

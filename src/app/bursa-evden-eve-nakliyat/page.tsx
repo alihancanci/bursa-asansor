@@ -347,19 +347,27 @@ export default function BursaEvdenEveNakliyatPage() {
               </div>
             </div>
 
-            <div className="pt-4 border-t border-slate-100 dark:border-slate-700 flex flex-wrap items-center gap-4 text-sm text-slate-500 dark:text-slate-400">
-              <span className="flex items-center gap-1.5">
-                <CheckCircle className="w-4 h-4 text-emerald-500" />
-                Ücretsiz Yerinde Keşif
-              </span>
-              <span className="flex items-center gap-1.5">
-                <CheckCircle className="w-4 h-4 text-emerald-500" />
-                15. Kata Kadar Mobil Asansör
-              </span>
-              <span className="flex items-center gap-1.5">
-                <CheckCircle className="w-4 h-4 text-emerald-500" />
-                Sabit Fiyat &amp; VIP Güvence
-              </span>
+            <div className="pt-4 border-t border-slate-100 dark:border-slate-700 flex flex-wrap items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
+              <div className="flex flex-wrap items-center gap-4">
+                <span className="flex items-center gap-1.5">
+                  <CheckCircle className="w-4 h-4 text-emerald-500" />
+                  Ücretsiz Yerinde Keşif
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <CheckCircle className="w-4 h-4 text-emerald-500" />
+                  15. Kata Kadar Mobil Asansör
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <CheckCircle className="w-4 h-4 text-emerald-500" />
+                  Sabit Fiyat &amp; VIP Güvence
+                </span>
+              </div>
+              <Link
+                href="/asansor-ve-tasinma-hesaplayici"
+                className="inline-flex items-center gap-1.5 text-primary font-bold hover:underline"
+              >
+                Ücretsiz Eşya Hacmi (m³) &amp; Asansör Uygunluk Hesapla <ArrowRight className="w-4 h-4" />
+              </Link>
             </div>
           </section>
 

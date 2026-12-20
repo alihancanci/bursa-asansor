@@ -585,12 +585,20 @@ export default function HomePageClient() {
                       <Phone className="w-5 h-5 shrink-0" />
                       {t('home.call_for_exact_price', 'Net fiyat teklifi ve ücretsiz yerinde keşif için bizi arayın.')}
                     </p>
-                    <Link
-                      href="/bursa-merkez-kiralik-asansor-fiyatlari"
-                      className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-primary hover:bg-orange-600 text-white font-bold text-xs sm:text-sm whitespace-nowrap transition-colors shadow-sm"
-                    >
-                      2026 Fiyat Rehberi <ArrowRight className="w-4 h-4" />
-                    </Link>
+                    <div className="flex flex-wrap gap-2.5">
+                      <Link
+                        href="/asansor-ve-tasinma-hesaplayici"
+                        className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-white/10 hover:bg-black text-white font-bold text-xs sm:text-sm whitespace-nowrap transition-colors shadow-sm"
+                      >
+                        Ücretsiz Uygunluk &amp; m³ Hesapla <ArrowRight className="w-4 h-4" />
+                      </Link>
+                      <Link
+                        href="/bursa-merkez-kiralik-asansor-fiyatlari"
+                        className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-primary hover:bg-orange-600 text-white font-bold text-xs sm:text-sm whitespace-nowrap transition-colors shadow-sm"
+                      >
+                        2026 Fiyat Rehberi <ArrowRight className="w-4 h-4" />
+                      </Link>
+                    </div>
                   </div>
                 </div>
               </div>
