@@ -242,7 +242,17 @@ export default function HomePageClient() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {SERVICES.slice(0, 6).map((service, idx) => {
+            {[
+              "kiralik-asansor",
+              "evden-eve-nakliyat",
+              "saatlik-asansor-kiralama",
+              "kiralik-asansor-fiyatlari",
+              "yuksek-kat-esya-tasima-asansoru",
+              "villa-tasimaciligi",
+            ]
+              .map((slug) => SERVICES.find((s) => s.slug === slug))
+              .filter((s): s is NonNullable<typeof s> => Boolean(s))
+              .map((service, idx) => {
               const Icon = getServiceIcon(service.slug);
               return (
                 <motion.div
@@ -373,11 +383,50 @@ export default function HomePageClient() {
                 className="p-5 rounded-2xl bg-slate-50 dark:bg-navy border border-slate-200 dark:border-white/10 hover:border-primary transition-all group"
               >
                 <div className="font-bold text-secondary dark:text-white group-hover:text-primary mb-1.5 flex items-center justify-between">
-                  <span>Parça Eşya &amp; Nakliyecilere Asansör</span>
+                  <span>Parça Eşya &amp; Öğrenci Taşıma</span>
                   <ArrowRight className="w-4 h-4 text-primary shrink-0" />
                 </div>
                 <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                  Şehir dışından Bursa&apos;ya gelen nakliye firmalarına kiralık operatörlü asansör desteği ve öğrenci/bekar evi az eşya taşıma çözümleri.
+                  Görükle öğrenci evi, az eşya, yazlık kısmi mobilya ve şehir dışından Bursa&apos;ya gelen nakliyecilere saatlik asansör desteği.
+                </p>
+              </Link>
+
+              <Link
+                href="/bursa-merkez-piyano-tasima-asansoru"
+                className="p-5 rounded-2xl bg-slate-50 dark:bg-navy border border-slate-200 dark:border-white/10 hover:border-primary transition-all group"
+              >
+                <div className="font-bold text-secondary dark:text-white group-hover:text-primary mb-1.5 flex items-center justify-between">
+                  <span>Piyano &amp; Çelik Kasa Asansörü</span>
+                  <ArrowRight className="w-4 h-4 text-primary shrink-0" />
+                </div>
+                <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                  Kuyruklu/duvar piyanosu, çelik para kasası ve ağır medikal/endüstriyel cihazlar için 400 kg kapasiteli sarsıntısız dış cephe transferi.
+                </p>
+              </Link>
+
+              <Link
+                href="/bursa-merkez-ceyiz-tasima"
+                className="p-5 rounded-2xl bg-slate-50 dark:bg-navy border border-slate-200 dark:border-white/10 hover:border-primary transition-all group"
+              >
+                <div className="font-bold text-secondary dark:text-white group-hover:text-primary mb-1.5 flex items-center justify-between">
+                  <span>Çeyiz Taşıma &amp; Yeni Ev Kurulumu</span>
+                  <ArrowRight className="w-4 h-4 text-primary shrink-0" />
+                </div>
+                <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                  Düğün öncesi çeyiz kolileri, sıfır beyaz eşyalar ve mobilyalar için hijyenik ambalajlı, marangoz kurulumlu ve 15. kat asansörlü nakliye.
+                </p>
+              </Link>
+
+              <Link
+                href="/bursa-sehirler-arasi-evden-eve-nakliyat"
+                className="p-5 rounded-2xl bg-slate-50 dark:bg-navy border border-slate-200 dark:border-white/10 hover:border-primary transition-all group"
+              >
+                <div className="font-bold text-secondary dark:text-white group-hover:text-primary mb-1.5 flex items-center justify-between">
+                  <span>Bursa Şehirler Arası Nakliyat (81 İl)</span>
+                  <ArrowRight className="w-4 h-4 text-primary shrink-0" />
+                </div>
+                <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                  İstanbul, Ankara, İzmir ve Türkiye&apos;nin 81 iline Bursa çıkışlı/varışlı uzun yol ambalajlı, marangozlu ve asansörlü evden eve nakliyat.
                 </p>
               </Link>
             </div>

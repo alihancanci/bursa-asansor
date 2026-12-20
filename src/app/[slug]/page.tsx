@@ -83,14 +83,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (district.slug === "bursa-merkez") {
     const merkezB2BTitles: Record<string, string> = {
+      "saatlik-asansor-kiralama": "Bursa Saatlik Asansör Kiralama | 30 Dk Operatörlü Kurulum",
       "kiralik-asansor-fiyatlari": "Bursa Kiralık Asansör Fiyatları 2026 | Saatlik & Günlük",
       "insaat-cephe-asansoru": "Bursa İnşaat Cephe Asansörü Kiralama | 15. Kata Kadar",
       "insaat-malzemesi-tasima-asansoru": "Bursa İnşaat Malzemesi Taşıma Asansörü Kiralama",
       "moloz-indirme-asansoru": "Bursa Moloz İndirme Asansörü Kiralama (Saatlik/Günlük)",
       "cam-ve-pencere-tasima-asansoru": "Bursa Cam Balkon & Pencere Taşıma Asansörü Kiralama",
       "beyaz-esya-tasima-asansoru": "Bursa Beyaz Eşya & Mobilya Taşıma Asansörü Kiralama",
+      "yuksek-kat-esya-tasima-asansoru": "Bursa Yüksek Kat Eşya Asansörü & 15. Kat Ev Taşıma Vinci",
+      "piyano-tasima-asansoru": "Bursa Piyano & Çelik Kasa Taşıma Asansörü (15. Kata Kadar)",
       "ofis-tasimaciligi": "Bursa Ofis ve Büro Taşımacılığı | Asansörlü Nakliyat",
-      "parca-esya-tasima": "Bursa Parça Eşya Taşıma & Az Eşya Nakliye (Asansörlü)",
+      "parca-esya-tasima": "Bursa Parça Eşya & Öğrenci Evi Taşıma (Asansörlü Nakliye)",
+      "villa-tasimaciligi": "Bursa Villa Taşımacılığı | Bademli & Balat VIP Nakliyat",
+      "ceyiz-tasima": "Bursa Çeyiz Taşıma | Asansörlü & Kurulumlu Çeyiz Nakliyesi",
     };
     if (merkezB2BTitles[service.slug]) {
       title = merkezB2BTitles[service.slug];
@@ -158,17 +163,23 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       orhangazi: "Orhangazi kiralık asansör ve mobil dış cephe asansörü kiralama. Arapzade, Muradiye ve Hürriyet mahallelerinde 15. kata kadar kurulum: 0505 608 07 00.",
     };
     description = districtDescriptions[district.slug] ?? `${district.name} kiralık asansör ve saatlik mobil asansör kiralama. 15. kata kadar güvenli kurulum ve fiyat için arayın: 0505 608 07 00.`;
+  } else if (district.slug === "bursa-merkez" && service.slug === "saatlik-asansor-kiralama") {
+    description = "Bursa saatlik asansör kiralama: tek parça eşya, kendi aracıyla taşınanlar ve nakliyeciler için 15. kata 30 dk operatörlü kurulum: 0505 608 07 00.";
   } else if (district.slug === "bursa-merkez" && service.slug === "kiralik-asansor-fiyatlari") {
     description = "2026 Bursa kiralık asansör, mobil asansör ve eşya taşıma asansörü kiralama fiyatları. 15. kata operatör dahil saatlik/günlük teklif: 0505 608 07 00.";
   } else if (district.slug === "bursa-merkez" && BURSA_MERKEZ_B2B_SERVICES.includes(service.slug)) {
     const merkezB2BDescriptions: Record<string, string> = {
       "insaat-cephe-asansoru": "Bursa inşaat cephe asansörü kiralama. Şantiye, dış cephe tadilatı, parke, seramik ve alçıpan çıkarımı için 15. kata operatörlü kurulum: 0505 608 07 00.",
-      "insaat-malzemesi-tasima-asansoru": "Bursa inşaat malzemesi taşıma asansörü kiralama. Şantiye, parke, seramik, alçıpan, fayans ve çatı malzemeleri için 15. kata kadar saatlik/günlük asansör.",
+      "insaat-malzemesi-tasima-asansoru": "Bursa inşaat malzemesi taşıma asansörü kiralama. Şantiye, parke, seramik, alçıpan, güneş paneli ve çatı malzemeleri için 15. kata saatlik/günlük asansör.",
       "moloz-indirme-asansoru": "Bursa moloz indirme asansörü kiralama. Daire tadilatı ve kentsel dönüşümde 15. kata kadar çuvallı moloz ve yıkım malzemesi indirme: 0505 608 07 00.",
       "cam-ve-pencere-tasima-asansoru": "Bursa cam balkon ve pencere taşıma asansörü kiralama. PVC doğrama, kış bahçesi ve büyük cephe camlarını 15. kata sarsıntısız çıkarma: 0505 608 07 00.",
-      "beyaz-esya-tasima-asansoru": "Bursa beyaz eşya ve mobilya taşıma asansörü. Merdivenden dönmeyen buzdolabı, çamaşır makinesi ve L koltuklar için saatlik ev taşıma vinci: 0505 608 07 00.",
-      "ofis-tasimaciligi": "Bursa ofis ve büro taşımacılığı. Plaza, iş merkezi ve kurumsal firmalar için 15. kata kadar dış cephe asansörlü, sigortalı ofis nakliyesi: 0505 608 07 00.",
-      "parca-esya-tasima": "Bursa parça eşya taşıma ve az eşya nakliye. Öğrenci evi, yazlık eşyası, tek koltuk veya beyaz eşya için ekonomik asansörlü nakliyat: 0505 608 07 00.",
+      "beyaz-esya-tasima-asansoru": "Bursa beyaz eşya ve mobilya taşıma asansörü. Merdivenden sığmayan buzdolabı, klima ve L koltuklar için saatlik dış cephe kurulumu: 0505 608 07 00.",
+      "yuksek-kat-esya-tasima-asansoru": "Bursa yüksek kat eşya taşıma asansörü ve ev taşıma vinci: 10–15. kat (45-50m) rezidans ve sitelerde operatörlü dış cephe kurulumu: 0505 608 07 00.",
+      "piyano-tasima-asansoru": "Bursa piyano taşıma asansörü ve çelik kasa çıkarma hizmeti. Kuyruklu/duvar piyanosu ve ağır cihazlar için 15. kata sarsıntısız transfer: 0505 608 07 00.",
+      "ofis-tasimaciligi": "Bursa ofis, klinik ve büro taşımacılığı. Plaza, iş merkezi ve kurumsal firmalar için 15. kata kadar dış cephe asansörlü ofis nakliyesi: 0505 608 07 00.",
+      "parca-esya-tasima": "Bursa parça eşya taşıma ve Görükle öğrenci evi nakliyesi. Az eşya, yazlık eşyası, tek koltuk ve beyaz eşya için ekonomik asansörlü taşıma: 0505 608 07 00.",
+      "villa-tasimaciligi": "Bursa villa taşımacılığı: Bademli, Balat, Çağrışan ve Doburca'da bahçe aşan mobil asansör, çift marangoz ve VIP ambalajlı nakliyat: 0505 608 07 00.",
+      "ceyiz-tasima": "Bursa çeyiz taşıma ve yeni ev nakliyesi. Düğün öncesi sıfır beyaz eşya, mobilya montajı ve çeyiz kolileri için 15. kat asansörlü taşıma: 0505 608 07 00.",
     };
     description = merkezB2BDescriptions[service.slug] ?? description;
   } else if (district.slug === "mudanya") {

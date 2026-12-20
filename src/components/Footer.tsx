@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
-import { ELEVATOR_SERVICES, MOVING_SERVICES, PHONE_NUMBER, GOOGLE_REVIEW_LINK } from "@/data";
+import { PHONE_NUMBER, GOOGLE_REVIEW_LINK } from "@/data";
 import { trackPhoneClick } from "@/lib/analytics";
 import { ArrowUpToLine, Phone, MapPin, Clock, Truck, ShieldCheck, CheckCircle2, Star } from "lucide-react";
 
@@ -217,28 +217,39 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Column 2: Kiralık Asansör Hizmetleri */}
+          {/* Column 2: Kiralık Asansör Hizmetleri (Yalnızca %100 İndeksli Kanonik Sayfalar) */}
           <div className="lg:col-span-1">
             <div className="flex items-center gap-2 mb-5">
               <ArrowUpToLine className="h-4 w-4 text-primary shrink-0" />
               <h3 className="text-sm font-bold text-white uppercase tracking-wider font-display">{t('footer.elevator_services', 'Kiralık Asansör')}</h3>
             </div>
             <ul className="space-y-2.5">
-              {ELEVATOR_SERVICES.map(s => (
-                <li key={s.slug}>
+              {[
+                { href: "/", label: "Bursa Kiralık Asansör" },
+                { href: "/bursa-merkez-saatlik-asansor-kiralama", label: "Saatlik Asansör Kiralama" },
+                { href: "/bursa-merkez-kiralik-asansor-fiyatlari", label: "Kiralık Asansör Fiyatları" },
+                { href: "/bursa-merkez-yuksek-kat-esya-tasima-asansoru", label: "Yüksek Kat & Ev Taşıma Vinci" },
+                { href: "/bursa-merkez-piyano-tasima-asansoru", label: "Piyano & Çelik Kasa Asansörü" },
+                { href: "/bursa-merkez-beyaz-esya-tasima-asansoru", label: "Beyaz Eşya & Mobilya Asansörü" },
+                { href: "/bursa-merkez-cam-ve-pencere-tasima-asansoru", label: "Cam Balkon & Pencere Asansörü" },
+                { href: "/bursa-merkez-insaat-malzemesi-tasima-asansoru", label: "İnşaat Malzemesi Asansörü" },
+                { href: "/bursa-merkez-insaat-cephe-asansoru", label: "İnşaat Cephe Asansörü" },
+                { href: "/bursa-merkez-moloz-indirme-asansoru", label: "Moloz İndirme Asansörü" },
+              ].map((item) => (
+                <li key={item.href}>
                   <Link
-                    href={s.slug === "kiralik-asansor" ? "/" : `/bursa-merkez-${s.slug}`}
+                    href={item.href}
                     className="text-slate-300 hover:text-primary transition-colors text-sm flex items-center gap-2"
                   >
                     <span className="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0" />
-                    {s.name}
+                    {item.label}
                   </Link>
                 </li>
               ))}
             </ul>
           </div>
 
-          {/* Column 3: Nakliyat Hizmetleri */}
+          {/* Column 3: Nakliyat Hizmetleri (Yalnızca %100 İndeksli Kanonik Sayfalar) */}
           <div className="lg:col-span-1">
             <div className="flex items-center gap-2 mb-5">
               <Truck className="h-4 w-4 text-primary shrink-0" />
@@ -252,23 +263,30 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/bursa-sehirler-arasi-evden-eve-nakliyat" className="text-white hover:text-primary transition-colors text-sm flex items-center gap-2 font-semibold">
+                  <span className="w-1.5 h-1.5 rounded-full bg-primary shrink-0" />
+                  Bursa Şehirler Arası Nakliyat (81 İl)
+                </Link>
+              </li>
+              <li>
                 <Link href="/asansor-ve-tasinma-hesaplayici" className="text-emerald-300 hover:text-primary transition-colors text-sm flex items-center gap-2 font-semibold">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0" />
                   Ücretsiz Asansör &amp; Hacim (m³) Hesaplayıcı
                 </Link>
               </li>
-              {MOVING_SERVICES.map(s => (
-                <li key={s.slug}>
+              {[
+                { href: "/bursa-merkez-villa-tasimaciligi", label: "Bursa Villa Taşımacılığı" },
+                { href: "/bursa-merkez-ceyiz-tasima", label: "Bursa Çeyiz Taşıma" },
+                { href: "/bursa-merkez-ofis-tasimaciligi", label: "Ofis ve Büro Taşımacılığı" },
+                { href: "/bursa-merkez-parca-esya-tasima", label: "Parça Eşya & Öğrenci Taşıma" },
+              ].map((item) => (
+                <li key={item.href}>
                   <Link
-                    href={
-                      ["evden-eve-asansorlu-nakliyat", "evden-eve-nakliyat", "asansorlu-ev-tasima"].includes(s.slug)
-                        ? "/bursa-evden-eve-nakliyat"
-                        : `/bursa-merkez-${s.slug}`
-                    }
+                    href={item.href}
                     className="text-slate-300 hover:text-primary transition-colors text-sm flex items-center gap-2"
                   >
                     <span className="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0" />
-                    {s.name}
+                    {item.label}
                   </Link>
                 </li>
               ))}

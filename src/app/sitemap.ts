@@ -37,15 +37,19 @@ export const FOCUS_DISTRICT_SERVICES = [
   "evden-eve-nakliyat",
 ];
 
-// Bursa Merkezde Şirketler, Ustalar ve Bireyler İçin İndekslenecek B2B & Özel Hizmetler
+// Bursa Merkezde Şirketler, Ustalar ve Bireyler İçin İndekslenecek B2B & Özel Uzmanlık Hizmetleri (Tekil URL - 0 İlçe Çakışması)
 export const BURSA_MERKEZ_B2B_SERVICES = [
   "insaat-cephe-asansoru",
   "insaat-malzemesi-tasima-asansoru",
   "moloz-indirme-asansoru",
   "cam-ve-pencere-tasima-asansoru",
   "beyaz-esya-tasima-asansoru",
+  "yuksek-kat-esya-tasima-asansoru",
+  "piyano-tasima-asansoru",
   "ofis-tasimaciligi",
   "parca-esya-tasima",
+  "villa-tasimaciligi",
+  "ceyiz-tasima",
 ];
 
 // Diğer İlçelerde Sadece Gerçekten Aranan 4 Çekirdek Hizmet İndekslenir
@@ -60,6 +64,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
     { url: BASE_URL, lastModified: SITE_LAST_UPDATED, changeFrequency: "daily", priority: 1.0 },
     { url: `${BASE_URL}/bursa-evden-eve-nakliyat`, lastModified: SITE_LAST_UPDATED, changeFrequency: "daily", priority: 0.98 },
+    { url: `${BASE_URL}/bursa-sehirler-arasi-evden-eve-nakliyat`, lastModified: SITE_LAST_UPDATED, changeFrequency: "weekly", priority: 0.92 },
     { url: `${BASE_URL}/asansor-ve-tasinma-hesaplayici`, lastModified: SITE_LAST_UPDATED, changeFrequency: "weekly", priority: 0.92 },
     { url: `${BASE_URL}/hizmet-bolgelerimiz`, lastModified: SITE_LAST_UPDATED, changeFrequency: "weekly", priority: 0.9 },
     { url: `${BASE_URL}/hakkimizda`, lastModified: SITE_LAST_UPDATED, changeFrequency: "monthly", priority: 0.75 },

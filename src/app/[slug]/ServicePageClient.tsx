@@ -11,6 +11,7 @@ import { Testimonials } from "@/components/Testimonials";
 import { ChevronRight, ArrowRight, CheckCircle2, Phone, MessageCircle, AlertTriangle, MapPin, Truck, UserCheck, Zap, Building2, ShieldCheck, Star } from "lucide-react";
 import { getDistrictFaqs } from "@/lib/district-faqs";
 import { DISTRICT_FIELD_PROOF } from "@/lib/district-proof";
+import { MERKEZ_SPECIALIST_CONTENT } from "@/lib/merkez-specialist-content";
 import { REVIEWS } from "@/data/reviews";
 import { trackPhoneClick, trackWhatsAppClick } from "@/lib/analytics";
 
@@ -41,6 +42,7 @@ export default function ServicePageClient() {
   const districtServiceSlugs = ["kiralik-asansor", "kiralik-asansor-fiyatlari", "evden-eve-nakliyat", "evden-eve-asansorlu-nakliyat", "saatlik-asansor-kiralama"];
   const hasDistrictSearchContent = priorityDistricts.includes(district.slug) && districtServiceSlugs.includes(service.slug);
   const fieldProof = DISTRICT_FIELD_PROOF[district.slug];
+  const merkezSpecialist = district.slug === "bursa-merkez" ? MERKEZ_SPECIALIST_CONTENT[service.slug] : undefined;
   const localDistrictReviews = REVIEWS.filter((r) => r.district === district.name).slice(0, 4);
   const isB2BService = [
     "insaat-cephe-asansoru",
@@ -490,6 +492,8 @@ export default function ServicePageClient() {
       </ul>
       <h2>İznik Kiralık Asansör Fiyatı ve İletişim</h2>
       <p>Ücret; adres/mesafe, kat sayısı, çalışma süresi ve taşınacak yükün türüne göre belirlenir. Mahalle, kat ve cephe fotoğrafınızı WhatsApp üzerinden göndererek uygunluk ve net fiyat bilgisi alabilirsiniz. Ayrıca <a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Bursa kiralık asansör fiyatları</a> ve <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfalarımızı inceleyebilirsiniz.</p>`;
+  } else if (merkezSpecialist) {
+    htmlContent = merkezSpecialist.htmlContent;
   } else if (hasDistrictSearchContent && service.slug === "evden-eve-nakliyat") {
     htmlContent = `<p>${district.name} evden eve nakliyat talebinizde taşınacak eşya miktarı, iki adres arasındaki mesafe, katlar ve bina erişimi değerlendirilir. Evden eve taşıma için süre bazlı asansör kiralaması yerine, taşınmanın kapsamına göre ayrıca fiyat teklifi hazırlanır. Ücretsiz ekspertiz ve keşif ile ihtiyaç duyulan nakliye aracı, taşıma personeli ve asansör planlanır.</p>
       <h2>${district.name} ev taşıma teklifi için gerekli bilgiler</h2>
@@ -666,17 +670,19 @@ export default function ServicePageClient() {
           <ChevronRight className="h-4 w-4" aria-hidden="true" />
           {service.slug === 'kiralik-asansor' ? (
             <span className="text-gray-900 dark:text-white font-semibold">{district.name} Kiralık Asansör</span>
+          ) : district.slug === 'bursa-merkez' ? (
+            <span className="text-gray-900 dark:text-white font-semibold" aria-current="page">
+              {merkezSpecialist ? merkezSpecialist.h1Main : serviceName}
+            </span>
           ) : (
-            <Link 
-              href={`/${district.slug}-kiralik-asansor`} 
-              className="hover:text-primary underline underline-offset-2 font-medium transition-colors"
-              title={`${district.name} Kiralık Asansör Ana Sayfası`}
-            >
-              {district.name} Kiralık Asansör
-            </Link>
-          )}
-          {service.slug !== 'kiralik-asansor' && (
             <>
+              <Link 
+                href={`/${district.slug}-kiralik-asansor`} 
+                className="hover:text-primary underline underline-offset-2 font-medium transition-colors"
+                title={`${district.name} Kiralık Asansör Ana Sayfası`}
+              >
+                {district.name} Kiralık Asansör
+              </Link>
               <ChevronRight className="h-4 w-4" aria-hidden="true" />
               <span className="text-gray-900 dark:text-white font-semibold" aria-current="page">{serviceName}</span>
             </>
@@ -697,11 +703,29 @@ export default function ServicePageClient() {
         </div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-display font-extrabold text-white leading-tight mb-4">
-            {district.name} <span className="text-primary">{service.slug === 'kiralik-asansor' ? 'Kiralık Asansör' : serviceName}</span>
-            <span className="block text-2xl sm:text-3xl font-semibold text-slate-300 mt-2 leading-snug">{neighborhoodStr} ve çevresi</span>
+            {merkezSpecialist ? (
+              <>
+                {merkezSpecialist.h1Main.startsWith("Bursa ") ? (
+                  <>Bursa <span className="text-primary">{merkezSpecialist.h1Main.replace(/^Bursa\s+/, "")}</span></>
+                ) : (
+                  <>Bursa <span className="text-primary">{merkezSpecialist.h1Main}</span></>
+                )}
+                <span className="block text-2xl sm:text-3xl font-semibold text-slate-300 mt-2 leading-snug">
+                  {merkezSpecialist.h1Subtitle}
+                </span>
+              </>
+            ) : (
+              <>
+                {district.slug === "bursa-merkez" ? "Bursa" : district.name}{" "}
+                <span className="text-primary">{service.slug === 'kiralik-asansor' ? 'Kiralık Asansör' : serviceName}</span>
+                <span className="block text-2xl sm:text-3xl font-semibold text-slate-300 mt-2 leading-snug">{neighborhoodStr} ve çevresi</span>
+              </>
+            )}
           </h1>
           <p className="text-xl text-slate-200 leading-relaxed max-w-2xl mb-8">
-            {service.slug === 'kiralik-asansor' 
+            {merkezSpecialist
+              ? merkezSpecialist.heroLead
+              : service.slug === 'kiralik-asansor' 
               ? `${district.name} için mobil dış cephe asansörü kiralama. Kurulum uygunluğu; adres, bina cephesi, kat ve taşınacak yüke göre değerlendirilir.`
               : serviceShortDesc}
           </p>

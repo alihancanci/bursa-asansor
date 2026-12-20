@@ -503,6 +503,60 @@ export default function BursaEvdenEveNakliyatPage() {
                 </div>
               ))}
             </div>
+
+            {/* Özel Nakliyat Uzmanlık Alanlarımız (Hub-to-Spoke İç Linkleme - 0 Çakışma) */}
+            <div className="mt-8 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl p-6">
+              <h3 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mb-2">
+                Özel Kapsamlı Taşımacılık Çözümlerimiz
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">
+                <strong>Bursa şehir içi nakliye</strong>, sözleşmeli ve marangozlu standart daire taşımalarımızın yanı sıra farklı konut tipleri ve Türkiye geneli seferler için özel ekiplerimizle hizmet veriyoruz:
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm font-semibold">
+                <Link
+                  href="/bursa-sehirler-arasi-evden-eve-nakliyat"
+                  className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-primary text-slate-900 dark:text-white hover:text-primary transition-colors flex items-center justify-between"
+                >
+                  <span>Bursa Şehirler Arası Nakliyat (81 İl)</span>
+                  <ArrowRight className="w-4 h-4 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/bursa-merkez-villa-tasimaciligi"
+                  className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-primary text-slate-900 dark:text-white hover:text-primary transition-colors flex items-center justify-between"
+                >
+                  <span>Bursa Villa Taşımacılığı (Bademli/Balat)</span>
+                  <ArrowRight className="w-4 h-4 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/bursa-merkez-ceyiz-tasima"
+                  className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-primary text-slate-900 dark:text-white hover:text-primary transition-colors flex items-center justify-between"
+                >
+                  <span>Bursa Çeyiz Taşıma &amp; Kurulum</span>
+                  <ArrowRight className="w-4 h-4 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/bursa-merkez-ofis-tasimaciligi"
+                  className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-primary text-slate-900 dark:text-white hover:text-primary transition-colors flex items-center justify-between"
+                >
+                  <span>Ofis, Klinik &amp; Büro Taşımacılığı</span>
+                  <ArrowRight className="w-4 h-4 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/bursa-merkez-parca-esya-tasima"
+                  className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-primary text-slate-900 dark:text-white hover:text-primary transition-colors flex items-center justify-between"
+                >
+                  <span>Parça Eşya &amp; Öğrenci Evi Taşıma</span>
+                  <ArrowRight className="w-4 h-4 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/bursa-merkez-piyano-tasima-asansoru"
+                  className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-primary text-slate-900 dark:text-white hover:text-primary transition-colors flex items-center justify-between"
+                >
+                  <span>Piyano &amp; Çelik Kasa Taşıma</span>
+                  <ArrowRight className="w-4 h-4 text-primary shrink-0" />
+                </Link>
+              </div>
+            </div>
           </section>
 
           {/* Müşteri Yorumları (Doğrulanmış Sosyal Kanıt) */}

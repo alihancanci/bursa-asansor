@@ -18,9 +18,47 @@ export const metadata: Metadata = {
   }
 };
 
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://bursakiralikasansor.com/hizmet-bolgelerimiz#webpage",
+      "url": "https://bursakiralikasansor.com/hizmet-bolgelerimiz",
+      "name": "Bursa Hizmet Bölgelerimiz | Nilüfer, Osmangazi, Yıldırım",
+      "about": { "@id": "https://bursakiralikasansor.com/#organization" }
+    },
+    {
+      "@type": ["LocalBusiness", "MovingCompany"],
+      "@id": "https://bursakiralikasansor.com/#organization",
+      "name": "Bursa Kiralık Asansör CNC Evden Eve Nakliyat",
+      "url": "https://bursakiralikasansor.com",
+      "telephone": "+905056080700",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nilüfer",
+        "addressRegion": "Bursa",
+        "addressCountry": "TR"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://bursakiralikasansor.com/hizmet-bolgelerimiz#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Ana Sayfa", "item": "https://bursakiralikasansor.com" },
+        { "@type": "ListItem", "position": 2, "name": "Hizmet Bölgelerimiz", "item": "https://bursakiralikasansor.com/hizmet-bolgelerimiz" }
+      ]
+    }
+  ]
+};
+
 export default function ServiceAreasPage() {
   return (
     <div className="min-h-screen bg-slate-50 dark:bg-slate-900 pb-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <div className="bg-[#071320] py-16 border-b-4 border-primary/40 relative overflow-hidden">
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-8">
           <h1 className="text-4xl md:text-5xl font-black text-white mb-6 tracking-tight">
@@ -92,13 +130,26 @@ export default function ServiceAreasPage() {
                             className="group flex items-center justify-between p-3 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors"
                           >
                             <span className="text-slate-600 dark:text-slate-300 group-hover:text-primary transition-colors text-sm font-medium">
-                              {district.name} {service.name}
+                              {district.slug === "bursa-merkez" ? "Bursa" : district.name} {service.name}
                             </span>
                             <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-primary transition-colors transform group-hover:translate-x-1" />
                           </Link>
                         </li>
                       );
                     })}
+                    {district.slug === "bursa-merkez" && (
+                      <li>
+                        <Link
+                          href="/bursa-sehirler-arasi-evden-eve-nakliyat"
+                          className="group flex items-center justify-between p-3 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-700/50 transition-colors"
+                        >
+                          <span className="text-slate-600 dark:text-slate-300 group-hover:text-primary transition-colors text-sm font-medium">
+                            Bursa Şehirler Arası Evden Eve Nakliyat (81 İl)
+                          </span>
+                          <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-primary transition-colors transform group-hover:translate-x-1" />
+                        </Link>
+                      </li>
+                    )}
                   </ul>
                 );
               })()}

@@ -63,6 +63,26 @@ const nextConfig = {
         destination: "/bursa-evden-eve-nakliyat",
         permanent: true,
       },
+      {
+        source: "/bursa-merkez-sehir-ici-nakliye",
+        destination: "/bursa-evden-eve-nakliyat",
+        permanent: true,
+      },
+      {
+        source: "/bursa-merkez-dis-cephe-esya-asansoru",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/bursa-merkez-asansorlu-nakliye-araci",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/bursa-merkez-mobilya-tasima-asansoru",
+        destination: "/bursa-merkez-beyaz-esya-tasima-asansoru",
+        permanent: true,
+      },
       // 6 Merkez ilçede ev taşıma türevlerini tek ilçe nakliyat sayfasında topla
       ...focusCoreDistricts.flatMap((d) => [
         {
@@ -77,6 +97,11 @@ const nextConfig = {
         },
         {
           source: `/${d}-asansorlu-komple-ev-tasima`,
+          destination: `/${d}-evden-eve-nakliyat`,
+          permanent: true,
+        },
+        {
+          source: `/${d}-sehir-ici-nakliye`,
           destination: `/${d}-evden-eve-nakliyat`,
           permanent: true,
         },
@@ -110,6 +135,11 @@ const nextConfig = {
         },
         {
           source: `/${d}-asansorlu-komple-ev-tasima`,
+          destination: "/bursa-evden-eve-nakliyat",
+          permanent: true,
+        },
+        {
+          source: `/${d}-sehir-ici-nakliye`,
           destination: "/bursa-evden-eve-nakliyat",
           permanent: true,
         },
