@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   title: {
     absolute: 'Bursa Evden Eve Nakliyat & Asansörlü Nakliyat Fiyatları',
   },
-  description: 'Bursa evden eve nakliyat ve asansörlü taşımacılık fiyatları. 15. kata kadar mobil evden eve asansör, marangozlu ve sigortalı ev taşıma: 0505 608 07 00.',
+  description: 'Bursa evden eve nakliyat ve asansörlü ev taşıma: 15. kata özmal mobil asansör, marangoz ve ambalaj dahil. WhatsApp ile 5 dk net fiyat: 0505 608 07 00.',
   keywords: [
     'bursa evden eve nakliyat',
     'bursa asansörlü nakliyat',
@@ -32,7 +32,8 @@ export const metadata: Metadata = {
     'bursa ev taşıma',
     'nilüfer evden eve nakliyat',
     'osmangazi evden eve nakliyat',
-    'mudanya evden eve nakliyat'
+    'mudanya evden eve nakliyat',
+    'gemlik evden eve nakliyat'
   ],
   alternates: {
     canonical: getCanonicalUrl('/bursa-evden-eve-nakliyat'),
@@ -67,10 +68,41 @@ const jsonLd = {
       ]
     },
     {
+      "@type": ["LocalBusiness", "MovingCompany"],
+      "@id": "https://bursakiralikasansor.com/#organization",
+      "name": "Bursa Kiralık Asansör CNC Evden Eve Nakliyat",
+      "url": "https://bursakiralikasansor.com",
+      "logo": "https://bursakiralikasansor.com/icon.png",
+      "image": "https://bursakiralikasansor.com/images/references/bursa-asansorlu-nakliyat-uygulamalari-referans-4.jpg",
+      "telephone": "+905056080700",
+      "email": "info@bursakiralikasansor.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Nilüfer",
+        "addressRegion": "Bursa",
+        "addressCountry": "TR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.1885,
+        "longitude": 29.0610
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ]
+    },
+    {
       "@type": "Service",
       "@id": "https://bursakiralikasansor.com/bursa-evden-eve-nakliyat#service",
-      "name": "Bursa Evden Eve Nakliyat",
-      "description": "Bursa genelinde asansörlü, marangozlu, hijyenik ambalajlı ve güvenceli evden eve nakliyat hizmetleri.",
+      "name": "Bursa Evden Eve Nakliyat ve Asansörlü Ev Taşıma",
+      "serviceType": "Asansörlü Evden Eve Nakliyat",
+      "url": "https://bursakiralikasansor.com/bursa-evden-eve-nakliyat",
+      "description": "Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve Gemlik genelinde 15. kata kadar özmal dış cephe asansörlü, marangozlu ve hijyenik ambalajlı evden eve nakliyat hizmeti.",
       "image": "https://bursakiralikasansor.com/images/references/bursa-asansorlu-nakliyat-uygulamalari-referans-4.jpg",
       "provider": { "@id": "https://bursakiralikasansor.com/#organization" },
       "areaServed": [
@@ -81,48 +113,22 @@ const jsonLd = {
         { "@type": "AdministrativeArea", "name": "Mudanya", "containedInPlace": { "@type": "City", "name": "Bursa" } },
         { "@type": "AdministrativeArea", "name": "Gürsu", "containedInPlace": { "@type": "City", "name": "Bursa" } },
         { "@type": "AdministrativeArea", "name": "Gemlik", "containedInPlace": { "@type": "City", "name": "Bursa" } }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://bursakiralikasansor.com/bursa-evden-eve-nakliyat#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Bursa evden eve nakliyat fiyatları nasıl belirlenir?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bursa Kiralık Asansör CNC'de fiyatlar eşyaların oda sayısı (1+1, 2+1, 3+1), kat yüksekliği, binaların dış cephe asansörü kurulum durumu ve iki adres arası mesafeye göre hesaplanır. Ücretsiz keşif ve sabit fiyat teklifi için 0505 608 07 00 numaramızdan ulaşabilirsiniz."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Bursa'da hangi ilçelerde asansörlü evden eve nakliyat yapıyorsunuz?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve Gemlik başta olmak üzere Bursa'nın tüm ilçelerinde 7/24 asansörlü, marangozlu ve ambalajlı evden eve nakliyat hizmeti sunuyoruz."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Taşınma günü ekstra bir masraf çıkar mı?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Hayır. Yapılan keşif ve karşılıklı taşıma planlaması mutabakatında belirtilen rakam sabittir. Eşya yükleme sonrasında ek bir ücret talep edilmez."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Hangi katlara kadar asansörlü taşıma yapabiliyorsunuz?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Bursa genelinde 15. kata kadar (yaklaşık 45-50 metre) hidrolik teleskopik mobil asansörlerimizle operatörlü hizmet sunmaktayız."
-          }
-        }
-      ]
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Bursa Asansörlü Evden Eve Nakliyat Paketleri",
+        "itemListElement": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sadece Operatörlü Mobil Asansör Kiralama (2–15. Kat)" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "1+1 / 2+1 Asansörlü Ev Taşıma Paketi" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "3+1 Asansörlü Evden Eve Nakliyat Paketi" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "4+1 Daire & Villa VIP Taşımacılık Paketi" } }
+        ]
+      }
     }
   ]
 };
+
+const EVDEN_EVE_WHATSAPP_TEXT = "Merhaba, Bursa asansörlü evden eve nakliyat için oda/kat bilgimle 5 dakikada net fiyat teklifi alabilir miyim?";
 
 const districtLinks = [
   { name: 'Nilüfer', slug: 'nilufer' },
@@ -130,6 +136,7 @@ const districtLinks = [
   { name: 'Yıldırım', slug: 'yildirim' },
   { name: 'Mudanya', slug: 'mudanya' },
   { name: 'Gürsu', slug: 'gursu' },
+  { name: 'Gemlik', slug: 'gemlik' },
 ];
 
 const sahaPhotos = [
@@ -196,8 +203,11 @@ export default function BursaEvdenEveNakliyatPage() {
             </p>
 
             <div className="max-w-xl mx-auto">
-              <CTASection locationName="Bursa Evden Eve Nakliyat Hero" />
+              <CTASection locationName="Bursa Evden Eve Nakliyat Hero" whatsappText={EVDEN_EVE_WHATSAPP_TEXT} />
             </div>
+            <p className="mt-4 text-xs sm:text-sm text-emerald-300 font-semibold">
+              ✓ Oda sayısı + kat + mahalle bilginizi WhatsApp&apos;tan yazın, 5 dakikada sürprizsiz sabit fiyat alın.
+            </p>
           </div>
         </section>
 
@@ -287,6 +297,7 @@ export default function BursaEvdenEveNakliyatPage() {
                     <th className="p-3.5 border-b border-slate-200 dark:border-slate-700">Dış Cephe Asansörü</th>
                     <th className="p-3.5 border-b border-slate-200 dark:border-slate-700">Personel &amp; Marangoz</th>
                     <th className="p-3.5 border-b border-slate-200 dark:border-slate-700">Ortalama Süre</th>
+                    <th className="p-3.5 border-b border-slate-200 dark:border-slate-700">Teklif &amp; Fiyatlandırma</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-200 dark:divide-slate-700 text-slate-700 dark:text-slate-300">
@@ -295,27 +306,45 @@ export default function BursaEvdenEveNakliyatPage() {
                     <td className="p-3.5">2. – 15. Kat (45-50m) + Operatör</td>
                     <td className="p-3.5">Operatör Dahil (Saatlik / Günlük)</td>
                     <td className="p-3.5">1 – 3 Saat</td>
+                    <td className="p-3.5 font-semibold text-primary">Kat &amp; Süreye Göre Sabit Tarife</td>
                   </tr>
                   <tr>
                     <td className="p-3.5 font-bold text-slate-900 dark:text-white">1+1 / 2+1 Asansörlü Ev Taşıma</td>
                     <td className="p-3.5">Çift Yönlü Mobil Asansör</td>
                     <td className="p-3.5">3-4 Kişilik Ekip + Usta Marangoz</td>
                     <td className="p-3.5">3 – 4 Saat</td>
+                    <td className="p-3.5 font-semibold text-emerald-600 dark:text-emerald-400">WhatsApp ile 5 Dk&apos;da Net Fiyat</td>
                   </tr>
                   <tr>
                     <td className="p-3.5 font-bold text-slate-900 dark:text-white">3+1 Asansörlü Evden Eve Nakliyat</td>
                     <td className="p-3.5">15. Kat Teleskopik Asansör</td>
                     <td className="p-3.5">4-5 Kişilik Ekip + Marangoz + Ambalaj</td>
                     <td className="p-3.5">4 – 6 Saat</td>
+                    <td className="p-3.5 font-semibold text-emerald-600 dark:text-emerald-400">Ücretsiz Video/Foto Keşif + Sabit Paket</td>
                   </tr>
                   <tr>
                     <td className="p-3.5 font-bold text-slate-900 dark:text-white">4+1 Daire &amp; Villa Taşımacılığı</td>
                     <td className="p-3.5">Yüksek/Yatay Erişimli Asansör</td>
                     <td className="p-3.5">5-6 Kişilik VIP Ekip + Çift Marangoz</td>
                     <td className="p-3.5">6 – 8 Saat</td>
+                    <td className="p-3.5 font-semibold text-emerald-600 dark:text-emerald-400">Yerinde Ekspertiz &amp; Yazılı Mutabakat</td>
                   </tr>
                 </tbody>
               </table>
+            </div>
+
+            <div className="rounded-2xl bg-emerald-500/10 dark:bg-emerald-500/10 border border-emerald-500/30 p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+              <div className="space-y-1.5">
+                <h3 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white">
+                  WhatsApp ile 5 Dakikada Net &amp; Sabit Fiyat Teklifi Alın
+                </h3>
+                <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                  Telefonda tahmini rakam verip taşınma günü ek ücret çıkaran komisyoncuların aksine; <strong>1) Oda sayınızı</strong>, <strong>2) İki adresin ilçe/kat bilgisini</strong> ve varsa <strong>3) Bina dış cephe fotoğrafını</strong> WhatsApp&apos;tan iletin, 5 dakika içinde değişmeyen net rakamınızı paylaşalım.
+                </p>
+              </div>
+              <div className="w-full lg:w-auto lg:min-w-[340px] shrink-0">
+                <CTASection locationName="Bursa Evden Eve Nakliyat Fiyat Tablosu" whatsappText={EVDEN_EVE_WHATSAPP_TEXT} />
+              </div>
             </div>
 
             <div className="pt-4 border-t border-slate-100 dark:border-slate-700 flex flex-wrap items-center gap-4 text-sm text-slate-500 dark:text-slate-400">
@@ -435,7 +464,7 @@ export default function BursaEvdenEveNakliyatPage() {
           <section>
             <div className="text-center max-w-2xl mx-auto mb-8">
               <h2 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mb-2">
-                5 Merkez İlçede Asansörlü Evden Eve Nakliyat
+                6 Merkez İlçede Asansörlü Evden Eve Nakliyat
               </h2>
               <p className="text-slate-600 dark:text-slate-400 text-sm">
                 Öncelikli hizmet bölgelerimizin ilçe bazlı asansörlü nakliyat ve kiralık asansör sayfalarını inceleyebilirsiniz.
@@ -487,7 +516,7 @@ export default function BursaEvdenEveNakliyatPage() {
                 },
                 {
                   q: 'Bursa\'da hangi ilçelerde asansörlü evden eve nakliyat yapıyorsunuz?',
-                  a: 'Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve Gemlik başta olmak üzere Bursa\'nın tüm ilçelerinde 7/24 asansörlü, marangozlu ve ambalajlı evden eve nakliyat hizmeti sunuyoruz.'
+                  a: 'Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve Gemlik ilçelerinde kapalı çelik kasa araç, marangoz ve ambalaj dahil komple asansörlü evden eve nakliyat yapıyoruz. İnegöl, Karacabey, Orhangazi, Yenişehir ve İznik gibi dış ilçelerde ise 15. kata kadar operatörlü mobil dış cephe asansörü kiralama desteği sunuyoruz.'
                 },
                 {
                   q: 'Taşınma günü ekstra bir masraf çıkar mı?',
@@ -551,7 +580,7 @@ export default function BursaEvdenEveNakliyatPage() {
                 Eşyalarınızı riske atmayın. Bursa Kiralık Asansör uzmanlığıyla bugün ücretsiz keşif randevusu oluşturun.
               </p>
               <div className="max-w-xl mx-auto pt-2">
-                <CTASection locationName="Bursa Evden Eve Nakliyat Footer CTA" />
+                <CTASection locationName="Bursa Evden Eve Nakliyat Footer CTA" whatsappText={EVDEN_EVE_WHATSAPP_TEXT} />
               </div>
             </div>
           </section>

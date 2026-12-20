@@ -66,7 +66,7 @@ export default function ServiceAreasPage() {
                 if (allowed.length === 0) {
                   return (
                     <div className="mb-8 p-4 rounded-2xl bg-slate-50 dark:bg-slate-700/40 text-xs sm:text-sm text-slate-600 dark:text-slate-300 space-y-2">
-                      <p>{district.name} ve mahalleleri için mesafe ve kat bilgisine göre planlı mobil asansör ile evden eve nakliyat hizmeti sunuyoruz.</p>
+                      <p>{district.name} ve mahalleleri için mesafe ve kat bilgisine göre planlı mobil dış cephe asansörü kiralama hizmeti sunuyoruz.</p>
                       <Link href="/bursa-merkez-kiralik-asansor-fiyatlari" className="inline-flex items-center gap-1 text-primary font-semibold hover:underline">
                         Fiyat ve Uygunluk Bilgisi Alın <ArrowRight className="w-3.5 h-3.5" />
                       </Link>

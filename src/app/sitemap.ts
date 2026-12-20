@@ -5,9 +5,9 @@ import { BLOG_POSTS } from "@/data/blog";
 const BASE_URL = "https://bursakiralikasansor.com";
 
 // Sabit tarihler: Google'ın lastModified sinyalini doğru okuması için
-const SITE_LAST_UPDATED = new Date("2026-12-17");
-const BLOG_LAST_UPDATED = new Date("2026-12-17");
-const SERVICE_PAGES_UPDATED = new Date("2026-12-17");
+const SITE_LAST_UPDATED = new Date("2026-12-20");
+const BLOG_LAST_UPDATED = new Date("2026-12-20");
+const SERVICE_PAGES_UPDATED = new Date("2026-12-20");
 
 // 6 Ana Hedef İlçe (Merkez + Yakın Çevre) + Bursa Merkez
 export const FOCUS_DISTRICTS = [

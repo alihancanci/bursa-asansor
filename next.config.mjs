@@ -20,29 +20,14 @@ const nextConfig = {
       "iznik", "mustafakemalpasa", "yenisehir", "kestel", "orhaneli",
       "keles", "harmancik", "buyukorhan"
     ];
-    return [
-      // Remove obsolete language prefixes only when the Turkish destination
-      // is a known current route. Unknown legacy URLs keep their 404 response.
-      ...legacyLocaleRedirectPaths.map((path) => ({
-        source: `/:locale(en|ru|ar)/${path}`,
-        destination: `/${path}`,
-        permanent: true,
-      })),
-      {
-        source: "/:locale(en|ru|ar)",
-        destination: "/",
-        permanent: true,
-      },
-      {
-        source: "/:locale(en|ru|ar)/:district(bursa-merkez|osmangazi|nilufer|yildirim|inegol|gemlik|gursu|mudanya|orhangazi|karacabey|iznik|mustafakemalpasa|yenisehir|kestel|orhaneli|keles|harmancik|buyukorhan)-kiralik-mobil-asansor",
-        destination: "/:district-kiralik-asansor",
-        permanent: true,
-      },
-      {
-        source: "/ru/index.html",
-        destination: "/",
-        permanent: true,
-      },
+    const focusCoreDistricts = ["nilufer", "osmangazi", "yildirim", "mudanya", "gursu", "gemlik"];
+    const outerKiralikDistricts = ["karacabey", "inegol", "orhangazi", "yenisehir", "iznik"];
+    const outerAllDistricts = [
+      "inegol", "orhangazi", "karacabey", "iznik", "yenisehir",
+      "mustafakemalpasa", "kestel", "orhaneli", "keles", "harmancik", "buyukorhan"
+    ];
+
+    const directRedirects = [
       {
         source: "/$",
         destination: "/",
@@ -74,71 +59,73 @@ const nextConfig = {
         permanent: true,
       },
       {
-        source: "/mudanya-evden-eve-asansorlu-nakliyat",
-        destination: "/mudanya-evden-eve-nakliyat",
+        source: "/bursa-merkez-asansorlu-komple-ev-tasima",
+        destination: "/bursa-evden-eve-nakliyat",
         permanent: true,
       },
-      {
-        source: "/mudanya-asansorlu-ev-tasima",
-        destination: "/mudanya-evden-eve-nakliyat",
-        permanent: true,
-      },
-      {
-        source: "/nilufer-evden-eve-asansorlu-nakliyat",
-        destination: "/nilufer-evden-eve-nakliyat",
-        permanent: true,
-      },
-      {
-        source: "/nilufer-asansorlu-ev-tasima",
-        destination: "/nilufer-evden-eve-nakliyat",
-        permanent: true,
-      },
-      {
-        source: "/osmangazi-evden-eve-asansorlu-nakliyat",
-        destination: "/osmangazi-evden-eve-nakliyat",
-        permanent: true,
-      },
-      {
-        source: "/osmangazi-asansorlu-ev-tasima",
-        destination: "/osmangazi-evden-eve-nakliyat",
-        permanent: true,
-      },
-      {
-        source: "/yildirim-evden-eve-asansorlu-nakliyat",
-        destination: "/yildirim-evden-eve-nakliyat",
-        permanent: true,
-      },
-      {
-        source: "/yildirim-asansorlu-ev-tasima",
-        destination: "/yildirim-evden-eve-nakliyat",
-        permanent: true,
-      },
-      {
-        source: "/gursu-evden-eve-asansorlu-nakliyat",
-        destination: "/gursu-evden-eve-nakliyat",
-        permanent: true,
-      },
-      {
-        source: "/gursu-asansorlu-ev-tasima",
-        destination: "/gursu-evden-eve-nakliyat",
-        permanent: true,
-      },
-      {
-        source: "/inegol-evden-eve-asansorlu-nakliyat",
-        destination: "/inegol-evden-eve-nakliyat",
-        permanent: true,
-      },
-      {
-        source: "/gemlik-evden-eve-asansorlu-nakliyat",
-        destination: "/gemlik-evden-eve-nakliyat",
-        permanent: true,
-      },
-      {
-        source: "/gemlik-asansorlu-ev-tasima",
-        destination: "/gemlik-evden-eve-nakliyat",
-        permanent: true,
-      },
-      ...["nilufer", "osmangazi", "yildirim", "mudanya", "gursu"].flatMap((d) => [
+      // 6 Merkez ilçede ev taşıma türevlerini tek ilçe nakliyat sayfasında topla
+      ...focusCoreDistricts.flatMap((d) => [
+        {
+          source: `/${d}-evden-eve-asansorlu-nakliyat`,
+          destination: `/${d}-evden-eve-nakliyat`,
+          permanent: true,
+        },
+        {
+          source: `/${d}-asansorlu-ev-tasima`,
+          destination: `/${d}-evden-eve-nakliyat`,
+          permanent: true,
+        },
+        {
+          source: `/${d}-asansorlu-komple-ev-tasima`,
+          destination: `/${d}-evden-eve-nakliyat`,
+          permanent: true,
+        },
+        {
+          source: `/${d}-dis-cephe-esya-asansoru`,
+          destination: `/${d}-kiralik-asansor`,
+          permanent: true,
+        },
+        {
+          source: `/${d}-mobilya-tasima-asansoru`,
+          destination: `/${d}-kiralik-asansor`,
+          permanent: true,
+        },
+      ]),
+      // Dış ilçelerde yalnızca kiralık asansör hizmeti sunulur; evden eve nakliyat aramaları ana merkeze 301 yönlenir
+      ...outerAllDistricts.flatMap((d) => [
+        {
+          source: `/${d}-evden-eve-nakliyat`,
+          destination: "/bursa-evden-eve-nakliyat",
+          permanent: true,
+        },
+        {
+          source: `/${d}-evden-eve-asansorlu-nakliyat`,
+          destination: "/bursa-evden-eve-nakliyat",
+          permanent: true,
+        },
+        {
+          source: `/${d}-asansorlu-ev-tasima`,
+          destination: "/bursa-evden-eve-nakliyat",
+          permanent: true,
+        },
+        {
+          source: `/${d}-asansorlu-komple-ev-tasima`,
+          destination: "/bursa-evden-eve-nakliyat",
+          permanent: true,
+        },
+      ]),
+      // 5 Dış kiralık asansör ilçesinde saatlik ve fiyat kopyalarını tek ana kiralik-asansor sayfasında konsolide et
+      ...outerKiralikDistricts.flatMap((d) => [
+        {
+          source: `/${d}-saatlik-asansor-kiralama`,
+          destination: `/${d}-kiralik-asansor`,
+          permanent: true,
+        },
+        {
+          source: `/${d}-kiralik-asansor-fiyatlari`,
+          destination: `/${d}-kiralik-asansor`,
+          permanent: true,
+        },
         {
           source: `/${d}-dis-cephe-esya-asansoru`,
           destination: `/${d}-kiralik-asansor`,
@@ -152,9 +139,43 @@ const nextConfig = {
       ]),
       ...districts.map((d) => ({
         source: `/${d}-kiralik-mobil-asansor`,
-        destination: `/${d}-kiralik-asansor`,
+        destination: d === "bursa-merkez" ? "/" : `/${d}-kiralik-asansor`,
         permanent: true,
       })),
+    ];
+
+    const redirectDestinationMap = new Map(
+      directRedirects.map((r) => [r.source, r.destination]),
+    );
+
+    return [
+      // Remove obsolete language prefixes in a single hop (no redirect chains)
+      ...legacyLocaleRedirectPaths.map((path) => ({
+        source: `/:locale(en|ru|ar)/${path}`,
+        destination: redirectDestinationMap.get(`/${path}`) ?? `/${path}`,
+        permanent: true,
+      })),
+      {
+        source: "/:locale(en|ru|ar)",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/:locale(en|ru|ar)/bursa-merkez-kiralik-mobil-asansor",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/:locale(en|ru|ar)/:district(osmangazi|nilufer|yildirim|inegol|gemlik|gursu|mudanya|orhangazi|karacabey|iznik|mustafakemalpasa|yenisehir|kestel|orhaneli|keles|harmancik|buyukorhan)-kiralik-mobil-asansor",
+        destination: "/:district-kiralik-asansor",
+        permanent: true,
+      },
+      {
+        source: "/ru/index.html",
+        destination: "/",
+        permanent: true,
+      },
+      ...directRedirects,
       {
         source: '/:district-kiralik-mobil-asansor',
         destination: '/:district-kiralik-asansor',

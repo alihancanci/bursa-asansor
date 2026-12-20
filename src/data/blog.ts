@@ -29,7 +29,7 @@ export const BLOG_POSTS: BlogPost[] = [
     keywords: ["evden eve nakliyat", "nakliyat fiyatları 2026", "asansörlü nakliyat", "taşınma rehberi", "bursa evden eve nakliyat", "paketleme", "güvenilir taşıma"],
     content: `
       <h2>2026 Yılında Ev Taşımanın Zorlukları ve Çözümleri</h2>
-      <p>Yeni bir eve taşınmak hayatımızdaki en stresli süreçlerden biridir. Eşyaların toplanması, paketlenmesi, doğru nakil aracının bulunması ve yerleştirilmesi ciddi bir organizasyon gerektirir. 2026 yılı itibarıyla, şehirleşmenin hızlanması ve çok katlı binaların artması, geleneksel <strong>evden eve nakliyat</strong> yöntemlerini yetersiz kılmaktadır. Bu kapsamda <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> hizmetlerimizden de faydalanabilirsiniz.</p>
+      <p>Yeni bir eve taşınmak hayatımızdaki en stresli süreçlerden biridir. Eşyaların toplanması, paketlenmesi, doğru nakil aracının bulunması ve yerleştirilmesi ciddi bir organizasyon gerektirir. 2026 yılı itibarıyla şehirleşmenin hızlanması ve çok katlı binaların artması, geleneksel merdiven taşıma yöntemlerini yetersiz kılmaktadır. Anahtar teslim marangozlu ve dış cephe asansörlü paketlerimiz için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> merkez sayfamızı, ilçe bazlı planlama için <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> hizmetimizi inceleyebilirsiniz.</p>
       
       <p>Peki taşınırken stresi minimuma indirmek ve eşyalarınızın zarar görmesini engellemek için ne yapmalısınız? Cevap basit: Profesyonel destek almak. Bursa gibi metropollerde özellikle <a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer Kiralık Asansör</a>, <a href="/osmangazi-kiralik-asansor" class="text-primary font-semibold hover:underline">Osmangazi Kiralık Asansör</a> ve <a href="/mudanya-kiralik-asansor" class="text-primary font-semibold hover:underline">Mudanya Kiralık Asansör</a> operasyonlarımızda yüksek katlı konutlaşma ve dar sokaklar nedeniyle <strong>asansörlü taşımacılık</strong> hizmeti bir lüks olmaktan çıkıp vazgeçilmez bir ihtiyaç haline gelmiştir.</p>
 
@@ -483,18 +483,18 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: "evden-eve-tasinma-rehberi",
     slug: "bursa-evden-eve-tasinma-rehberi-stressiz-nakliyat",
-    title: "Bursa Evden Eve Taşınma Rehberi: Stressiz Bir Nakliyat İçin İpuçları",
-    excerpt: "Ev değiştirmek yorucu mu geliyor? Bursa'da evden eve nakliyat sürecini sıfır hasar ve sıfır stresle atlatmanın en pratik yollarını ve dikkat etmeniz gerekenleri derledik.",
-    date: "2024-03-25",
+    title: "Ev Taşınma Hazırlığı: Stressiz Kolileme ve Planlama İpuçları",
+    excerpt: "Ev değiştirmek yorucu mu geliyor? Taşınma öncesi kolileme, eşya ayıklama ve bina hazırlığını sıfır hasar ve sıfır stresle tamamlamanın pratik adımlarını derledik.",
+    date: "2026-03-25",
     author: "Bursa Kiralık Asansör ve Evden Eve Nakliyat Ekibi",
     readTime: "6 dk okuma",
     category: "Taşınma Rehberi",
     image: "/images/mutlu-aile-tasinma.png",
-    metaDescription: "Bursa evden eve nakliyat rehberi. Asansörlü taşımacılık, güvenli nakliyat ve pratik kolileme ipuçlarıyla stressiz taşının.",
-    keywords: ["bursa evden eve nakliyat", "asansörlü evden eve", "bursa ev taşıma", "stressiz taşınma rehberi", "bursa nakliyat firmaları"],
+    metaDescription: "Ev taşınma hazırlığı nasıl yapılır? Taşınma öncesi kolileme, beyaz eşya emniyeti, oda etiketleme ve bina dış cephe hazırlığı için pratik ipuçları.",
+    keywords: ["ev taşınma hazırlığı", "taşınma öncesi kolileme", "stressiz taşınma rehberi", "eşya paketleme ipuçları"],
     content: `
       <h2>Evden Eve Taşınma Sürecini Nasıl Kolaylaştırırsınız?</h2>
-      <p>Bursa gibi kalabalık, trafiği yoğun ve binaların giderek yükseldiği bir şehirde <strong>evden eve taşınma</strong> süreci pek çok aile için kabusa dönüşebiliyor. Eşyaların kırılması, zamanın uzaması veya ekstra masraflar en sık karşılaşılan sorunlar arasında. Ancak doğru bir planlama ve profesyonel destekle bu süreci keyifli bir yeni başlangıca dönüştürmek elinizde. Bu kapsamda <a href="/" class="text-primary font-semibold hover:underline">Bursa asansör kiralama</a> hizmetlerimizden de faydalanabilirsiniz.</p>
+      <p>Bursa gibi kalabalık, trafiği yoğun ve binaların giderek yükseldiği bir şehirde <strong>evden eve taşınma</strong> hazırlığı pek çok aile için yorucu görünebilir. Eşyaların çizilmesi, zamanın uzaması veya son dakika sürprizleri en sık karşılaşılan sorunlar arasındadır. Doğru kolileme planı ve profesyonel <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> desteğiyle bu süreci sorunsuz bir başlangıca dönüştürebilirsiniz; yalnızca dış cephe makinesi gerekiyorsa <a href="/" class="text-primary font-semibold hover:underline">Bursa kiralık asansör</a> hattımızdan da yararlanabilirsiniz.</p>
 
       <h3>1. Taşınma Planınızı Erkenden Yapın</h3>
       <p>Nakliye gününden en az 2 hafta önce hazırlıklara başlamalısınız. Kullanmadığınız eşyaları ayıklamak, kolileme stratejisi belirlemek ve en önemlisi doğru nakliyat firmasını seçmek için zaman kazanmış olursunuz. Bu kapsamda <a href="/yildirim-kiralik-asansor" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör</a> hizmetlerimizden de faydalanabilirsiniz.</p>
@@ -509,21 +509,21 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Beyaz eşyalarınızın havalı naylonlarla sarılması, mobilyalarınızın sökülüp yeni evde tekrar monte edilmesi (demonte-monte işlemi) uzmanlık gerektirir. "Her şeyi biz hallederiz" diyen güvenilir firmalarla çalışarak bu yükten kurtulabilirsiniz.</p>
 
       <h2>Bursa Kiralık Asansör ve Evden Eve Nakliyat Farkı</h2>
-      <p>Bursa Kiralık Asansör ve Evden Eve Nakliyat olarak evden eve taşınma sürecinizde size sadece yeni evinizin keyfini sürmeyi bırakıyoruz. Ücretsiz ekspertiz hizmetimizle eşyalarınızı yerinde inceliyor, size en uygun asansör ve araç büyüklüğünü tahsis ediyor, deneyimli personelimizle eşyalarınızı yeni yuvanıza aynı gün içinde güvenle ulaştırıyoruz.</p>
+      <p>Bursa Kiralık Asansör CNC olarak taşınma sürecinizde size sadece yeni evinizin keyfini sürmeyi bırakıyoruz. <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa asansörlü evden eve nakliyat</a> paketlerimizde ücretsiz ekspertiz ile eşyalarınızı inceliyor, 15. kata ulaşan özmal asansörümüz ve marangozlu ekibimizle eşyalarınızı aynı gün içinde güvenle yerleştiriyoruz.</p>
     `
   },
   {
     id: "frase-asansorlu-nakliyat",
     slug: "asansorlu-evden-eve-nakliyat",
     title: "Asansörlü Taşınma Nedir? Kurulum Şartları ve Süreç Rehberi",
-    excerpt: "Bursa asansörlü evden eve nakliyat nedir, fiyatları nasıl hesaplanır? 15. kata kadar dış cephe asansörlü ev taşıma avantajları ve kurulum rehberi.",
+    excerpt: "Dış cephe mobil eşya taşıma asansörü hangi binalara kurulur? Balkon ve pencere uygunluğu, sokak genişliği, rüzgar sınırı ve adım adım kurulum rehberi.",
     date: "07 Nisan 2026",
     author: "Atakan",
     readTime: "8 dk okuma",
     category: "Lojistik & Teknoloji",
     image: "/images/asansorlu-tasima-bursa-hero.jpg",
-    metaDescription: "Bursa asansörlü evden eve nakliyat fiyatları ve 15. kata kadar dış cephe eşya taşıma rehberi. Nilüfer, Osmangazi, Yıldırım ve Mudanya'da sigortalı taşıma.",
-    keywords: ["asansörlü evden eve nakliyat", "bursa asansörlü nakliyat", "asansörlü taşımacılık fiyatları bursa", "bursa kiralık asansör", "asansörlü taşıma fiyatları", "yüksek kat nakliyat"],
+    metaDescription: "Asansörlü taşınma nedir, her binaya dış cephe asansörü kurulur mu? Balkon/pencere ölçüleri, sokak yanaşma mesafesi ve 15. kata kurulum şartları rehberi.",
+    keywords: ["asansörlü taşınma nedir", "dış cephe asansörü kurulum şartları", "asansörlü taşıma balkon şart mı", "mobil asansör kaçıncı kata kurulur"],
     faqs: [
       { q: "Asansörlü nakliyat her binada kullanılabilir mi?", a: "Hayır. Binanın cephesine yeterli mesafe, zemin sağlamlığı ve park alanı gibi teknik koşullar gereklidir. Taşıma öncesinde firma yerinde keşif yaparak uygunluğu değerlendirir." },
       { q: "Eşyalar ne kadar güvende?", a: "Asansörlü sistem, merdiven taşımacılığına kıyasla çizilme ve kırılma riskini önemli ölçüde azaltır. Bununla birlikte, belirlenen hizmet şartları ve profesyonel ambalajlama güvenliği en üst seviyeye taşır." },
@@ -540,7 +540,7 @@ export const BLOG_POSTS: BlogPost[] = [
           <a href="/" class="inline-block bg-slate-900 text-white font-semibold py-3 px-6 rounded-lg hover:bg-slate-800 transition-colors">Bursa Kiralık Asansör (Saatlik/Günlük)</a>
         </div>
       </div>
-      <p>Ev taşıma süreçleri, yanlış planlama yapıldığında hem stresli hem de masraflı bir deneyime dönüşebilir. <strong>Asansörlü evden eve nakliyat</strong>, bu zorluğu minimize eden, özellikle yüksek katlı binalar ve teleskopik asansörlerde büyük mobilyaların ve ağır eşyaların güvenli biçimde taşınmasını sağlayan profesyonel bir hizmettir. Bina dışına monte edilen hidrolik veya mekanik <strong>teleskopik asansörler</strong> aracılığıyla eşyalar, merdiven kullanılmaksızın doğrudan istenilen kata ulaştırılır. Bu kapsamda <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> hizmetlerimizden de faydalanabilirsiniz.</p>
+      <p>Ev taşıma süreçleri, yanlış planlama yapıldığında hem stresli hem de masraflı bir deneyime dönüşebilir. <strong>Asansörlü taşınma</strong>, bu zorluğu minimize eden, özellikle yüksek katlı binalarda büyük mobilyaların ve ağır beyaz eşyaların güvenli biçimde aktarılmasını sağlayan teknik bir yöntemdir. Bina dışına kurulan hidrolik <strong>teleskopik asansörler</strong> aracılığıyla eşyalar merdiven kullanılmaksızın doğrudan daireye çıkarılır. Anahtar teslim taşımacılık kapsamı ve teklif için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> ana sayfamızı veya <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> bölge sayfamızı inceleyebilirsiniz.</p>
       
       <p>Bu yöntem yalnızca konfor sağlamakla kalmaz; aynı zamanda <a href="/nilufer-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">ev taşıma sürecindeki kırılma ve çizilme risklerini</a> ciddi ölçüde azaltır. Geleneksel taşımacılıkta merdivenlerde yaşanan hasar olayları, asansörlü sistemde neredeyse sıfıra iner.</p>
       

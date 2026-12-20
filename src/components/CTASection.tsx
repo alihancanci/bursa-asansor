@@ -11,10 +11,15 @@ interface CTASectionProps {
   className?: string;
   variant?: "horizontal" | "vertical";
   locationName?: string;
+  whatsappText?: string;
 }
 
-export function CTASection({ className, variant = "horizontal", locationName = "Global" }: CTASectionProps) {
+export function CTASection({ className, variant = "horizontal", locationName = "Global", whatsappText }: CTASectionProps) {
   const { t } = useTranslation();
+  const cleanPhone = PHONE_NUMBER.replace(/\D/g, '');
+  const whatsappHref = whatsappText
+    ? `https://wa.me/90${cleanPhone.replace(/^0/, '')}?text=${encodeURIComponent(whatsappText)}`
+    : WHATSAPP_LINK;
   return (
     <div className={cn(
       "flex flex-col sm:flex-row gap-4 w-full",
@@ -32,7 +37,7 @@ export function CTASection({ className, variant = "horizontal", locationName = "
       </a>
       
       <a
-        href={WHATSAPP_LINK}
+        href={whatsappHref}
         onClick={() => trackWhatsAppClick(locationName)}
         target="_blank"
         rel="noopener noreferrer"

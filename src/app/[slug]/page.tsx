@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 import { DISTRICTS, SERVICES } from '@/data';
 import { FOCUS_DISTRICTS, FOCUS_DISTRICT_SERVICES, BURSA_MERKEZ_B2B_SERVICES, OUTER_KIRALIK_ASANSOR_DISTRICTS } from '@/app/sitemap';
 import { getDistrictFaqs } from '@/lib/district-faqs';
@@ -32,7 +33,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const service = [...SERVICES].sort((a, b) => b.slug.length - a.slug.length).find(s => fullSlug.endsWith(`-${s.slug}`));
   
   if (!service) {
-    return { title: 'Sayfa Bulunamadı | Bursa Kiralık Asansör' };
+    return {
+      title: 'Sayfa Bulunamadı | Bursa Kiralık Asansör',
+      robots: { index: false, follow: false },
+    };
   }
 
   const districtSlugLength = fullSlug.length - service.slug.length - 1;
@@ -40,7 +44,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const district = DISTRICTS.find(d => d.slug === districtSlug);
 
   if (!district) {
-    return { title: 'Sayfa Bulunamadı' };
+    return {
+      title: 'Sayfa Bulunamadı | Bursa Kiralık Asansör',
+      robots: { index: false, follow: false },
+    };
   }
 
   // Google Politikalarıyla %100 Uyumlu, Tıklama (CTR) Odaklı Başlık Motoru (<60 karakter)
@@ -246,7 +253,7 @@ export default async function ServicePage({ params }: Props) {
   const district = DISTRICTS.find(d => d.slug === districtSlug);
 
   if (!district || !service) {
-    return <ServicePageClient />;
+    notFound();
   }
 
   const isFocusDistrict = FOCUS_DISTRICTS.includes(district.slug);
@@ -280,7 +287,9 @@ export default async function ServicePage({ params }: Props) {
         "@type": "Service",
         "@id": `https://bursakiralikasansor.com/${fullSlug}#service`,
         "name": `${district.name} ${service.name}`,
-        "description": `${district.name} kiralık asansör, saatlik asansör kiralama ve asansörlü evden eve nakliyat hizmetleri.`,
+        "description": isFocusDistrict
+          ? `${district.name} kiralık asansör, saatlik asansör kiralama ve asansörlü evden eve nakliyat hizmetleri.`
+          : `${district.name} kiralık asansör ve 15. kata kadar operatörlü mobil dış cephe asansörü kiralama hizmetleri.`,
         "provider": { "@id": `https://bursakiralikasansor.com/#organization` },
         "areaServed": [
           {
@@ -310,7 +319,7 @@ export default async function ServicePage({ params }: Props) {
                   "itemOffered": {
                     "@type": "Service",
                     "name": `${district.name} Kiralık Asansör & Mobil Asansör Kiralama`,
-                    "url": `https://bursakiralikasansor.com/${district.slug}-kiralik-asansor`
+                    "url": district.slug === "bursa-merkez" ? "https://bursakiralikasansor.com/" : `https://bursakiralikasansor.com/${district.slug}-kiralik-asansor`
                   }
                 },
                 {
@@ -334,7 +343,7 @@ export default async function ServicePage({ params }: Props) {
                   "itemOffered": {
                     "@type": "Service",
                     "name": `${district.name} Evden Eve Nakliyat & Asansörlü Ev Taşıma`,
-                    "url": `https://bursakiralikasansor.com/${district.slug}-evden-eve-nakliyat`
+                    "url": district.slug === "bursa-merkez" ? "https://bursakiralikasansor.com/bursa-evden-eve-nakliyat" : `https://bursakiralikasansor.com/${district.slug}-evden-eve-nakliyat`
                   }
                 }
               ]
@@ -344,7 +353,7 @@ export default async function ServicePage({ params }: Props) {
                   "itemOffered": {
                     "@type": "Service",
                     "name": `${district.name} Kiralık Asansör & Mobil Asansör Kiralama`,
-                    "url": `https://bursakiralikasansor.com/${district.slug}-kiralik-asansor`
+                    "url": district.slug === "bursa-merkez" ? "https://bursakiralikasansor.com/" : `https://bursakiralikasansor.com/${district.slug}-kiralik-asansor`
                   }
                 }
               ]
