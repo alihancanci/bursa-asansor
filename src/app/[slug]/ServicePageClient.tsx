@@ -197,13 +197,48 @@ export default function ServicePageClient() {
       </div>
       <p>Saatlik kurulum detayları için <a href="/nilufer-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Nilüfer saatlik asansör kiralama</a>, güncel ücretlendirme için <a href="/nilufer-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör fiyatları</a> ve anahtar teslim taşıma için <a href="/nilufer-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Nilüfer evden eve nakliyat</a> sayfamızı inceleyebilirsiniz.</p>`;
   } else if (district.slug === "nilufer" && service.slug === "evden-eve-nakliyat") {
-    htmlContent = `<p><strong>Nilüfer evden eve nakliyat</strong> ve <strong>Nilüfer asansörlü ev taşıma</strong> operasyonlarımızda; Özlüce, Balat, Ertuğrul, 23 Nisan, Ataevler, Beşevler, İhsaniye, Altınşehir, Fethiye ve Görükle mahallelerindeki site, rezidans ve villalarda sigortalı, marangozlu ve 15. kata kadar özmal dış cephe asansörlü taşıma sunuyoruz.</p>
+    htmlContent = `<p><strong>Nilüfer evden eve nakliyat</strong> ve <strong>Nilüfer asansörlü ev taşıma</strong> operasyonlarımızda; Özlüce, Balat, Odunluk, Ertuğrul, 23 Nisan, Ataevler, Beşevler, İhsaniye, Altınşehir, Fethiye, Görükle, Kayapa ve Balkan mahallelerindeki site, rezidans ve villalarda sigortalı, marangozlu ve 15. kata kadar özmal dış cephe asansörlü taşıma sunuyoruz.</p>
       <h2>Nilüfer Evden Eve Nakliyat Operasyonumuz Nasıl Planlanır?</h2>
       <ul>
         <li><strong>Site Yönetimi ve Çalışma Saati Uyumu:</strong> Nilüfer sitelerinin belirlediği taşınma saatlerine (genellikle 09:00–18:00) tam uyum sağlanır; bina içi asansör ve ortak koridorlar hiç kullanılmadığı için yönetim cezası veya depozito kesintisi riski ortadan kalkar.</li>
         <li><strong>Çift Katmanlı Ambalaj ve Usta Marangoz:</strong> Mobilyalarınız, ankastre/beyaz eşyalarınız ve cam yüzeyler balonlu patpat naylon + kraft kağıtla sarılır; gardırop ve üniteler marangozumuz tarafından sökülüp yeni evinizde kurulur.</li>
-        <li><strong>Özmal 15. Kat Mobil Asansör Avantajı:</strong> Aracı komisyoncu olmadan kendi mobil asansör filomuz ve kapalı çelik kasa kamyonlarımızla aynı gün içinde 3-5 saatte komple taşınma tamamlanır.</li>
+        <li><strong>Özmal 15. Kat Mobil Asansör Avantajı:</strong> Aracı komisyoncu olmadan kendi mobil asansör filomuz ve kapalı çelik kasa kamyonlarımızla aynı gün içinde 3–5 saatte komple taşınma tamamlanır.</li>
       </ul>
+      <h2>Nilüfer Ev Taşıma ve Asansörlü Nakliyat Planlama Tablosu</h2>
+      <div class="my-6 overflow-x-auto rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-navy-light">
+        <table class="w-full text-left text-xs sm:text-sm my-0">
+          <thead class="bg-slate-100 dark:bg-navy text-slate-800 dark:text-slate-200 font-bold">
+            <tr>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Konut &amp; Bölge (Nilüfer)</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Ekip &amp; Marangoz</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Asansör &amp; Araç</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Ortalama Süre</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 dark:divide-white/10">
+            <tr>
+              <td class="p-3 font-semibold">1+1 / 2+1 Daire (Görükle, Beşevler, Kayapa)</td>
+              <td class="p-3">3–4 Kişilik Ekip + Marangoz</td>
+              <td class="p-3">Mobil Asansör + Orta Boy Kapalı Kasa</td>
+              <td class="p-3">3 – 4 Saat</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold">3+1 Site Dairesi (Ataevler, İhsaniye, 23 Nisan)</td>
+              <td class="p-3">4–5 Kişilik Ekip + Marangoz</td>
+              <td class="p-3">15. Kat Teleskopik Asansör + Büyük Kamyon</td>
+              <td class="p-3">4 – 6 Saat</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold">4+1 &amp; Villa (Özlüce, Balat, Odunluk, Balkan)</td>
+              <td class="p-3">5–6 Kişilik VIP Ekip + Çift Marangoz</td>
+              <td class="p-3">45–50m / Yatay Erişimli Asansör + XL Çelik Kasa</td>
+              <td class="p-3">6 – 8 Saat</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h2>Nilüfer Özel Kapsamlı Taşımacılık Çözümlerimiz</h2>
+      <p>Özlüce ve Balat'taki müstakil konutlar için <a href="/bursa-merkez-villa-tasimaciligi" class="text-primary font-semibold hover:underline">Bursa villa taşımacılığı</a>, Görükle öğrenci ve 1+1 daireler için <a href="/bursa-merkez-parca-esya-tasima" class="text-primary font-semibold hover:underline">Bursa parça eşya taşıma</a>, Odunluk ve FSM çevresi iş yerleri için <a href="/bursa-merkez-ofis-tasimaciligi" class="text-primary font-semibold hover:underline">Bursa ofis taşımacılığı</a> ve Türkiye geneli 81 il taşınmaları için <a href="/bursa-sehirler-arasi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa şehirler arası evden eve nakliyat</a> sayfalarımızı inceleyebilirsiniz.</p>
       <p>Sadece dış cephe asansörü kiralamak isterseniz <a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör</a> ve <a href="/nilufer-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör fiyatları</a> sayfalarımızı, il geneli nakliyat detayları için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfamızı ziyaret edebilirsiniz.</p>`;
   } else if (district.slug === "nilufer" && (service.slug === "saatlik-asansor-kiralama" || service.slug === "kiralik-asansor-fiyatlari")) {
     htmlContent = `<p><strong>Nilüfer saatlik asansör kiralama</strong> ve <strong>Nilüfer kiralık asansör fiyatları</strong>; kurulum yapılacak mahalle (Özlüce, Balat, Ataevler, Beşevler, Görükle, İhsaniye vb.), kat yüksekliği (2. kattan 15. kata kadar), çalışma süresi ve taşınacak yük türüne göre belirlenir. <strong>Sertifikalı operatör ve kurulum kiralama bedeline dahildir.</strong></p>
