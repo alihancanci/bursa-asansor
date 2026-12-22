@@ -70,7 +70,7 @@ export const BLOG_POSTS: BlogPost[] = [
     keywords: ["asansörlü taşımacılık", "kiralık asansör fiyatları", "mobil asansör kiralama", "dış cephe asansörü", "bina merdiven koruması", "eşya taşıma güvenliği"],
     content: `
       <h2>Taşımacılık Sektöründe Evrim: Dış Cephe Asansörleri</h2>
-      <p>Şehir hayatında giderek yükselen binalar, daralan apartman boşlukları ve küçük bina içi asansörler... Eşya ve malzeme taşıma işlemini bir kâbus haline dönüştüren bu yapısal engeller, lojistik sektöründe yepyeni bir standardı doğurdu: <strong>Asansörlü Taşımacılık</strong>. Bu kapsamda <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> hizmetlerimizden de faydalanabilirsiniz.</p>
+      <p>Şehir hayatında giderek yükselen binalar, daralan apartman boşlukları ve küçük bina içi asansörler... Eşya ve malzeme taşıma işlemini bir kâbus haline dönüştüren bu yapısal engeller, lojistik sektöründe yepyeni bir standardı doğurdu: <strong>Asansörlü Taşımacılık</strong>. <a href="/yildirim-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Yıldırım</a>, <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi</a> ve <a href="/nilufer-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Nilüfer</a> başta olmak üzere 6 merkez ilçede bu sistemle güvenle taşıyoruz.</p>
       
       <p>Özellikle inşaat (LSI: tuğla, çimento, alçıpan transferi) ve yapı sektöründe, ya da ev taşıma süreçlerinde bina içini kullanmadan, ürünleri doğrudan açık bir pencere veya balkondan yukarı taşımanın benzersiz avantajları vardır. Bu kapsamda <a href="/gursu-kiralik-asansor" class="text-primary font-semibold hover:underline">Gürsu asansör kiralama</a> hizmetlerimizden de faydalanabilirsiniz.</p>
 
@@ -115,7 +115,7 @@ export const BLOG_POSTS: BlogPost[] = [
       </ul>
 
       <h3>1-2 Hafta Öncesi: Paketleme Start Veriyor</h3>
-      <p>Koli fırtınası burada başlıyor. Kitaplar, süs eşyaları, yazın ortasında taşınıyorsanız kışlık kabanlar gibi acil ihtiyacınız olmayan eşyaları önceden paketleyin. Bu kapsamda <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> hizmetlerimizden de faydalanabilirsiniz.</p>
+      <p>Koli fırtınası burada başlıyor. Kitaplar, süs eşyaları, yazın ortasında taşınıyorsanız kışlık kabanlar gibi acil ihtiyacınız olmayan eşyaları önceden paketleyin. Profesyonel paketleme ve taşıma için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> ekibimizden destek alabilirsiniz.</p>
       <ul class="list-disc pl-5 mt-2 space-y-2">
         <li>Kolilerin üzerini mutlak suretle etiketleyin: (Örn: "Mutfak - Kırılacak", "Çocuk Odası - Oyuncaklar").</li>
         <li><strong>Abonelik İşlemleri:</strong> Elektrik, su, doğalgaz ve internet aboneliklerinin nakil taleplerini yapın. Günümüzde E-Devlet üzerinden (LSI: e-devlet abonelik taşıma, internet nakil işlemi) dakikalar içinde pek çok iptal başvurusunu halledebilirsiniz.</li>
@@ -743,7 +743,7 @@ export const BLOG_POSTS: BlogPost[] = [
       </ul>
 
       <h2>Çözüm: Bursa Mobil Asansör ve Dış Cephe Sistemleri</h2>
-      <p>Eski usul "ter döken" sistemleri unutun. Bizler eşyanızı binanın içinden değil, <strong>balkonunuzdan veya geniş bir salon camınızdan doğrudan gökyüzü rotasıyla dışarıdan</strong> nakil ediyoruz. Bu kapsamda <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> hizmetlerimizden de faydalanabilirsiniz.</p>
+      <p>Eski usul "ter döken" sistemleri unutun. Bizler eşyanızı binanın içinden değil, <strong>balkonunuzdan veya geniş bir salon camınızdan doğrudan gökyüzü rotasıyla dışarıdan</strong> nakil ediyoruz. Bu yöntem özellikle <a href="/yildirim-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Yıldırım evden eve nakliyat</a> ve <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> operasyonlarında hasar riskini sıfıra indirir.</p>
 
       <p><a href="/" class="text-primary font-semibold hover:underline">Bursa kiralık asansör</a> sistemlerinin devrimi şurada başlar:</p>
       <ul class="list-decimal pl-5 mt-4 mb-6 space-y-2">
@@ -1149,7 +1149,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Bursa'nın en yoğun göç alan ve modern konut projelerine ev sahipliği yapan ilçesinde, geleneksel taşımacılık yöntemleri hem site yönetimleriyle gerginlik yaratır hem de mobilyalarınızın ömrünü kısaltır. <a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer kiralık mobil asansör</a> çözümlerimiz, binanın dış cephesine kurulan teleskopik ray mekanizmasıyla ortak kullanım alanlarına hiç girmeden doğrudan evinizin salonuna veya balkonuna güvenli hat açar.</p>
 
       <h2>Nilüfer Saha Analizi: Site Yönetimleri, Balkon Açıları ve Rüzgar Riski</h2>
-      <p>Nilüfer ilçesi kentsel dokusu itibarıyla geniş bulvarlara sahip olsa da site içi operasyonlarda belirli kritik kurallar barındırır: Bu kapsamda <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> hizmetlerimizden de faydalanabilirsiniz.</p>
+      <p>Nilüfer ilçesi kentsel dokusu itibarıyla geniş bulvarlara sahip olsa da site içi operasyonlarda belirli kritik kurallar barındırır. Taşınma planınızı oluştururken <a href="/nilufer-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Nilüfer evden eve nakliyat</a> sayfamızı da inceleyebilirsiniz.</p>
       
       <ul class="list-disc pl-5 mt-4 space-y-3 mb-6">
         <li><strong>Site Yönetim Katı Kuralları:</strong> Balat, 23 Nisan, Ertuğrul ve Altınşehir mahallelerindeki site yönetimlerinin %90'ı ortak alan asansörlerinin eşya taşımak amacıyla çalıştırılmasını yasaklamıştır. Koruyucu kılıf takılsa dahi motor aksamı aşırı yükten zarar görebileceği için yüklü cezalar kesilmektedir.</li>
@@ -1339,7 +1339,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     content: `
       <h2>Uludağ Eteklerinde Taşınırken Yerçekimini Hafife Almayın</h2>
-      <p>Uludağ eteklerindeki Yıldırım yokuşlarında, eğimli bir sokakta dik merdivenlerden ağır bir buzdolabını veya çamaşır makinesini indirmeye çalışan iki hamalın dengesini kaybettiği anı düşünün... Bu yalnızca binlerce liralık mobilya ve beyaz eşya hasarı değil, telafisi mümkün olmayan bir iş kazası riskidir. Yıldırım’da taşınmak düz ovada taşınmaya benzemez; burada zemin statiğini, yerçekimini ve hidrolik dengeyi doğru yönetmek hayati önem taşır. Bu kapsamda <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> hizmetlerimizden de faydalanabilirsiniz.</p>
+      <p>Uludağ eteklerindeki Yıldırım yokuşlarında, eğimli bir sokakta dik merdivenlerden ağır bir buzdolabını veya çamaşır makinesini indirmeye çalışan iki hamalın dengesini kaybettiği anı düşünün... Bu yalnızca binlerce liralık mobilya ve beyaz eşya hasarı değil, telafisi mümkün olmayan bir iş kazası riskidir. Yıldırım’da taşınmak düz ovada taşınmaya benzemez; burada zemin statiğini, yerçekimini ve hidrolik dengeyi doğru yönetmek hayati önem taşır. Bu kapsamda <a href="/yildirim-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Yıldırım evden eve nakliyat</a> hizmetimizle eğimli sokaklarda tam güvenli taşıma sunuyoruz.</p>
 
       <p>Yıldırım ilçesi; Teleferik ve Yeşilyayla gibi eğimi yüksek eski mahalleleri ile Millet Mahallesi gibi modern ve geniş bulvarlı yeni yerleşimleri aynı potada eritir. <a href="/yildirim-kiralik-asansor" class="text-primary font-semibold hover:underline">Yıldırım kiralık mobil asansör</a> hizmetimiz, her iki bölgenin coğrafi yapısına uygun ekipman parkuruyla eşyalarınızı sıfır sarsıntıyla hedefine ulaştırır.</p>
 

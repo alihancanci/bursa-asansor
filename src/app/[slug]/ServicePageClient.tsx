@@ -256,13 +256,46 @@ export default function ServicePageClient() {
       </div>
       <p>Saatlik kiralama için <a href="/osmangazi-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Osmangazi saatlik asansör kiralama</a>, fiyat detayları için <a href="/osmangazi-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Osmangazi kiralık asansör fiyatları</a> ve komple ev taşıma için <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> sayfalarımıza bakabilirsiniz.</p>`;
   } else if (district.slug === "osmangazi" && service.slug === "evden-eve-nakliyat") {
-    htmlContent = `<p><strong>Osmangazi evden eve nakliyat</strong> ve <strong>Osmangazi asansörlü ev taşıma</strong> hizmetimizde; Hamitler, Yunuseli, Emek, Geçit, Demirtaş, Dikkaldırım, Çekirge, Kükürtlü, Soğanlı ve Küçükbalıklı mahallelerinde sigortalı, marangozlu ve dış cephe asansörlü anahtar teslim taşımacılık sağlıyoruz.</p>
+    htmlContent = `<p><strong>Osmangazi evden eve nakliyat</strong> ve <strong>Osmangazi asansörlü ev taşıma</strong> hizmetimizde; Hamitler, Yunuseli, Emek, Geçit, Demirtaş, Dikkaldırım, Hüdavendigar, Çekirge, Kükürtlü, Soğanlı, Küçükbalıklı ve Altıparmak mahallelerinde sigortalı, marangozlu ve 15. kata kadar dış cephe asansörlü anahtar teslim taşımacılık sağlıyoruz.</p>
       <h2>Osmangazi'de Hasarsız Evden Eve Nakliyat Avantajlarımız</h2>
       <ul>
-        <li><strong>Dar Merdivenlere Son:</strong> Osmangazi'nin eski ve bitişik nizam apartmanlarında dar merdiven boşlukları mobilya ve duvar hasarının başlıca sebebidir. Dış cephe asansörümüzle eşyalar doğrudan balkondan kapalı çelik kasa aracımıza aktarılır.</li>
-        <li><strong>Marangozlu Söküm-Kurulum &amp; Patpat Paketleme:</strong> Beyaz eşya, koltuk takımı, yemek masası ve gardıroplar uzman ekibimizle özenle ambalajlanır; yeni adresinizde odalarınıza yerleştirilip monte edilir.</li>
+        <li><strong>Dar Merdivenlere Son:</strong> Osmangazi'nin eski ve bitişik nizam apartmanlarında dar merdiven boşlukları mobilya ve duvar hasarının başlıca sebebidir. 3.5 ton kompakt şasili dış cephe asansörümüzle eşyalar doğrudan balkondan kapalı çelik kasa aracımıza aktarılır.</li>
+        <li><strong>Marangozlu Söküm-Kurulum &amp; Patpat Paketleme:</strong> Beyaz eşya, koltuk takımı, yemek masası ve gardıroplar uzman ekibimizle çift katmanlı balonlu naylon ve kraft kağıtla ambalajlanır; yeni adresinizde odalarınıza yerleştirilip monte edilir.</li>
         <li><strong>Osmangazi İçi ve Tüm Bursa'ya Sabit Fiyat:</strong> Ücretsiz keşif veya WhatsApp video ekspertizi sonrasında belirlenen tutar sabittir; taşınma günü sürpriz ek ücret çıkmaz.</li>
       </ul>
+      <h2>Osmangazi Ev Taşıma ve Asansörlü Nakliyat Planlama Tablosu</h2>
+      <div class="my-6 overflow-x-auto rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-navy-light">
+        <table class="w-full text-left text-xs sm:text-sm my-0">
+          <thead class="bg-slate-100 dark:bg-navy text-slate-800 dark:text-slate-200 font-bold">
+            <tr>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Konut &amp; Bölge (Osmangazi)</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Ekip &amp; Marangoz</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Asansör &amp; Araç</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Ortalama Süre</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 dark:divide-white/10">
+            <tr>
+              <td class="p-3 font-semibold">1+1 / 2+1 Daire (Çekirge, Kükürtlü, Dikkaldırım)</td>
+              <td class="p-3">3–4 Kişilik Ekip + Marangoz</td>
+              <td class="p-3">Kompakt Dar Şasi Asansör + Kapalı Kasa</td>
+              <td class="p-3">3 – 4 Saat</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold">3+1 Site Dairesi (Hamitler, Yunuseli, Emek)</td>
+              <td class="p-3">4–5 Kişilik Ekip + Marangoz</td>
+              <td class="p-3">15. Kat Teleskopik Asansör + Büyük Kamyon</td>
+              <td class="p-3">4 – 6 Saat</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold">4+1 &amp; Yüksek Kat (Demirtaş, Geçit, Soğanlı)</td>
+              <td class="p-3">5–6 Kişilik VIP Ekip + Çift Marangoz</td>
+              <td class="p-3">45–50m Mobil Asansör + XL Çelik Kasa</td>
+              <td class="p-3">5 – 7 Saat</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
       <p>Yalnızca operatörlü asansör kiralamak için <a href="/osmangazi-kiralik-asansor" class="text-primary font-semibold hover:underline">Osmangazi kiralık asansör</a>, ücretlendirme kriterleri için <a href="/osmangazi-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Osmangazi kiralık asansör fiyatları</a> ve il geneli hizmetimiz için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfamızı inceleyebilirsiniz.</p>`;
   } else if (district.slug === "osmangazi" && (service.slug === "saatlik-asansor-kiralama" || service.slug === "kiralik-asansor-fiyatlari")) {
     htmlContent = `<p><strong>Osmangazi saatlik asansör kiralama</strong> ve <strong>Osmangazi kiralık asansör fiyatları</strong>; Hamitler, Yunuseli, Emek, Demirtaş, Çekirge ve Dikkaldırım başta olmak üzere tüm mahallelerde kat yüksekliği (2–15. kat), çalışma süresi ve sokak yanaşma durumuna göre şeffaf şekilde hesaplanır. <strong>Sertifikalı operatör fiyata dahildir.</strong></p>
@@ -315,13 +348,46 @@ export default function ServicePageClient() {
       </div>
       <p>Kısa süreli işler için <a href="/yildirim-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Yıldırım saatlik asansör kiralama</a>, fiyat bilgileri için <a href="/yildirim-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör fiyatları</a> ve komple taşınma için <a href="/yildirim-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Yıldırım evden eve nakliyat</a> sayfamızı inceleyebilirsiniz.</p>`;
   } else if (district.slug === "yildirim" && service.slug === "evden-eve-nakliyat") {
-    htmlContent = `<p><strong>Yıldırım evden eve nakliyat</strong> ve <strong>Yıldırım asansörlü ev taşıma</strong> operasyonlarımızda; Millet Mahallesi, Erikli, Ertuğrulgazi, Mesken, Teleferik, Esenevler, Bağlaraltı, Yavuzselim ve Duaçınarı genelinde özmal dış cephe asansörü, marangozlu montaj ekibi ve kapalı çelik kasa kamyonlarla sigortalı taşıma sunuyoruz.</p>
+    htmlContent = `<p><strong>Yıldırım evden eve nakliyat</strong> ve <strong>Yıldırım asansörlü ev taşıma</strong> operasyonlarımızda; Millet Mahallesi, Erikli, Ertuğrulgazi, Mesken, Teleferik, Esenevler, Bağlaraltı, Yavuzselim, Şükraniye, Yeşilyayla ve Duaçınarı genelinde özmal dış cephe asansörü, marangozlu montaj ekibi ve kapalı çelik kasa kamyonlarla sigortalı taşıma sunuyoruz.</p>
       <h2>Yıldırım'da Asansörlü Evden Eve Nakliyat Süreci</h2>
       <ul>
-        <li><strong>Ücretsiz Cephe ve Eğim Keşfi:</strong> Yıldırım'ın eğimli veya dar sokaklı mahallelerinde aracın duracağı nokta ve balkon yanaşma açısı taşınma öncesi ücretsiz olarak teyit edilir.</li>
+        <li><strong>Ücretsiz Cephe ve Eğim Keşfi:</strong> Yıldırım'ın eğimli veya dar sokaklı mahallelerinde aracın duracağı nokta ve balkon yanaşma açısı taşınma öncesi ücretsiz olarak teyit edilir; 4 noktalı hidrolik denge ayaklarımızla tam terazi kurulur.</li>
         <li><strong>Tam Ambalajlama ve Marangozluk:</strong> Tüm beyaz eşya ve mobilyalar darbe emici patpat naylonlarla sarılır; gardırop ve üniteler marangozumuz tarafından sökülüp yeni evinizde kurulur.</li>
-        <li><strong>Hızlı ve Ekonomik Taşınma:</strong> Dış cephe asansörü sayesinde 3+1 bir dairenin yükleme ve indirme süresi yarıya iner, eşya hasarı riski sıfırlanır.</li>
+        <li><strong>Hızlı ve Sabit Fiyatlı Taşınma:</strong> Dış cephe asansörü sayesinde 3+1 bir dairenin yükleme ve indirme süresi yarıya iner, eşya hasarı riski sıfırlanır.</li>
       </ul>
+      <h2>Yıldırım Ev Taşıma ve Asansörlü Nakliyat Planlama Tablosu</h2>
+      <div class="my-6 overflow-x-auto rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-navy-light">
+        <table class="w-full text-left text-xs sm:text-sm my-0">
+          <thead class="bg-slate-100 dark:bg-navy text-slate-800 dark:text-slate-200 font-bold">
+            <tr>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Konut &amp; Bölge (Yıldırım)</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Ekip &amp; Marangoz</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Asansör &amp; Araç</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Ortalama Süre</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 dark:divide-white/10">
+            <tr>
+              <td class="p-3 font-semibold">1+1 / 2+1 Daire (Teleferik, Mesken, Yeşilyayla)</td>
+              <td class="p-3">3–4 Kişilik Ekip + Marangoz</td>
+              <td class="p-3">Hidrolik Terazili Dar Şasi + Kapalı Kasa</td>
+              <td class="p-3">3 – 4 Saat</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold">3+1 Site Dairesi (Millet Mah., Erikli, Esenevler)</td>
+              <td class="p-3">4–5 Kişilik Ekip + Marangoz</td>
+              <td class="p-3">15. Kat Mobil Asansör + Büyük Kamyon</td>
+              <td class="p-3">4 – 6 Saat</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold">4+1 &amp; Geniş Daire (Ertuğrulgazi, Bağlaraltı)</td>
+              <td class="p-3">5–6 Kişilik VIP Ekip + Çift Marangoz</td>
+              <td class="p-3">45–50m Mobil Asansör + XL Çelik Kasa</td>
+              <td class="p-3">5 – 7 Saat</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
       <p>Sadece asansör kiralamak istiyorsanız <a href="/yildirim-kiralik-asansor" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör</a> ve <a href="/yildirim-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör fiyatları</a> sayfalarımıza, Bursa geneli için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfamıza bakabilirsiniz.</p>`;
   } else if (district.slug === "yildirim" && (service.slug === "saatlik-asansor-kiralama" || service.slug === "kiralik-asansor-fiyatlari")) {
     htmlContent = `<p><strong>Yıldırım saatlik asansör kiralama</strong> ve <strong>Yıldırım kiralık asansör fiyatları</strong>; Millet, Erikli, Mesken, Teleferik, Ertuğrulgazi ve tüm Yıldırım mahallelerinde kat yüksekliğine, kiralama süresine (tek parça, saatlik veya günlük) ve sokak erişimine göre netleştirilir. <strong>Operatör hizmeti fiyata dahildir.</strong></p>
