@@ -109,7 +109,8 @@ export default function AboutPage() {
         "sameAs": [
           "https://maps.app.goo.gl/W5D6w9hQQ39QvVy29",
           "https://share.google/7NMadojGkWXunqIYz",
-          "https://www.facebook.com/bursakiralikasansor"
+          "https://www.facebook.com/bursakiralikasansor",
+          "https://www.instagram.com/bursaevdenevetasimaa/"
         ]
       }
     ]
