@@ -199,7 +199,7 @@ export default function BursaEvdenEveNakliyatPage() {
             </h1>
 
             <p className="text-slate-300 text-base sm:text-lg md:text-xl leading-relaxed mb-8 max-w-3xl mx-auto font-normal">
-              Bursa asansörlü nakliyat ve evden eve taşıma operasyonlarımızda; 15. kata (45-50m) ulaşan özmal mobil evden eve asansör filomuz, marangozlu uzman ekibimiz ve kapalı çelik kasa araçlarımızla eşyalarınızı sıfır hasarla yeni yuvanıza taşıyoruz.
+              Bursa asansörlü nakliyat ve evden eve taşıma işlerimizde; 15. kata (45-50m) ulaşan kendi mobil asansör filomuz, marangozlu ekibimiz ve kapalı çelik kasa araçlarımızla eşyalarınızı güvenle yeni evinize taşıyoruz.
             </p>
 
             <div className="max-w-xl mx-auto">

@@ -70,7 +70,7 @@ export const BLOG_POSTS: BlogPost[] = [
     keywords: ["asansörlü taşımacılık", "kiralık asansör fiyatları", "mobil asansör kiralama", "dış cephe asansörü", "bina merdiven koruması", "eşya taşıma güvenliği"],
     content: `
       <h2>Taşımacılık Sektöründe Evrim: Dış Cephe Asansörleri</h2>
-      <p>Şehir hayatında giderek yükselen binalar, daralan apartman boşlukları ve küçük bina içi asansörler... Eşya ve malzeme taşıma işlemini bir kâbus haline dönüştüren bu yapısal engeller, lojistik sektöründe yepyeni bir standardı doğurdu: <strong>Asansörlü Taşımacılık</strong>. <a href="/yildirim-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Yıldırım</a>, <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi</a> ve <a href="/nilufer-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Nilüfer</a> başta olmak üzere 6 merkez ilçede bu sistemle güvenle taşıyoruz.</p>
+      <p>Yüksek katlı binalar, dar merdiven boşlukları ve küçük apartman asansörleri eşya taşımayı oldukça zorlaştırıyor. <a href="/yildirim-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Yıldırım</a>, <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi</a> ve <a href="/nilufer-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Nilüfer</a> başta olmak üzere 6 merkez ilçede dış cephe <strong>asansörlü taşımacılık</strong> ile eşyaları bina içine sokmadan taşıyoruz.</p>
       
       <p>Özellikle inşaat (LSI: tuğla, çimento, alçıpan transferi) ve yapı sektöründe, ya da ev taşıma süreçlerinde bina içini kullanmadan, ürünleri doğrudan açık bir pencere veya balkondan yukarı taşımanın benzersiz avantajları vardır. Bu kapsamda <a href="/gursu-kiralik-asansor" class="text-primary font-semibold hover:underline">Gürsu asansör kiralama</a> hizmetlerimizden de faydalanabilirsiniz.</p>
 
@@ -505,7 +505,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Nakliye gününden en az 2 hafta önce hazırlıklara başlamalısınız. Kullanmadığınız eşyaları ayıklamak, kolileme stratejisi belirlemek ve en önemlisi doğru nakliyat firmasını seçmek için zaman kazanmış olursunuz. Bu kapsamda <a href="/yildirim-kiralik-asansor" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör</a> hizmetlerimizden de faydalanabilirsiniz.</p>
 
       <h3>2. Asansörlü Evden Eve Nakliyatın Avantajını Kullanın</h3>
-      <p>Eski usul "sırtta taşıma" yöntemi hem eşyalarınızın apartman merdivenlerinde çizilmesine neden olur hem de süreci saatlerce uzatır. Bursa'da özellikle yüksek katlı sitelerde veya dar merdivenli binalarda kesinlikle <strong>asansörlü evden eve nakliyat</strong> hizmeti almalısınız. Dış cepheye kurulan mobil asansör sistemleri sayesinde eşyalarınız 15. kata kadar balkon veya pencereden doğrudan eve alınır. Bu "sıfır hasar" garantisi demektir. Bu kapsamda <a href="/mudanya-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Mudanya asansörlü nakliyat</a> hizmetlerimizden de faydalanabilirsiniz.</p>
+      <p>Eski usul sırtta taşıma hem eşyaların merdivende çizilmesine yol açar hem de işi saatlerce uzatır. Bursa'da yüksek katlı sitelerde veya dar merdivenli binalarda <strong>asansörlü evden eve nakliyat</strong> hem eşyanızı korur hem de günü kısaltır. Dış cepheye kurulan mobil asansörle eşyalar 15. kata kadar balkon veya pencereden doğrudan eve alınır. <a href="/mudanya-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Mudanya asansörlü nakliyat</a> hizmetimizde de aynı yöntemi uyguluyoruz.</p>
 
       <h3>3. Referanslı ve Kurumsal Firmaları Seçin</h3>
       <p>Ne kadar dikkat edilirse edilsin, trafikte veya taşıma esnasında öngörülemeyen kazalar yaşanabilir. Kurumsal bir firma ile çalışıyorsanız, eşyalarınızın A noktasından B noktasına varana kadar profesyonel güvenlik standartları kapsamında olduğundan emin olun.</p>
@@ -733,7 +733,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <h2>Merdiven Dairesinde Yankılanan "Dikkat Et Çarptı!" Sesine Son</h2>
       <p>Daha önce hiç eski yöntemlerle taşındıysanız o kaosu gayet iyi bilirsiniz. Apartman kapısından 8. kata kadar yankılanan sesler: <em>"Aman köşeyi kurtar", "Az bekle dinlenelim", "Dikkat et duvara vurdu!"</em> Bu kapsamda <a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör</a> hizmetlerimizden de faydalanabilirsiniz.</p>
       
-      <p>Ne kadar dikkat edilirse edilsin insan anatomisi, 100 kiloluk bir yatak odası dolabını veya 150 kiloluk çift kapılı bir buzdolabını dar merdiven boşluklarında kusursuzca döndürmeye müsait değildir. Fizik kurallarına göre bir yerden taviz verilir: Eşyanın en güzel köşesi duvar sıvasına sürtünür, çizilir. Sonuç? Yenisini almak için harcayacağınız binlerce lira ekstra bütçe. Bu kapsamda <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> hizmetlerimizden de faydalanabilirsiniz.</p>
+      <p>100 kiloluk bir gardırobu ya da çift kapılı bir buzdolabını dar merdiven boşluğunda çevirmek her zaman zordur; çoğu zaman eşyanın köşesi duvara sürter ve çizilir. Bu riski almamak için <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> işlerimizde dış cephe asansörü kullanıyoruz.</p>
 
       <h3>Göz Ardı Edilen 3 Gizli Tehlike (Geleneksel Taşıma)</h3>
       <ul class="space-y-4 mt-4 mb-6 list-disc pl-5">
@@ -745,7 +745,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <h2>Çözüm: Bursa Mobil Asansör ve Dış Cephe Sistemleri</h2>
       <p>Eski usul "ter döken" sistemleri unutun. Bizler eşyanızı binanın içinden değil, <strong>balkonunuzdan veya geniş bir salon camınızdan doğrudan gökyüzü rotasıyla dışarıdan</strong> nakil ediyoruz. Bu yöntem özellikle <a href="/yildirim-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Yıldırım evden eve nakliyat</a> ve <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> operasyonlarında hasar riskini sıfıra indirir.</p>
 
-      <p><a href="/" class="text-primary font-semibold hover:underline">Bursa kiralık asansör</a> sistemlerinin devrimi şurada başlar:</p>
+      <p><a href="/" class="text-primary font-semibold hover:underline">Bursa kiralık asansör</a> sisteminin sağladığı başlıca kolaylıklar:</p>
       <ul class="list-decimal pl-5 mt-4 mb-6 space-y-2">
         <li>Sokağınıza yanaşan aracımızdan çıkan teleskopik kol, tam <strong>15. kata kadar (yaklaşık 45 metre)</strong> uzanabilir.</li>
         <li>Devasa büyüklükteki eşya sepeti, bir kerede bütün bir koltuk takımını hiç sarsmadan aşağıya, kamyonetin yanına indirir.</li>
