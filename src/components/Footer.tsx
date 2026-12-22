@@ -53,11 +53,11 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 text-slate-300 hover:text-primary transition-colors group"
-                title="Bursa CNC Asansör Kiralama - Google Haritalar Profili"
+                title="Bursa Kiralık Asansör CNC Asansör Kiralama - Google Haritalar Profili"
               >
                 <div className="bg-white/5 p-2 rounded-lg group-hover:bg-primary/20 transition-colors"><MapPin className="h-4 w-4 text-primary" /></div>
                 <div className="flex flex-col">
-                  <span className="text-sm font-medium text-slate-200 group-hover:text-primary transition-colors">Bursa CNC Asansör Kiralama</span>
+                  <span className="text-sm font-medium text-slate-200 group-hover:text-primary transition-colors">Bursa Kiralık Asansör CNC Asansör Kiralama</span>
                   <span className="text-xs text-slate-400 flex items-center gap-1">Google Haritalar&apos;da Görün ↗</span>
                 </div>
               </a>

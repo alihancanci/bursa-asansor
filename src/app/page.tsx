@@ -33,6 +33,11 @@ export default function HomePage() {
         "@type": ["Organization", "LocalBusiness", "MovingCompany"],
         "@id": "https://bursakiralikasansor.com/#organization",
         "name": "Bursa Kiralık Asansör CNC Evden Eve Nakliyat",
+        "alternateName": [
+          "Bursa Kiralık Asansör CNC Asansör Kiralama",
+          "Bursa Kiralık Asansör CNC",
+          "Bursa CNC Asansör Kiralama"
+        ],
         "url": "https://bursakiralikasansor.com",
         "logo": {
           "@type": "ImageObject",
