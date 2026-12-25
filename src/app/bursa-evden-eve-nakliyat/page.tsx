@@ -277,7 +277,7 @@ export default function BursaEvdenEveNakliyatPage() {
           {/* Detailed Editorial Section with Organic Backlink */}
           <section className="bg-white dark:bg-slate-800 rounded-3xl p-8 sm:p-10 border border-slate-200/80 dark:border-slate-700 space-y-6">
             <h2 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white">
-              Bursa Asansörlü Evden Eve Nakliyat ve Taşımacılık Fiyatları (2026)
+              Bursa Asansörlü Evden Eve Nakliyat ve Taşımacılık Fiyatları (2027)
             </h2>
 
             <div className="prose dark:prose-invert max-w-none text-slate-600 dark:text-slate-300 leading-relaxed space-y-4 text-base">

@@ -18,22 +18,22 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: "1",
     slug: "2026-evden-eve-nakliyat-rehberi",
-    title: "2026 Evden Eve Nakliyat Rehberi: Fiyatlar ve Dikkat Edilmesi Gerekenler",
-    excerpt: "Evden eve nakliyat sürecinde maliyetleri nasıl düşürebilirsiniz? 2026 yılı güncel nakliye fiyatları, asansörlü taşıma avantajları ve doğru firma seçimi için kapsamlı rehber.",
+    title: "2027 Evden Eve Nakliyat Rehberi: Fiyatlar ve Dikkat Edilmesi Gerekenler",
+    excerpt: "Evden eve nakliyat sürecinde maliyetleri nasıl düşürebilirsiniz? 2027 yılı güncel nakliye fiyatları, asansörlü taşıma avantajları ve doğru firma seçimi için kapsamlı rehber.",
     date: "24 Mart 2026",
     readTime: "6 dk okuma",
     category: "Nakliyat Rehberi",
     author: "Bursa Kiralık Asansör ve Evden Eve Nakliyat Ekibi",
     image: "/images/hero-bg.png",
-    metaDescription: "2026 evden eve nakliyat fiyatları ne kadar? Taşınırken maliyeti düşürmenin yolları ve asansörlü taşımacılığın avantajları. Detaylı nakliyat rehberi.",
-    keywords: ["evden eve nakliyat", "nakliyat fiyatları 2026", "asansörlü nakliyat", "taşınma rehberi", "bursa evden eve nakliyat", "paketleme", "güvenilir taşıma"],
+    metaDescription: "2027 evden eve nakliyat fiyatları ne kadar? Taşınırken maliyeti düşürmenin yolları ve asansörlü taşımacılığın avantajları. Detaylı nakliyat rehberi.",
+    keywords: ["evden eve nakliyat", "nakliyat fiyatları 2027", "asansörlü nakliyat", "taşınma rehberi", "bursa evden eve nakliyat", "paketleme", "güvenilir taşıma"],
     content: `
-      <h2>2026 Yılında Ev Taşımanın Zorlukları ve Çözümleri</h2>
+      <h2>2027 Yılında Ev Taşımanın Zorlukları ve Çözümleri</h2>
       <p>Yeni bir eve taşınmak hayatımızdaki en stresli süreçlerden biridir. Eşyaların toplanması, paketlenmesi, doğru nakil aracının bulunması ve yerleştirilmesi ciddi bir organizasyon gerektirir. 2026 yılı itibarıyla şehirleşmenin hızlanması ve çok katlı binaların artması, geleneksel merdiven taşıma yöntemlerini yetersiz kılmaktadır. Anahtar teslim marangozlu ve dış cephe asansörlü paketlerimiz için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> merkez sayfamızı, ilçe bazlı planlama için <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> hizmetimizi inceleyebilirsiniz.</p>
       
       <p>Peki taşınırken stresi minimuma indirmek ve eşyalarınızın zarar görmesini engellemek için ne yapmalısınız? Cevap basit: Profesyonel destek almak. Bursa gibi metropollerde özellikle <a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer Kiralık Asansör</a>, <a href="/osmangazi-kiralik-asansor" class="text-primary font-semibold hover:underline">Osmangazi Kiralık Asansör</a> ve <a href="/mudanya-kiralik-asansor" class="text-primary font-semibold hover:underline">Mudanya Kiralık Asansör</a> operasyonlarımızda yüksek katlı konutlaşma ve dar sokaklar nedeniyle <strong>asansörlü taşımacılık</strong> hizmeti bir lüks olmaktan çıkıp vazgeçilmez bir ihtiyaç haline gelmiştir.</p>
 
-      <h3>Evden Eve Nakliyat Fiyatları (2026) Neye Göre Belirlenir?</h3>
+      <h3>Evden Eve Nakliyat Fiyatları (2027) Neye Göre Belirlenir?</h3>
       <p>Taşınma planı yapanların aklındaki ilk soru genellikle "<em>Evden eve nakliyat fiyatları ne kadar?</em>" olur. 2026 yılında maliyetleri etkileyen temel unsurlar (LSI: maliyet analizi, fiyat hesaplama) şunlardır: Bu kapsamda <a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör</a> hizmetlerimizden de faydalanabilirsiniz.</p>
       <ul class="list-disc pl-5 mt-2 mb-4 space-y-2">
         <li><strong>Eşya Hacmi (Oda Sayısı):</strong> 1+1, 2+1 veya 3+1 evlerin eşya yoğunluğu fiyatın ana belirleyicisidir. Taşıma kapasitesine uygun araç seçimi (kamponent, kapalı kasa nakliye aracı) doğrudan maliyete yansır.</li>

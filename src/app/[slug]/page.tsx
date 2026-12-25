@@ -57,7 +57,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   } else if (service.slug === "evden-eve-asansorlu-nakliyat" || service.slug === "evden-eve-nakliyat") {
     title = `${district.name} Evden Eve Nakliyat | Hızlı ve Güvenli Taşıma`;
   } else if (service.slug === "kiralik-asansor-fiyatlari") {
-    title = `${district.name} Kiralık Asansör Fiyatları | En Uygun 2026`;
+    title = `${district.name} Kiralık Asansör Fiyatları | En Uygun 2027`;
   } else if (service.slug === "saatlik-asansor-kiralama") {
     title = `${district.name} Saatlik Asansör Kiralama | En Uygun Fiyat`;
   } else if (service.slug === "parca-esya-tasima" || service.slug === "mobilya-tasima-asansoru" || service.slug === "beyaz-esya-tasima-asansoru") {
@@ -73,7 +73,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       "evden-eve-nakliyat": `${district.name} Evden Eve Nakliyat | Asansörlü Ev Taşıma`,
       "evden-eve-asansorlu-nakliyat": `${district.name} Asansörlü Evden Eve Nakliyat`,
       "saatlik-asansor-kiralama": `${district.name} Saatlik Asansör Kiralama | 30 Dk Kurulum`,
-      "kiralik-asansor-fiyatlari": `${district.name} Kiralık Asansör Fiyatları (2026 Saatlik)`,
+      "kiralik-asansor-fiyatlari": `${district.name} Kiralık Asansör Fiyatları (2027 Saatlik)`,
     };
     const metadata = districtServiceMetadata[service.slug];
     if (metadata) {
@@ -84,7 +84,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (district.slug === "bursa-merkez") {
     const merkezB2BTitles: Record<string, string> = {
       "saatlik-asansor-kiralama": "Bursa Saatlik Asansör Kiralama | 30 Dk Operatörlü Kurulum",
-      "kiralik-asansor-fiyatlari": "Bursa Kiralık Asansör Fiyatları 2026 | Saatlik & Günlük",
+      "kiralik-asansor-fiyatlari": "Bursa Kiralık Asansör Fiyatları 2027 | Saatlik & Günlük",
       "insaat-cephe-asansoru": "Bursa İnşaat Cephe Asansörü Kiralama | 15. Kata Kadar",
       "insaat-malzemesi-tasima-asansoru": "Bursa İnşaat Malzemesi Taşıma Asansörü Kiralama",
       "moloz-indirme-asansoru": "Bursa Moloz İndirme Asansörü Kiralama (Saatlik/Günlük)",
@@ -104,10 +104,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (district.slug === "osmangazi") {
     const osmangaziTitles: Record<string, string> = {
-      "kiralik-asansor": "Osmangazi Kiralık Asansör | 15. Kat & Saatlik Fiyat 2026",
+      "kiralik-asansor": "Osmangazi Kiralık Asansör | 15. Kat & Saatlik Fiyat 2027",
       "evden-eve-nakliyat": "Osmangazi Evden Eve Nakliyat | Asansörlü Ev Taşıma",
       "saatlik-asansor-kiralama": "Osmangazi Saatlik Asansör Kiralama | 30 Dk Kurulum",
-      "kiralik-asansor-fiyatlari": "Osmangazi Kiralık Asansör Fiyatları 2026 | Saatlik & Günlük",
+      "kiralik-asansor-fiyatlari": "Osmangazi Kiralık Asansör Fiyatları 2027 | Saatlik & Günlük",
     };
     if (osmangaziTitles[service.slug]) {
       title = osmangaziTitles[service.slug];
@@ -119,7 +119,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       "kiralik-asansor": "Mudanya Kiralık Asansör | Güzelyalı & Bademli 7/24 Fiyat",
       "evden-eve-nakliyat": "Mudanya Evden Eve Nakliyat & Asansörlü Ev Taşıma",
       "saatlik-asansor-kiralama": "Mudanya Saatlik Asansör Kiralama | 15. Kata Kadar 7/24",
-      "kiralik-asansor-fiyatlari": "Mudanya Kiralık Asansör Fiyatları 2026 | Saatlik & Günlük",
+      "kiralik-asansor-fiyatlari": "Mudanya Kiralık Asansör Fiyatları 2027 | Saatlik & Günlük",
     };
     if (mudanyaTitles[service.slug]) {
       title = mudanyaTitles[service.slug];
@@ -131,7 +131,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       "kiralik-asansor": "Gemlik Kiralık Asansör & Asansör Kiralama (Kumla & Merkez)",
       "evden-eve-nakliyat": "Gemlik Evden Eve Nakliyat & Asansörlü Ev Taşıma",
       "saatlik-asansor-kiralama": "Gemlik Saatlik Asansör Kiralama | 15. Kata Kadar 7/24",
-      "kiralik-asansor-fiyatlari": "Gemlik Kiralık Asansör Fiyatları 2026 | Saatlik & Günlük",
+      "kiralik-asansor-fiyatlari": "Gemlik Kiralık Asansör Fiyatları 2027 | Saatlik & Günlük",
     };
     if (gemlikTitles[service.slug]) {
       title = gemlikTitles[service.slug];
@@ -166,7 +166,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   } else if (district.slug === "bursa-merkez" && service.slug === "saatlik-asansor-kiralama") {
     description = "Bursa saatlik asansör kiralama: tek parça eşya, kendi aracıyla taşınanlar ve nakliyeciler için 15. kata 30 dk operatörlü kurulum: 0505 608 07 00.";
   } else if (district.slug === "bursa-merkez" && service.slug === "kiralik-asansor-fiyatlari") {
-    description = "2026 Bursa kiralık asansör, mobil asansör ve eşya taşıma asansörü kiralama fiyatları. 15. kata operatör dahil saatlik/günlük teklif: 0505 608 07 00.";
+    description = "2027 Bursa kiralık asansör, mobil asansör ve eşya taşıma asansörü kiralama fiyatları. 15. kata operatör dahil saatlik/günlük teklif: 0505 608 07 00.";
   } else if (district.slug === "bursa-merkez" && BURSA_MERKEZ_B2B_SERVICES.includes(service.slug)) {
     const merkezB2BDescriptions: Record<string, string> = {
       "insaat-cephe-asansoru": "Bursa inşaat cephe asansörü kiralama. Şantiye, dış cephe tadilatı, parke, seramik ve alçıpan çıkarımı için 15. kata operatörlü kurulum: 0505 608 07 00.",
@@ -194,7 +194,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const gemlikServiceDescriptions: Record<string, string> = {
       "evden-eve-nakliyat": "Gemlik evden eve nakliyat ve asansörlü ev taşıma. Kumla, Kurşunlu, Umurbey, Hisar ve Eşref Dinçer'de sigortalı nakliye fiyatı: 0505 608 07 00.",
       "saatlik-asansor-kiralama": "Gemlik saatlik asansör kiralama ve operatörlü dış cephe asansörü. Kumla, Hisar, Cumhuriyet ve Kurşunlu'da 15. kata kadar kurulum: 0505 608 07 00.",
-      "kiralik-asansor-fiyatlari": "Gemlik kiralık asansör fiyatları 2026. Gemlik merkez, Kumla ve Kurşunlu'da saatlik/günlük mobil asansör kiralama ücretleri: 0505 608 07 00.",
+      "kiralik-asansor-fiyatlari": "Gemlik kiralık asansör fiyatları 2027. Gemlik merkez, Kumla ve Kurşunlu'da saatlik/günlük mobil asansör kiralama ücretleri: 0505 608 07 00.",
     };
     description = gemlikServiceDescriptions[service.slug] ?? description;
   } else if (priorityDistricts.includes(district.slug) || district.slug === "bursa-merkez") {
@@ -202,7 +202,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       "evden-eve-nakliyat": `${district.name} evden eve nakliyat ve asansörlü ev taşıma. ${topHoods} genelinde 15. kata kadar dış cephe asansörlü nakliye teklifi: 0505 608 07 00.`,
       "evden-eve-asansorlu-nakliyat": `${district.name} asansörlü evden eve nakliyat. ${topHoods} mahallelerinde dış cephe asansörüyle güvenli ev taşıma fiyatı: 0505 608 07 00.`,
       "saatlik-asansor-kiralama": `${district.name} saatlik asansör kiralama ve operatörlü dış cephe asansörü. ${topHoods} genelinde 7/24 kurulum ve fiyat: 0505 608 07 00.`,
-      "kiralik-asansor-fiyatlari": `${district.name} kiralık asansör fiyatları (2026). Saatlik ve günlük mobil asansör kiralama ücretleri için ücretsiz keşif: 0505 608 07 00.`,
+      "kiralik-asansor-fiyatlari": `${district.name} kiralık asansör fiyatları (2027). Saatlik ve günlük mobil asansör kiralama ücretleri için ücretsiz keşif: 0505 608 07 00.`,
     };
     description = districtServiceDescriptions[service.slug] ?? description;
   } else if (service.slug === "evden-eve-asansorlu-nakliyat" || service.slug === "evden-eve-nakliyat") {
