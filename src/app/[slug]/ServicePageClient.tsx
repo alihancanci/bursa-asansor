@@ -133,7 +133,7 @@ export default function ServicePageClient() {
       <p>Güncel ücretlendirme detayları için <a href="/mudanya-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Mudanya kiralık asansör fiyatları</a> sayfamızı, komple ev taşıma hizmeti için <a href="/mudanya-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Mudanya evden eve nakliyat</a> sayfamızı ziyaret edebilirsiniz.</p>`;
   } else if (district.slug === "mudanya" && service.slug === "kiralik-asansor-fiyatlari") {
     htmlContent = `<p><strong>Mudanya kiralık asansör fiyatları</strong>; kurulum yapılacak mahalle (Güzelyalı, Bademli, Halitpaşa, Ömerbey, Burgaz, Trilye vb.), kaçıncı kata çıkılacağı (2. kattan 15. kata kadar), kullanım süresi (saatlik, yarım gün veya tam gün) ve taşınacak malzemenin ağırlığına göre belirlenir. Şeffaf fiyat politikamız gereği <strong>sertifikalı operatör ve kurulum ücrete dahildir</strong>; iş bitiminde sürpriz ek ücret talep edilmez.</p>
-      <h2>2026 Mudanya Asansör Kiralama Fiyatını Etkileyen 4 Kriter</h2>
+      <h2>2027 Mudanya Asansör Kiralama Fiyatını Etkileyen 4 Kriter</h2>
       <ul>
         <li><strong>Kat Yüksekliği (2. Kat – 15. Kat):</strong> 2 ile 7. kat arasındaki standart kurulumlar ile 10–15. kat (45-50 metre) yüksek erişimli teleskopik araç kurulumları farklı makine parkuru gerektirir.</li>
         <li><strong>Çalışma Süresi (Tek Parça / Saatlik / Günlük):</strong> Tek bir koltuk takımı veya beyaz eşya çıkarma işlemi ile tam gün süren inşaat/mobilya sevkiyatı arasında süre bazlı avantajlı tarife uygulanır.</li>
@@ -500,8 +500,8 @@ export default function ServicePageClient() {
       </ul>
       <p>Net fiyat almak için WhatsApp'tan bina cephesi ve kat bilginizi paylaşabilirsiniz. İlgili sayfalar: <a href="/gursu-kiralik-asansor" class="text-primary font-semibold hover:underline">Gürsu kiralık asansör</a> ve <a href="/gursu-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Gürsu evden eve nakliyat</a>.</p>`;
   } else if (district.slug === "bursa-merkez" && service.slug === "kiralik-asansor-fiyatlari") {
-    htmlContent = `<p><strong>2026 Bursa kiralık asansör fiyatları</strong>, <strong>mobil asansör kiralama fiyatları</strong> ve <strong>eşya taşıma asansörü kiralama fiyatları</strong>; kurulum yapılacak kat yüksekliğine (2. kattan 15. kata kadar), çalışma süresine (tek parça, saatlik, yarım gün veya tam gün), hizmet verilen ilçeye (Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu, Gemlik) ve taşınacak yükün niteliğine göre şeffaf şekilde belirlenir. <strong>Sertifikalı operatör, makine kurulumu ve yakıt kiralama ücretine dahildir;</strong> iş bitiminde sürpriz ek maliyet çıkarılmaz.</p>
-      <h2>2026 Bursa Mobil &amp; Eşya Taşıma Asansörü Kiralama Modelleri</h2>
+    htmlContent = `<p><strong>2027 Bursa kiralık asansör fiyatları</strong>, <strong>mobil asansör kiralama fiyatları</strong> ve <strong>eşya taşıma asansörü kiralama fiyatları</strong>; kurulum yapılacak kat yüksekliğine (2. kattan 15. kata kadar), çalışma süresine (tek parça, saatlik, yarım gün veya tam gün), hizmet verilen ilçeye (Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu, Gemlik) ve taşınacak yükün niteliğine göre şeffaf şekilde belirlenir. <strong>Sertifikalı operatör, makine kurulumu ve yakıt kiralama ücretine dahildir;</strong> iş bitiminde sürpriz ek maliyet çıkarılmaz.</p>
+      <h2>2027 Bursa Mobil &amp; Eşya Taşıma Asansörü Kiralama Modelleri</h2>
       <div class="my-6 overflow-x-auto rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-navy-light">
         <table class="w-full text-left text-xs sm:text-sm my-0">
           <thead class="bg-slate-100 dark:bg-navy text-slate-800 dark:text-slate-200 font-bold">
@@ -1081,7 +1081,7 @@ export default function ServicePageClient() {
                     href="/bursa-merkez-kiralik-asansor-fiyatlari"
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold px-5 py-3.5 rounded-xl transition-all border border-white/10 text-sm"
                   >
-                    <span>2026 Kiralık Asansör Fiyatları</span>
+                    <span>2027 Kiralık Asansör Fiyatları</span>
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                 </div>

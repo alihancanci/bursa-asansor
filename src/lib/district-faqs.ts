@@ -24,7 +24,7 @@ export function getDistrictFaqs(
   if (districtSlug === "bursa-merkez" && serviceSlug === "kiralik-asansor-fiyatlari") {
     return [
       {
-        q: "2026 Bursa kiralık asansör ve eşya taşıma asansörü fiyatları neye göre hesaplanır?",
+        q: "2027 Bursa kiralık asansör ve eşya taşıma asansörü fiyatları neye göre hesaplanır?",
         a: "Bursa Kiralık Asansör CNC'de fiyat; kurulum yapılacak kat yüksekliği (2. kattan 15. kata kadar), kullanım süresi (tek parça, saatlik, yarım gün veya tam gün), hizmet verilecek ilçe ve taşınacak yük türüne göre belirlenir. Adres ve kat bilgisini 0505 608 07 00 WhatsApp hattından paylaştığınızda 5 dakikada net fiyat verilir.",
       },
       {
@@ -45,7 +45,7 @@ export function getDistrictFaqs(
   if (districtSlug === "mudanya" && serviceSlug === "evden-eve-nakliyat") {
     return [
       {
-        q: "Mudanya evden eve nakliyat fiyatları 2026 yılında nasıl hesaplanır?",
+        q: "Mudanya evden eve nakliyat fiyatları 2027 yılında nasıl hesaplanır?",
         a: "Bursa Kiralık Asansör CNC olarak taşınacak dairenin veya villanın oda sayısı (1+1, 2+1, 3+1, 4+1), alınacak ve bırakılacak mahalleler (Güzelyalı, Bademli, Halitpaşa, Ömerbey vb.), kat durumu, dış cephe asansörü kurulumu ve marangoz/ambalaj kapsamına göre ücretsiz ekspertiz sonrası net ve sabit fiyat veriyoruz.",
       },
       {
@@ -241,7 +241,7 @@ export function getDistrictFaqs(
     if (serviceSlug === "evden-eve-nakliyat") {
       return [
         {
-          q: "Gemlik evden eve nakliyat fiyatları 2026 yılında nasıl hesaplanır?",
+          q: "Gemlik evden eve nakliyat fiyatları 2027 yılında nasıl hesaplanır?",
           a: "Bursa Kiralık Asansör CNC olarak Gemlik merkez, Kumla, Kurşunlu, Hisar, Umurbey ve Eşref Dinçer mahallelerinde oda sayısı, kat durumu, mesafe ve asansör ihtiyacına göre ücretsiz keşif sonrası sabit fiyat veriyoruz.",
         },
         {

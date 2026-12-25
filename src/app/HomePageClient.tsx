@@ -645,7 +645,7 @@ export default function HomePageClient() {
                         href="/bursa-merkez-kiralik-asansor-fiyatlari"
                         className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-primary hover:bg-orange-600 text-white font-bold text-xs sm:text-sm whitespace-nowrap transition-colors shadow-sm"
                       >
-                        2026 Fiyat Rehberi <ArrowRight className="w-4 h-4" />
+                        2027 Fiyat Rehberi <ArrowRight className="w-4 h-4" />
                       </Link>
                     </div>
                   </div>

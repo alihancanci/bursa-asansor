@@ -12,7 +12,7 @@ import { BLOG_POSTS, BlogPost } from "@/data/blog";
 
 const CORE_COMMERCIAL_LINKS = [
   { href: "/", label: "Bursa Kiralık Asansör" },
-  { href: "/bursa-merkez-kiralik-asansor-fiyatlari", label: "2026 Kiralık Asansör Fiyatları" },
+  { href: "/bursa-merkez-kiralik-asansor-fiyatlari", label: "2027 Kiralık Asansör Fiyatları" },
   { href: "/bursa-evden-eve-nakliyat", label: "Bursa Evden Eve Nakliyat" },
 ];
 
