@@ -5,8 +5,8 @@ import { GOOGLE_REVIEW_LINK } from "@/data";
 import Marquee from "./ui/marquee";
 
 export function Testimonials() {
-  const firstRow = REVIEWS.slice(0, 10);
-  const secondRow = REVIEWS.slice(10, 20);
+  const firstRow = REVIEWS.slice(0, 8);
+  const secondRow = REVIEWS.slice(8, 16);
 
   return (
     <section className="py-20 bg-white dark:bg-background overflow-hidden content-visibility-auto relative border-y border-slate-200 dark:border-white/5">

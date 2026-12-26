@@ -157,7 +157,41 @@ export default function ServicePageClient() {
         <li><strong>Marangozlu Demontaj/Montaj &amp; Patpat Ambalaj:</strong> Gardırop, yatak odası, yemek masası ve beyaz eşyalarınız uzman marangozumuz tarafından sökülür, çift katmanlı balonlu naylonla paketlenir ve yeni evinizde kurulur.</li>
         <li><strong>15. Kata Kadar Dış Cephe Asansörlü Yükleme:</strong> Eşyalarınız bina merdivenlerine veya dar site koridorlarına hiç girmeden doğrudan balkondan kapalı kasa kamyonumuza indirilir ve yeni adresinizde balkondan dairenize çıkarılır.</li>
       </ul>
-      <p>Sadece operatörlü dış cephe asansörü kiralamak istiyorsanız <a href="/gemlik-kiralik-asansor" class="text-primary font-semibold hover:underline">Gemlik kiralık asansör</a> ve <a href="/gemlik-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gemlik kiralık asansör fiyatları</a> sayfalarımıza göz atabilirsiniz.</p>`;
+      <p>Sadece operatörlü dış cephe asansörü kiralamak istiyorsanız <a href="/gemlik-kiralik-asansor" class="text-primary font-semibold hover:underline">Gemlik kiralık asansör</a> ve <a href="/gemlik-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gemlik kiralık asansör fiyatları</a> sayfalarımıza göz atabilirsiniz.</p>
+      <h2>Gemlik, Kumla ve Kurşunlu Ev Taşıma Planlama Tablosu</h2>
+      <div class="my-6 overflow-x-auto rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-navy-light">
+        <table class="w-full text-left text-xs sm:text-sm my-0">
+          <thead class="bg-slate-100 dark:bg-navy text-slate-800 dark:text-slate-200 font-bold">
+            <tr>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Konut &amp; Bölge (Gemlik)</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Ekip &amp; Marangoz</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Asansör &amp; Araç</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Ortalama Süre</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 dark:divide-white/10">
+            <tr>
+              <td class="p-3 font-semibold">1+1 / 2+1 Yazlık &amp; Daire (Kumla, Kurşunlu)</td>
+              <td class="p-3">3–4 Kişilik Ekip + Marangoz</td>
+              <td class="p-3">Mobil Asansör + Orta Boy Kapalı Kasa</td>
+              <td class="p-3">3 – 4 Saat</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold">3+1 Site &amp; Merkez Daire (Hisar, Eşref Dinçer)</td>
+              <td class="p-3">4–5 Kişilik Ekip + Marangoz</td>
+              <td class="p-3">15. Kat Teleskopik Asansör + Büyük Kamyon</td>
+              <td class="p-3">4 – 6 Saat</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold">4+1 &amp; Müstakil Konut (Umurbey, Cihatlı)</td>
+              <td class="p-3">5–6 Kişilik VIP Ekip + Çift Marangoz</td>
+              <td class="p-3">45–50m Mobil Asansör + XL Çelik Kasa</td>
+              <td class="p-3">5 – 7 Saat</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Yazlık az eşya gönderimleri için <a href="/bursa-merkez-parca-esya-tasima" class="text-primary font-semibold hover:underline">Bursa parça eşya taşıma</a>, Türkiye geneli 81 il taşınmaları için <a href="/bursa-sehirler-arasi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa şehirler arası evden eve nakliyat</a> ve il geneli detaylar için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfalarımızı inceleyebilirsiniz.</p>`;
   } else if (district.slug === "nilufer" && service.slug === "kiralik-asansor") {
     htmlContent = `<p><strong>Nilüfer kiralık asansör</strong> ve <strong>Nilüfer asansör kiralama</strong> hizmetimizde; Özlüce, Balat, 23 Nisan, Ataevler, Beşevler, Görükle, İhsaniye, Ertuğrul, Altınşehir, Yüzüncüyıl ve Kayapa mahallelerindeki modern sitelerde <strong>15. kata (45-50 metre) kadar</strong> sertifikalı operatörlü dış cephe mobil asansörü kuruyoruz. Nilüfer'deki site yönetimlerinin bina içi yolcu asansörü yasaklarına takılmadan ev eşyası, mobilya, beyaz eşya, cam balkon ve tadilat malzemelerinizi doğrudan balkondan taşıyoruz.</p>
       <h2>Nilüfer Yüksek Katlı Sitelerde Dış Cephe Asansör Kurulumu</h2>
@@ -489,7 +523,41 @@ export default function ServicePageClient() {
         <li><strong>Yeni Binalarda Sıfır Hasar Prensibi:</strong> Yeni teslim alınan apartmanlarda duvar ve bina asansörü hasarı riskini dış cephe mobil asansörümüzle tamamen ortadan kaldırıyoruz.</li>
         <li><strong>Marangozlu Montaj ve Sabit Fiyat:</strong> Gardırop, yatak odası ve yemek masalarınız uzman marangozumuzca sökülüp kurulur; keşifte belirlenen tutar dışında ekstra ücret talep edilmez.</li>
       </ul>
-      <p>Yalnızca asansör kiralamak için <a href="/gursu-kiralik-asansor" class="text-primary font-semibold hover:underline">Gürsu kiralık asansör</a>, fiyat kriterleri için <a href="/gursu-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gürsu kiralık asansör fiyatları</a> ve il geneli hizmetimiz için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfamızı ziyaret edebilirsiniz.</p>`;
+      <p>Yalnızca asansör kiralamak için <a href="/gursu-kiralik-asansor" class="text-primary font-semibold hover:underline">Gürsu kiralık asansör</a>, fiyat kriterleri için <a href="/gursu-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gürsu kiralık asansör fiyatları</a> ve il geneli hizmetimiz için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfamızı ziyaret edebilirsiniz.</p>
+      <h2>Gürsu Ev Taşıma ve Asansörlü Nakliyat Planlama Tablosu</h2>
+      <div class="my-6 overflow-x-auto rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-navy-light">
+        <table class="w-full text-left text-xs sm:text-sm my-0">
+          <thead class="bg-slate-100 dark:bg-navy text-slate-800 dark:text-slate-200 font-bold">
+            <tr>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Konut &amp; Bölge (Gürsu)</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Ekip &amp; Marangoz</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Asansör &amp; Araç</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Ortalama Süre</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 dark:divide-white/10">
+            <tr>
+              <td class="p-3 font-semibold">1+1 / 2+1 Daire (Zafer, İstiklal Mah.)</td>
+              <td class="p-3">3–4 Kişilik Ekip + Marangoz</td>
+              <td class="p-3">Mobil Asansör + Orta Boy Kapalı Kasa</td>
+              <td class="p-3">3 – 4 Saat</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold">3+1 Yeni Site Dairesi (Kurtuluş, Yenidoğan)</td>
+              <td class="p-3">4–5 Kişilik Ekip + Marangoz</td>
+              <td class="p-3">15. Kat Teleskopik Asansör + Büyük Kamyon</td>
+              <td class="p-3">4 – 6 Saat</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold">TOKİ &amp; Geniş Konutlar (Gürsu TOKİ, Adaköy)</td>
+              <td class="p-3">5–6 Kişilik Ekip + Çift Marangoz</td>
+              <td class="p-3">45–50m Mobil Asansör + XL Çelik Kasa</td>
+              <td class="p-3">5 – 7 Saat</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Düğün öncesi yeni daire kurulumları için <a href="/bursa-merkez-ceyiz-tasima" class="text-primary font-semibold hover:underline">Bursa çeyiz taşıma</a>, Türkiye geneli 81 il taşınmaları için <a href="/bursa-sehirler-arasi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa şehirler arası evden eve nakliyat</a> ve az eşya için <a href="/bursa-merkez-parca-esya-tasima" class="text-primary font-semibold hover:underline">Bursa parça eşya taşıma</a> sayfalarımıza göz atabilirsiniz.</p>`;
   } else if (district.slug === "gursu" && (service.slug === "saatlik-asansor-kiralama" || service.slug === "kiralik-asansor-fiyatlari")) {
     htmlContent = `<p><strong>Gürsu saatlik asansör kiralama</strong> ve <strong>Gürsu kiralık asansör fiyatları</strong>; Kurtuluş, Yenidoğan, Zafer ve İstiklal mahallelerinde kurulacak kat yüksekliği (2–15. kat), çalışma süresi ve taşınacak eşya/malzeme hacmine göre şeffaf olarak belirlenir. <strong>Operatör ve kurulum kiralama bedeline dahildir.</strong></p>
       <h2>Gürsu'da Saatlik Kiralama ile Hangi İşler Yapılır?</h2>

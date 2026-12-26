@@ -419,7 +419,7 @@ export default function HomePageClient() {
 
               <Link
                 href="/bursa-sehirler-arasi-evden-eve-nakliyat"
-                className="p-5 rounded-2xl bg-slate-50 dark:bg-navy border border-slate-200 dark:border-white/10 hover:border-primary transition-all group"
+                className="sm:col-span-2 lg:col-span-1 p-5 rounded-2xl bg-slate-50 dark:bg-navy border border-slate-200 dark:border-white/10 hover:border-primary transition-all group"
               >
                 <div className="font-bold text-secondary dark:text-white group-hover:text-primary mb-1.5 flex items-center justify-between">
                   <span>Bursa Şehirler Arası Nakliyat (81 İl)</span>

@@ -14,11 +14,11 @@ export function Footer() {
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
-        {/* Top Section */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-14">
+        {/* Top Section: Mobile 1-col, Tablet 1 full + 2x2 symmetric, Desktop 12-col single row (4+2+2+2+2) */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-6 mb-14">
 
           {/* İletişim */}
-          <div className="lg:col-span-1">
+          <div className="sm:col-span-2 lg:col-span-4">
             <Link href="/" className="flex items-center gap-3 mb-6" aria-label="Ana Sayfa">
               <div className="bg-linear-to-br from-primary to-orange-600 p-2.5 rounded-2xl shadow-lg shadow-primary/20">
                 <ArrowUpToLine className="h-7 w-7 text-white stroke-[2.5]" />
@@ -96,7 +96,7 @@ export function Footer() {
           </div>
 
           {/* Column 0: Kurumsal */}
-          <div className="lg:col-span-1">
+          <div className="lg:col-span-2">
             <div className="flex items-center gap-2 mb-5">
               <CheckCircle2 className="h-4 w-4 text-primary shrink-0" />
               <h3 className="text-sm font-bold text-white uppercase tracking-wider font-display">Kurumsal</h3>
@@ -130,7 +130,7 @@ export function Footer() {
           </div>
 
           {/* Column 1: Popüler Bölgeler (VIP SEO) */}
-          <div className="lg:col-span-1">
+          <div className="lg:col-span-2">
             <div className="flex items-center gap-2 mb-5">
               <MapPin className="h-4 w-4 text-primary shrink-0" />
               <h3 className="text-sm font-bold text-white uppercase tracking-wider font-display">Popüler Bölgeler</h3>
@@ -218,7 +218,7 @@ export function Footer() {
           </div>
 
           {/* Column 2: Kiralık Asansör Hizmetleri (Yalnızca %100 İndeksli Kanonik Sayfalar) */}
-          <div className="lg:col-span-1">
+          <div className="lg:col-span-2">
             <div className="flex items-center gap-2 mb-5">
               <ArrowUpToLine className="h-4 w-4 text-primary shrink-0" />
               <h3 className="text-sm font-bold text-white uppercase tracking-wider font-display">{t('footer.elevator_services', 'Kiralık Asansör')}</h3>
@@ -250,7 +250,7 @@ export function Footer() {
           </div>
 
           {/* Column 3: Nakliyat Hizmetleri (Yalnızca %100 İndeksli Kanonik Sayfalar) */}
-          <div className="lg:col-span-1">
+          <div className="lg:col-span-2">
             <div className="flex items-center gap-2 mb-5">
               <Truck className="h-4 w-4 text-primary shrink-0" />
               <h3 className="text-sm font-bold text-white uppercase tracking-wider font-display">{t('footer.moving_services', 'Nakliyat Hizmetleri')}</h3>
