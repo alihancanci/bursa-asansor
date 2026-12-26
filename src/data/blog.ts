@@ -185,7 +185,8 @@ export const BLOG_POSTS: BlogPost[] = [
         <p class="mb-3 font-medium"><strong>Kısa Yanıt:</strong> Kiralık eşya taşıma asansörü (mobil dış cephe asansörü) <strong>2. kattan 15. kata kadar (yaklaşık 45–50 metre yüksekliğe)</strong> güvenle çıkar. Tek seferde 300–400 kg yük kapasitesiyle <a href="/" class="text-primary font-bold underline">Bursa kiralık asansör</a>, <a href="/nilufer-kiralik-asansor" class="text-primary font-bold underline">Nilüfer</a>, <a href="/osmangazi-kiralik-asansor" class="text-primary font-bold underline">Osmangazi</a>, <a href="/yildirim-kiralik-asansor" class="text-primary font-bold underline">Yıldırım</a>, <a href="/mudanya-kiralik-asansor" class="text-primary font-bold underline">Mudanya</a> ve <a href="/gursu-kiralik-asansor" class="text-primary font-bold underline">Gürsu</a> başta olmak üzere tüm Bursa genelinde 7/24 operatörlü kurulum yapıyoruz.</p>
         <div class="flex flex-wrap gap-3 pt-1">
           <a href="/" class="inline-block bg-primary text-white text-sm font-bold px-4 py-2 rounded-lg hover:bg-orange-600 transition-colors">Bursa Kiralık Asansör Fiyat Al</a>
-          <a href="/bursa-evden-eve-nakliyat" class="inline-block bg-slate-900 text-white text-sm font-bold px-4 py-2 rounded-lg hover:bg-slate-800 transition-colors">Bursa Asansörlü Evden Eve Nakliyat</a>
+          <a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="inline-block bg-white dark:bg-slate-800 text-slate-900 dark:text-white border border-slate-300 dark:border-slate-600 text-sm font-bold px-4 py-2 rounded-lg hover:border-primary transition-colors">2027 Kiralık Asansör Fiyatları</a>
+          <a href="/bursa-evden-eve-nakliyat" class="inline-block bg-slate-900 text-white text-sm font-bold px-4 py-2 rounded-lg hover:bg-slate-800 transition-colors">Bursa Evden Eve Nakliyat</a>
         </div>
       </div>
 

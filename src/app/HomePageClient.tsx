@@ -374,7 +374,7 @@ export default function HomePageClient() {
                   <ArrowRight className="w-4 h-4 text-primary shrink-0" />
                 </div>
                 <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                  Plaza, klinik, banka, muhasebe bürosu ve kurumsal şirketler için faturalı, sigortalı ve dış cephe asansörlü hızlı ofis nakliyesi.
+                  Plaza, klinik, banka, muhasebe bürosu ve kurumsal şirketler için faturalı, marangozlu ve dış cephe asansörlü hızlı ofis nakliyesi.
                 </p>
               </Link>
 

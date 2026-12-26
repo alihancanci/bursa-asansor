@@ -11,6 +11,9 @@ interface ReferenceItem {
   image: string;
   titleKey: string;
   descKey: string;
+  badge: string;
+  duration: string;
+  href: string;
   category: "installation" | "night" | "sensitive" | "corporate";
 }
 
@@ -20,6 +23,9 @@ const REFERENCES: ReferenceItem[] = [
     image: "/images/references/bursa-mobil-asansor-kiralama-referans-1.jpg",
     titleKey: "references.items.ref1_title",
     descKey: "references.items.ref1_desc",
+    badge: "Nilüfer · 13. Kat Site Kurulumu",
+    duration: "35 dk kurulum",
+    href: "/nilufer-kiralik-asansor",
     category: "installation"
   },
   {
@@ -27,6 +33,9 @@ const REFERENCES: ReferenceItem[] = [
     image: "/images/references/gece-asansorlu-tasimacilik-bursa-referans-2.jpg",
     titleKey: "references.items.ref2_title",
     descKey: "references.items.ref2_desc",
+    badge: "Osmangazi · 8. Kat Gece & Dar Cadde",
+    duration: "25 dk kurulum",
+    href: "/osmangazi-kiralik-asansor",
     category: "night"
   },
   {
@@ -34,6 +43,9 @@ const REFERENCES: ReferenceItem[] = [
     image: "/images/references/yuksek-kat-esya-tasima-asansoru-referans-3.jpg",
     titleKey: "references.items.ref3_title",
     descKey: "references.items.ref3_desc",
+    badge: "Yıldırım · 12. Kat Yüksek Cephe",
+    duration: "30 dk kurulum",
+    href: "/yildirim-kiralik-asansor",
     category: "sensitive"
   },
   {
@@ -41,6 +53,9 @@ const REFERENCES: ReferenceItem[] = [
     image: "/images/references/bursa-asansorlu-nakliyat-uygulamalari-referans-4.jpg",
     titleKey: "references.items.ref4_title",
     descKey: "references.items.ref4_desc",
+    badge: "Mudanya · 9. Kat Sahil & Eğimli Zemin",
+    duration: "30 dk kurulum",
+    href: "/mudanya-kiralik-asansor",
     category: "corporate"
   }
 ];
@@ -100,44 +115,65 @@ export function ReferencesGallery() {
       <div className="relative flex flex-col items-center justify-center overflow-hidden">
         <Marquee pauseOnHover className="[--duration:40s]">
           {REFERENCES.map((item) => (
-            <div
+            <Link
               key={item.id}
-              className="relative w-72 md:w-96 aspect-[3/4] overflow-hidden rounded-3xl border border-border dark:border-white/10 bg-slate-100 dark:bg-navy shadow-lg hover:shadow-2xl transition-all duration-500 group"
+              href={item.href}
+              className="relative block w-72 md:w-96 aspect-[3/4] overflow-hidden rounded-3xl border border-border dark:border-white/10 bg-slate-100 dark:bg-navy shadow-lg hover:shadow-2xl transition-all duration-500 group"
             >
               <Image
                 src={item.image}
-                alt={t(item.titleKey)}
+                alt={`${item.badge} - ${t(item.titleKey)}`}
                 fill
-                className="object-cover transition-transform duration-500 group-hover:scale-110"
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-secondary/90 via-secondary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
-                <h3 className="text-white font-bold text-lg mb-2 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+              <div className="absolute top-4 left-4 right-4 flex items-center justify-between gap-2 z-10">
+                <span className="px-3 py-1 rounded-full bg-slate-950/80 text-white text-xs font-bold backdrop-blur-sm border border-white/15">
+                  {item.badge}
+                </span>
+                <span className="px-2.5 py-1 rounded-full bg-primary text-white text-[11px] font-bold shadow-sm shrink-0">
+                  {item.duration}
+                </span>
+              </div>
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/95 via-slate-950/40 to-transparent flex flex-col justify-end p-6">
+                <h3 className="text-white font-bold text-lg mb-1.5 group-hover:text-primary transition-colors">
                   {t(item.titleKey)}
                 </h3>
-                <p className="text-slate-200 text-sm transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">
+                <p className="text-slate-200 text-xs sm:text-sm leading-relaxed line-clamp-3">
                   {t(item.descKey)}
                 </p>
               </div>
-            </div>
+            </Link>
           ))}
         </Marquee>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12">
-        <motion.div 
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          className="text-center"
-        >
-          <div className="inline-block p-1 rounded-2xl bg-slate-50 dark:bg-navy-light border border-dashed border-border dark:border-white/10">
-            <div className="px-6 py-4 flex items-center gap-3 text-slate-700 dark:text-slate-300">
-              <div className="w-10 h-10 rounded-full border-2 border-dashed border-slate-300 dark:border-slate-600 flex items-center justify-center font-bold text-xl text-primary font-display">+</div>
-              <span className="text-sm font-medium">{t('references.more_coming', 'Yeni referanslarımız yakında eklenecektir...')}</span>
+        <div className="rounded-3xl bg-slate-50 dark:bg-navy-light border border-slate-200 dark:border-white/10 p-6 sm:p-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
+            <div className="flex gap-3.5">
+              <span className="shrink-0 w-8 h-8 rounded-full bg-primary text-white font-bold text-sm flex items-center justify-center">1</span>
+              <div>
+                <h3 className="font-bold text-secondary dark:text-white text-sm sm:text-base mb-1">Cephe Fotoğrafı &amp; Kat Gönderin</h3>
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Mahalle, kurulacak kat ve binanın ön cephe fotoğrafını WhatsApp hattımıza iletin.</p>
+              </div>
+            </div>
+            <div className="flex gap-3.5">
+              <span className="shrink-0 w-8 h-8 rounded-full bg-primary text-white font-bold text-sm flex items-center justify-center">2</span>
+              <div>
+                <h3 className="font-bold text-secondary dark:text-white text-sm sm:text-base mb-1">5 Dakikada Uygunluk &amp; Net Fiyat</h3>
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Operatörümüz tel, ağaç ve yanaşma açısını kontrol edip operatör dahil net ücreti paylaşsın.</p>
+              </div>
+            </div>
+            <div className="flex gap-3.5">
+              <span className="shrink-0 w-8 h-8 rounded-full bg-primary text-white font-bold text-sm flex items-center justify-center">3</span>
+              <div>
+                <h3 className="font-bold text-secondary dark:text-white text-sm sm:text-base mb-1">25–35 Dakikada Sahada Kurulum</h3>
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Randevu saatinde aracımız kapınızda teraziye alınır; 15. kata kadar güvenli transfer başlar.</p>
+              </div>
             </div>
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

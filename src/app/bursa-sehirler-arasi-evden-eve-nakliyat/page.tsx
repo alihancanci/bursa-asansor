@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     absolute: 'Bursa Şehirler Arası Evden Eve Nakliyat | 81 İle Asansörlü',
   },
   description:
-    'Bursa şehirler arası evden eve nakliyat: İstanbul, Ankara, İzmir ve 81 ile 15. kat asansörlü, marangozlu ve sigortalı taşıma teklifi: 0505 608 07 00.',
+    'Bursa şehirler arası evden eve nakliyat: İstanbul, Ankara, İzmir ve 81 ile 15. kat asansörlü, marangozlu ve ambalajlı taşıma: 0505 608 07 00.',
   keywords: [
     'bursa şehirler arası evden eve nakliyat',
     'bursa şehirler arası nakliyat',
@@ -151,7 +151,7 @@ const corridorRows = [
     region: 'Karadeniz, Doğu & Güneydoğu (81 İl)',
     cities: 'Samsun, Trabzon, Ordu, Gaziantep, Şanlıurfa, Diyarbakır, Malatya, Erzurum, Van ve tüm Türkiye',
     delivery: 'Mesafeye Göre 24 – 48 Saat',
-    scope: 'Tayin/Atama Özel Paketi + Uzun Yol Sigortalı Transfer',
+    scope: 'Tayin/Atama Özel Paketi + Uzun Yol Sabitlemeli Transfer',
   },
 ];
 
@@ -202,7 +202,7 @@ export default function BursaSehirlerArasiNakliyatPage() {
             </h1>
 
             <p className="text-slate-300 text-base sm:text-lg md:text-xl leading-relaxed mb-8 max-w-3xl mx-auto">
-              Bursa&apos;dan Türkiye&apos;nin 81 iline veya farklı şehirlerden Bursa&apos;ya taşınırken; 15. kata ulaşan özmal dış cephe asansörümüz, uzun yol sarsıntısına dayanıklı çift katmanlı ambalaj sistemimiz ve marangozlu ekibimizle sözleşmeli, sabit fiyatlı taşımacılık sunuyoruz.
+              Bursa&apos;dan Türkiye&apos;nin 81 iline veya farklı şehirlerden Bursa&apos;ya taşınırken; 15. kata ulaşan özmal dış cephe asansörümüz, uzun yol sarsıntısına dayanıklı çift katmanlı ambalaj sistemimiz ve marangozlu ekibimizle önceden konuşulan net ve sabit fiyatlı taşımacılık sunuyoruz.
             </p>
 
             <div className="max-w-xl mx-auto">
@@ -411,7 +411,7 @@ export default function BursaSehirlerArasiNakliyatPage() {
               {[
                 {
                   q: 'Bursa şehirler arası evden eve nakliyat fiyatları neye göre hesaplanır?',
-                  a: 'Ücretlendirme; Bursa ile varış şehri arasındaki kilometre mesafesi (yakıt ve otoyol/köprü giderleri), eşyanın kapladığı hacim (1+1, 2+1, 3+1 veya villa), her iki adresteki kat yüksekliği ve dış cephe asansörü ihtiyacına göre belirlenir. Teklifimiz sözleşmeli ve sabittir.',
+                  a: 'Ücretlendirme; Bursa ile varış şehri arasındaki kilometre mesafesi (yakıt ve otoyol/köprü giderleri), eşyanın kapladığı hacim (1+1, 2+1, 3+1 veya villa), her iki adresteki kat yüksekliği ve dış cephe asansörü ihtiyacına göre belirlenir. Taşıma öncesi verdiğimiz fiyat nettir, sonradan sürpriz ek ücret çıkarılmaz.',
                 },
                 {
                   q: 'Gidilen şehirde de dış cephe eşya taşıma asansörü kuruluyor mu?',

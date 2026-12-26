@@ -19,7 +19,7 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Bursa Evden Eve Nakliyat & Asansörlü Nakliyat Fiyatları',
+    absolute: 'Bursa Evden Eve Nakliyat | Asansörlü & Marangozlu Ev Taşıma',
   },
   description: 'Bursa evden eve nakliyat ve asansörlü ev taşıma: 15. kata özmal mobil asansör, marangoz ve ambalaj dahil. WhatsApp ile 5 dk net fiyat: 0505 608 07 00.',
   keywords: [
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
     canonical: getCanonicalUrl('/bursa-evden-eve-nakliyat'),
   },
   openGraph: {
-    title: 'Bursa Evden Eve Nakliyat & Asansörlü Nakliyat Fiyatları',
-    description: 'Bursa genelinde 15. kata kadar dış cephe asansörlü, marangozlu ve sigortalı evden eve nakliyat. Ücretsiz keşif ve sabit fiyat: 0505 608 07 00.',
+    title: 'Bursa Evden Eve Nakliyat | Asansörlü & Marangozlu Ev Taşıma',
+    description: 'Bursa genelinde 15. kata kadar dış cephe asansörlü, marangozlu ve patpat ambalajlı evden eve nakliyat. Ücretsiz keşif ve net fiyat: 0505 608 07 00.',
     url: getCanonicalUrl('/bursa-evden-eve-nakliyat'),
     type: 'website',
   },
@@ -199,7 +199,7 @@ export default function BursaEvdenEveNakliyatPage() {
             </h1>
 
             <p className="text-slate-300 text-base sm:text-lg md:text-xl leading-relaxed mb-8 max-w-3xl mx-auto font-normal">
-              Bursa asansörlü nakliyat ve evden eve taşıma işlerimizde; 15. kata (45-50m) ulaşan kendi mobil asansör filomuz, marangozlu ekibimiz ve kapalı çelik kasa araçlarımızla eşyalarınızı güvenle yeni evinize taşıyoruz.
+              <strong className="text-white font-semibold">Bursa evden eve nakliyat</strong> ve <strong className="text-white font-semibold">Bursa ev taşıma</strong> işlerimizde; Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve Gemlik genelinde 15. kata (45–50m) ulaşan kendi dış cephe asansör filomuz, usta marangozumuz, çift kat patpat ambalajımız ve kapalı çelik kasa araçlarımızla eşyalarınızı aynı gün güvenle yeni evinize taşıyoruz.
             </p>
 
             <div className="max-w-xl mx-auto">
@@ -234,7 +234,7 @@ export default function BursaEvdenEveNakliyatPage() {
                 },
                 {
                   icon: ShieldCheck,
-                  title: 'Hasarsızlık Garantisi & VIP Güvence',
+                  title: 'Çift Kat Patpat Ambalaj & Dış Cephe Koruma',
                   desc: 'Tüm eşyalarınız çok katmanlı havalı balonlu naylonlarla sarılır. Merdiven darlığından etkilenmeden doğrudan balkondan veya pencereden araca aktarılır.'
                 },
                 {
@@ -282,7 +282,7 @@ export default function BursaEvdenEveNakliyatPage() {
 
             <div className="prose dark:prose-invert max-w-none text-slate-600 dark:text-slate-300 leading-relaxed space-y-4 text-base">
               <p>
-                <strong>Bursa asansörlü nakliyat</strong> ve <strong>Bursa evden eve nakliyat</strong> süreçlerinde Nilüfer&apos;in yüksek katlı siteleri, Mudanya ve Güzelyalı&apos;nın sahil apartmanları ile Osmangazi ve Yıldırım&apos;ın dar sokakları profesyonel dış cephe ekipmanı gerektirir. Klasik merdiven taşıma yöntemleri hem apartman duvarlarında hasara hem de eşyaların sürtünerek çizilmesine yol açarken, <strong>Bursa evden eve asansör</strong> sistemimiz eşyalarınızı doğrudan balkondan kapalı çelik kasa nakliye kamyonumuza indirir.
+                <strong>Bursa evden eve nakliyat</strong> ve <strong>Bursa evden eve taşımacılık</strong> süreçlerinde Nilüfer&apos;in yüksek katlı siteleri, Mudanya ve Güzelyalı&apos;nın sahil apartmanları ile Osmangazi ve Yıldırım&apos;ın dar sokakları dış cephe mobil asansörü gerektirir. Merdivenden sırtta taşıma hem apartman duvarlarında hasara hem de eşyaların sürtünerek çizilmesine yol açarken, <strong>Bursa evden eve asansör</strong> sistemimiz eşyalarınızı doğrudan balkondan kapalı çelik kasa nakliye kamyonumuza indirir.
               </p>
               <p>
                 <strong>Asansörlü taşımacılık fiyatları Bursa</strong> genelinde; taşınacak evin oda sayısına (1+1, 2+1, 3+1, 4+1 veya villa), iki adres arasındaki ilçe/mahalle mesafesine, kaçıncı kata (2. kattan 15. kata kadar) asansör kurulacağına ve marangozlu ambalaj kapsamına göre belirlenir. Yalnızca dış cephe asansörü kiralamak isteyen müşterilerimiz için <Link href="/" className="text-primary font-bold hover:underline">Bursa kiralık asansör</Link> ve <Link href="/bursa-merkez-kiralik-asansor-fiyatlari" className="text-primary font-bold hover:underline">Bursa kiralık asansör fiyatları</Link> saatlik/günlük seçeneklerimiz; komple anahtar teslim ev taşıma arayan müşterilerimiz için ise <strong>Bursa Kiralık Asansör CNC</strong> uzman ekibimizle tam paket nakliyat çözümlerimiz mevcuttur.
@@ -510,7 +510,7 @@ export default function BursaEvdenEveNakliyatPage() {
                 Özel Kapsamlı Taşımacılık Çözümlerimiz
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">
-                <strong>Bursa şehir içi nakliye</strong>, sözleşmeli ve marangozlu standart daire taşımalarımızın yanı sıra farklı konut tipleri ve Türkiye geneli seferler için özel ekiplerimizle hizmet veriyoruz:
+                <strong>Bursa şehir içi nakliye</strong>, özenli ambalajlı ve marangozlu standart daire taşımalarımızın yanı sıra farklı konut tipleri ve Türkiye geneli seferler için özel ekiplerimizle hizmet veriyoruz:
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm font-semibold">
                 <Link

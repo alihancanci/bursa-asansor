@@ -67,7 +67,7 @@ export default function ServicePageClient() {
     .replace(/{neighborhoods}/g, selectedNeighborhoods.join(", "));
 
   if (district.slug === "mudanya" && service.slug === "evden-eve-nakliyat") {
-    htmlContent = `<p><strong>Mudanya evden eve nakliyat</strong> ve <strong>Mudanya asansörlü ev taşıma</strong> operasyonlarımızda; Güzelyalı (Yalı, Eğitim, Siteler, Burgaz), Bademli, Çağrışan, Halitpaşa, Ömerbey, Yeni Mahalle ve Trilye hattındaki apartman, yazlık ve villalar için sigortalı, marangozlu ve dış cephe asansörlü anahtar teslim taşımacılık sunuyoruz. Mudanya sahil şeridinin rüzgar (poyraz) dinamiklerini, eğimli sokaklarını ve site yönetim kurallarını bilen yerel saha ekibimizle eşyalarınızı bina merdivenlerine hiç sokmadan doğrudan balkondan kapalı çelik kasalı araçlarımıza aktarıyoruz.</p>
+    htmlContent = `<p><strong>Mudanya evden eve nakliyat</strong> ve <strong>Mudanya asansörlü ev taşıma</strong> operasyonlarımızda; Güzelyalı (Yalı, Eğitim, Siteler, Burgaz), Bademli, Çağrışan, Halitpaşa, Ömerbey, Yeni Mahalle ve Trilye hattındaki apartman, yazlık ve villalar için çift kat patpat ambalajlı, marangozlu ve dış cephe asansörlü anahtar teslim taşımacılık sunuyoruz. Mudanya sahil şeridinin rüzgar (poyraz) dinamiklerini, eğimli sokaklarını ve site yönetim kurallarını bilen yerel saha ekibimizle eşyalarınızı bina merdivenlerine hiç sokmadan doğrudan balkondan kapalı çelik kasalı araçlarımıza aktarıyoruz.</p>
       <h2>Mudanya Evden Eve Nakliyat Süreci Nasıl İşler?</h2>
       <ul>
         <li><strong>Ücretsiz Ekspertiz ve Cephe Analizi:</strong> Alınacak ve bırakılacak mahalle/adres, kat sayısı, bina cephesi, bahçe/istinat duvarı mesafesi ve eşya hacmi (1+1 yazlıktan 4+1 Bademli villasına kadar) önceden incelenir.</li>
@@ -150,7 +150,7 @@ export default function ServicePageClient() {
       </ul>
       <p>Komple anahtar teslim taşınma için <a href="/gemlik-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Gemlik evden eve nakliyat</a> sayfamızı, saatlik kurulumlar için <a href="/gemlik-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Gemlik saatlik asansör kiralama</a> ve <a href="/gemlik-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gemlik kiralık asansör fiyatları</a> sayfalarımızı inceleyebilirsiniz.</p>`;
   } else if (district.slug === "gemlik" && service.slug === "evden-eve-nakliyat") {
-    htmlContent = `<p><strong>Gemlik evden eve nakliyat</strong> ve <strong>Gemlik asansörlü ev taşıma</strong> operasyonlarımızda; Hisar, Eşref Dinçer, Cumhuriyet, Balıkpazarı, Umurbey, <strong>Kumla</strong> ve <strong>Kurşunlu</strong> mahallelerindeki apartman, site ve yazlık konutlar için sigortalı, uzman marangozlu ve 15. kata kadar dış cephe asansörlü komple nakliyat sunuyoruz.</p>
+    htmlContent = `<p><strong>Gemlik evden eve nakliyat</strong> ve <strong>Gemlik asansörlü ev taşıma</strong> operasyonlarımızda; Hisar, Eşref Dinçer, Cumhuriyet, Balıkpazarı, Umurbey, <strong>Kumla</strong> ve <strong>Kurşunlu</strong> mahallelerindeki apartman, site ve yazlık konutlar için çift kat ambalajlı, uzman marangozlu ve 15. kata kadar dış cephe asansörlü komple nakliyat sunuyoruz.</p>
       <h2>Gemlik Ev Taşıma Sürecimizde Neler Dahil?</h2>
       <ul>
         <li><strong>Bursa Merkez – Gemlik – Kumla Koordineli Filo:</strong> Gemlik içi taşınmaların yanı sıra Gemlik – Nilüfer – Osmangazi – Yıldırım – Mudanya arası taşınmalarda kendi kapalı çelik kasa araçlarımız ve mobil asansörümüzle tek elden hizmet veriyoruz.</li>
@@ -234,7 +234,7 @@ export default function ServicePageClient() {
       </div>
       <p>Saatlik kurulum detayları için <a href="/nilufer-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Nilüfer saatlik asansör kiralama</a>, güncel ücretlendirme için <a href="/nilufer-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör fiyatları</a> ve anahtar teslim taşıma için <a href="/nilufer-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Nilüfer evden eve nakliyat</a> sayfamızı inceleyebilirsiniz.</p>`;
   } else if (district.slug === "nilufer" && service.slug === "evden-eve-nakliyat") {
-    htmlContent = `<p><strong>Nilüfer evden eve nakliyat</strong> ve <strong>Nilüfer asansörlü ev taşıma</strong> operasyonlarımızda; Özlüce, Balat, Odunluk, Ertuğrul, 23 Nisan, Ataevler, Beşevler, İhsaniye, Altınşehir, Fethiye, Görükle, Kayapa ve Balkan mahallelerindeki site, rezidans ve villalarda sigortalı, marangozlu ve 15. kata kadar özmal dış cephe asansörlü taşıma sunuyoruz.</p>
+    htmlContent = `<p><strong>Nilüfer evden eve nakliyat</strong> ve <strong>Nilüfer asansörlü ev taşıma</strong> operasyonlarımızda; Özlüce, Balat, Odunluk, Ertuğrul, 23 Nisan, Ataevler, Beşevler, İhsaniye, Altınşehir, Fethiye, Görükle, Kayapa ve Balkan mahallelerindeki site, rezidans ve villalarda çift kat patpat ambalajlı, marangozlu ve 15. kata kadar özmal dış cephe asansörlü taşıma sunuyoruz.</p>
       <h2>Nilüfer Evden Eve Nakliyat Operasyonumuz Nasıl Planlanır?</h2>
       <ul>
         <li><strong>Site Yönetimi ve Çalışma Saati Uyumu:</strong> Nilüfer sitelerinin belirlediği taşınma saatlerine (genellikle 09:00–18:00) tam uyum sağlanır; bina içi asansör ve ortak koridorlar hiç kullanılmadığı için yönetim cezası veya depozito kesintisi riski ortadan kalkar.</li>
@@ -328,7 +328,7 @@ export default function ServicePageClient() {
       </div>
       <p>Saatlik kiralama için <a href="/osmangazi-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Osmangazi saatlik asansör kiralama</a>, fiyat detayları için <a href="/osmangazi-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Osmangazi kiralık asansör fiyatları</a> ve komple ev taşıma için <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> sayfalarımıza bakabilirsiniz.</p>`;
   } else if (district.slug === "osmangazi" && service.slug === "evden-eve-nakliyat") {
-    htmlContent = `<p><strong>Osmangazi evden eve nakliyat</strong> ve <strong>Osmangazi asansörlü ev taşıma</strong> hizmetimizde; Hamitler, Yunuseli, Emek, Geçit, Demirtaş, Dikkaldırım, Hüdavendigar, Çekirge, Kükürtlü, Soğanlı, Küçükbalıklı ve Altıparmak mahallelerinde sigortalı, marangozlu ve 15. kata kadar dış cephe asansörlü anahtar teslim taşımacılık sağlıyoruz.</p>
+    htmlContent = `<p><strong>Osmangazi evden eve nakliyat</strong> ve <strong>Osmangazi asansörlü ev taşıma</strong> hizmetimizde; Hamitler, Yunuseli, Emek, Geçit, Demirtaş, Dikkaldırım, Hüdavendigar, Çekirge, Kükürtlü, Soğanlı, Küçükbalıklı ve Altıparmak mahallelerinde çift kat patpat ambalajlı, marangozlu ve 15. kata kadar dış cephe asansörlü anahtar teslim taşımacılık sağlıyoruz.</p>
       <h2>Osmangazi'de Hasarsız Evden Eve Nakliyat Avantajlarımız</h2>
       <ul>
         <li><strong>Dar Merdivenlere Son:</strong> Osmangazi'nin eski ve bitişik nizam apartmanlarında dar merdiven boşlukları mobilya ve duvar hasarının başlıca sebebidir. 3.5 ton kompakt şasili dış cephe asansörümüzle eşyalar doğrudan balkondan kapalı çelik kasa aracımıza aktarılır.</li>
@@ -420,7 +420,7 @@ export default function ServicePageClient() {
       </div>
       <p>Kısa süreli işler için <a href="/yildirim-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Yıldırım saatlik asansör kiralama</a>, fiyat bilgileri için <a href="/yildirim-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör fiyatları</a> ve komple taşınma için <a href="/yildirim-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Yıldırım evden eve nakliyat</a> sayfamızı inceleyebilirsiniz.</p>`;
   } else if (district.slug === "yildirim" && service.slug === "evden-eve-nakliyat") {
-    htmlContent = `<p><strong>Yıldırım evden eve nakliyat</strong> ve <strong>Yıldırım asansörlü ev taşıma</strong> operasyonlarımızda; Millet Mahallesi, Erikli, Ertuğrulgazi, Mesken, Teleferik, Esenevler, Bağlaraltı, Yavuzselim, Şükraniye, Yeşilyayla ve Duaçınarı genelinde özmal dış cephe asansörü, marangozlu montaj ekibi ve kapalı çelik kasa kamyonlarla sigortalı taşıma sunuyoruz.</p>
+    htmlContent = `<p><strong>Yıldırım evden eve nakliyat</strong> ve <strong>Yıldırım asansörlü ev taşıma</strong> operasyonlarımızda; Millet Mahallesi, Erikli, Ertuğrulgazi, Mesken, Teleferik, Esenevler, Bağlaraltı, Yavuzselim, Şükraniye, Yeşilyayla ve Duaçınarı genelinde özmal dış cephe asansörü, marangozlu montaj ekibi ve kapalı çelik kasa kamyonlarla özenli ambalajlı taşıma sunuyoruz.</p>
       <h2>Yıldırım'da Asansörlü Evden Eve Nakliyat Süreci</h2>
       <ul>
         <li><strong>Ücretsiz Cephe ve Eğim Keşfi:</strong> Yıldırım'ın eğimli veya dar sokaklı mahallelerinde aracın duracağı nokta ve balkon yanaşma açısı taşınma öncesi ücretsiz olarak teyit edilir; 4 noktalı hidrolik denge ayaklarımızla tam terazi kurulur.</li>
@@ -516,7 +516,7 @@ export default function ServicePageClient() {
       </div>
       <p>Saatlik kurulum için <a href="/gursu-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Gürsu saatlik asansör kiralama</a>, güncel ücretlendirme için <a href="/gursu-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gürsu kiralık asansör fiyatları</a> ve komple ev taşıma için <a href="/gursu-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Gürsu evden eve nakliyat</a> sayfalarımızı inceleyebilirsiniz.</p>`;
   } else if (district.slug === "gursu" && service.slug === "evden-eve-nakliyat") {
-    htmlContent = `<p><strong>Gürsu evden eve nakliyat</strong> ve <strong>Gürsu asansörlü ev taşıma</strong> hizmetimizde; Kurtuluş, Yenidoğan, Zafer, İstiklal ve tüm Gürsu mahallelerinde sigortalı, marangozlu, patpat ambalajlı ve 15. kata kadar dış cephe asansörlü komple ev taşımacılığı sunuyoruz.</p>
+    htmlContent = `<p><strong>Gürsu evden eve nakliyat</strong> ve <strong>Gürsu asansörlü ev taşıma</strong> hizmetimizde; Kurtuluş, Yenidoğan, Zafer, İstiklal ve tüm Gürsu mahallelerinde marangozlu, çift kat patpat ambalajlı ve 15. kata kadar dış cephe asansörlü komple ev taşımacılığı sunuyoruz.</p>
       <h2>Gürsu Evden Eve Nakliyat Hizmet Kapsamımız</h2>
       <ul>
         <li><strong>Gürsu İçi ve Bursa Geneli Koordineli Taşıma:</strong> Gürsu'dan Yıldırım, Osmangazi, Nilüfer, Kestel ve Mudanya'ya veya şehir dışından Gürsu'ya taşınmalarda özmal kapalı kasa araçlarımız ve mobil asansörümüzle tek elden hizmet veriyoruz.</li>
@@ -615,6 +615,41 @@ export default function ServicePageClient() {
         <li><strong>İlçe ve Bina Cephe Uygunluğu:</strong> WhatsApp üzerinden bina cephesi ve sokak fotoğrafını paylaştığınızda operatörümüz ağaç, tel veya bahçe mesafesini 5 dakikada ücretsiz değerlendirip net fiyat iletir.</li>
         <li><strong>Sadece Asansör vs. Komple Evden Eve Nakliyat:</strong> Yalnızca operatörlü dış cephe asansörü kiralamak en ekonomik seçenektir. Kamyon, taşıma ekibi ve marangoz da gerekiyorsa <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfamızdan komple teklif alabilirsiniz.</li>
       </ul>
+      <h2>Bursa Sahasından 3 Gerçek Kurulum ve Teklif Örneği</h2>
+      <p>Sabit tarife tablosu yerine her işin katına ve süresine göre net fiyat veriyoruz. Bursa'da en sık yaptığımız 3 kurulum tipinin sahada nasıl fiyatlandırıldığını aşağıda görebilirsiniz:</p>
+      <div class="my-6 overflow-x-auto rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-navy-light">
+        <table class="w-full text-left text-xs sm:text-sm my-0">
+          <thead class="bg-slate-100 dark:bg-navy text-slate-800 dark:text-slate-200 font-bold">
+            <tr>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Gerçek İş Örneği</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Konum &amp; Kat</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Sahadaki Süre</th>
+              <th class="p-3 border-b border-slate-200 dark:border-white/10">Uygulanan Teklif Modeli</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 dark:divide-white/10">
+            <tr>
+              <td class="p-3 font-semibold">Tek Parça XL Buzdolabı &amp; L Koltuk Çıkarma</td>
+              <td class="p-3">Nilüfer Özlüce · 11. Kat Site</td>
+              <td class="p-3">30 dk kurulum + 25 dk çıkarma</td>
+              <td class="p-3">Operatör + Yakıt Dahil Tek Sefer Tarifesi</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold">İl Dışından Gelen 3+1 Ev Kamyonu Boşaltma</td>
+              <td class="p-3">Osmangazi Hamitler · 8. Kat</td>
+              <td class="p-3">25 dk kurulum + ~2 saat çalışma</td>
+              <td class="p-3">Operatör Dahil Saatlik Sabit Tarife</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-semibold">Tadilat Moloz İndirme + Seramik/Cam Balkon Çıkarma</td>
+              <td class="p-3">Mudanya Güzelyalı · 9. Kat</td>
+              <td class="p-3">4 Saat (Yarım Gün) / 8 Saat (Tam Gün)</td>
+              <td class="p-3">İndirimli Esnaf &amp; Şantiye Mesai Tarifesi</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>5 Dakikada Net Fiyat İçin WhatsApp'tan Göndermeniz Yeterli 3 Bilgi:</strong> 1) Mahalle/ilçe konumu, 2) Kurulacak kat ve taşınacak eşya/malzeme bilgisi, 3) Aracın duracağı bina cephesinin gündüz çekilmiş bir fotoğrafı.</p>
       <h2>İlçelere Göre Kiralık Asansör Fiyat ve Saatlik Kiralama Sayfaları</h2>
       <p>Bulunduğunuz ilçeye özel fiyatlandırma kriterlerini inceleyin: <a href="/nilufer-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör fiyatları</a>, <a href="/osmangazi-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Osmangazi kiralık asansör fiyatları</a>, <a href="/yildirim-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör fiyatları</a>, <a href="/mudanya-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Mudanya kiralık asansör fiyatları</a>, <a href="/gursu-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gürsu kiralık asansör fiyatları</a> ve <a href="/gemlik-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gemlik kiralık asansör fiyatları</a>.</p>
       <p>Kısa süreli tek parça eşya veya malzeme çıkarımı için saatlik seçeneklerimiz: <a href="/nilufer-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Nilüfer saatlik asansör</a>, <a href="/osmangazi-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Osmangazi saatlik asansör</a>, <a href="/yildirim-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Yıldırım saatlik asansör</a>, <a href="/mudanya-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Mudanya saatlik asansör</a>, <a href="/gursu-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Gürsu saatlik asansör</a>, <a href="/gemlik-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Gemlik saatlik asansör</a> ve doğu aksında <a href="/inegol-kiralik-asansor" class="text-primary font-semibold hover:underline">İnegöl kiralık asansör</a>. Bina yönetimi kuralları için <a href="/blog/tasinirken-asansor-zorunlu-mu" class="text-primary font-semibold hover:underline">apartman asansöründe eşya taşıma yasağı rehberimize</a> göz atabilirsiniz.</p>`;
@@ -731,7 +766,7 @@ export default function ServicePageClient() {
       inegol: "Ertuğrulgazi, Kemalpaşa, Alanyurt, Yeniceköy, Mahmudiye, Orhaniye, Mesudiye ve Akhisar mahalleleri ile İnegöl Mobilya OSB'de 15. kata kadar operatörlü mobil asansör ve evden eve nakliyat hizmeti veriyoruz.",
       gemlik: "Kumla, Umurbey, Kurşunlu, Hisar, Eşref Dinçer, Balıkpazarı ve Cumhuriyet mahallelerinde sahil ve yamaç sitelerine uygun 15. kata kadar dış cephe asansör kiralama ve nakliyat sağlıyoruz.",
       yenisehir: "Yenigün, Çayır, Kurtuluş, Yüzüncüyıl, Ulucami ve Hidirbali mahallelerindeki apartman ve sitelerde asansörlü evden eve nakliyat ve saatlik mobil asansör kurulumu yapıyoruz.",
-      orhangazi: "Arapzade, Hürriyet, Muradiye, Camikebir ve Tekke mahallelerinde 15. kata kadar dış cephe eşya taşıma asansörü kiralama ve sigortalı evden eve nakliyat sunuyoruz.",
+      orhangazi: "Arapzade, Hürriyet, Muradiye, Camikebir ve Tekke mahallelerinde 15. kata kadar dış cephe eşya taşıma asansörü kiralama ve asansörlü ev taşıma desteği sunuyoruz.",
       "bursa-merkez": "Heykel, Setbaşı, Altıparmak, Çekirge, Kükürtlü ve Muradiye başta olmak üzere Bursa merkezdeki tüm mahallelere 7/24 operatörlü mobil asansör yönlendiriyoruz."
     };
 
@@ -831,7 +866,7 @@ export default function ServicePageClient() {
 
   const vipTitle = isNakliyat
     ? `${district.name} Kiralık Asansör & Saatlik Dış Cephe Kurulumu`
-    : `${district.name} Evden Eve Nakliyat & Sigortalı Komple Taşıma`;
+    : `${district.name} Evden Eve Nakliyat & Marangozlu Komple Taşıma`;
 
   const vipDescription = isNakliyat
     ? `${district.name} bölgesinde komple nakliyat dışında yalnızca saatlik veya günlük operatörlü dış cephe asansörü kiralamak istiyorsanız, 15. kata (45-50m) ulaşan kendi araç filomuzla 25 dakikada yanınızdayız.`

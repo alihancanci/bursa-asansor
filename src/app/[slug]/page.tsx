@@ -184,7 +184,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description = merkezB2BDescriptions[service.slug] ?? description;
   } else if (district.slug === "mudanya") {
     const mudanyaServiceDescriptions: Record<string, string> = {
-      "evden-eve-nakliyat": "Mudanya evden eve nakliyat, asansörlü ev taşıma ve nakliye fiyatları. Güzelyalı, Bademli, Burgaz ve Halitpaşa'da sigortalı taşıma: 0505 608 07 00.",
+      "evden-eve-nakliyat": "Mudanya evden eve nakliyat, asansörlü ev taşıma ve nakliye fiyatları. Güzelyalı, Bademli, Burgaz ve Halitpaşa'da marangozlu taşıma: 0505 608 07 00.",
       "evden-eve-asansorlu-nakliyat": "Mudanya asansörlü evden eve nakliyat. Güzelyalı, Burgaz ve Bademli'de 15. kata kadar dış cephe asansörlü güvenli ev taşıma: 0505 608 07 00.",
       "saatlik-asansor-kiralama": "Mudanya saatlik asansör kiralama ve günlük mobil asansör. Güzelyalı, Bademli, Burgaz ve Halitpaşa'da 30 dk'da operatörlü kurulum: 0505 608 07 00.",
       "kiralik-asansor-fiyatlari": "Mudanya kiralık asansör fiyatları ve saatlik kiralama ücretleri. Güzelyalı, Bademli, Burgaz'da 15. kata kadar net fiyat teklifi: 0505 608 07 00.",
@@ -192,7 +192,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description = mudanyaServiceDescriptions[service.slug] ?? description;
   } else if (district.slug === "gemlik") {
     const gemlikServiceDescriptions: Record<string, string> = {
-      "evden-eve-nakliyat": "Gemlik evden eve nakliyat ve asansörlü ev taşıma. Kumla, Kurşunlu, Umurbey, Hisar ve Eşref Dinçer'de sigortalı nakliye fiyatı: 0505 608 07 00.",
+      "evden-eve-nakliyat": "Gemlik evden eve nakliyat ve asansörlü ev taşıma. Kumla, Kurşunlu, Umurbey, Hisar ve Eşref Dinçer'de marangozlu nakliye fiyatı: 0505 608 07 00.",
       "saatlik-asansor-kiralama": "Gemlik saatlik asansör kiralama ve operatörlü dış cephe asansörü. Kumla, Hisar, Cumhuriyet ve Kurşunlu'da 15. kata kadar kurulum: 0505 608 07 00.",
       "kiralik-asansor-fiyatlari": "Gemlik kiralık asansör fiyatları 2027. Gemlik merkez, Kumla ve Kurşunlu'da saatlik/günlük mobil asansör kiralama ücretleri: 0505 608 07 00.",
     };
