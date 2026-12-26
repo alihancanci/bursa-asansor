@@ -146,7 +146,7 @@ export default function RootLayout({
             <h2>Bursa Kiralık Asansör CNC — hizmet ve iletişim bilgileri</h2>
             <p>Bursa’nın tüm 17 ilçesinde 15. kata (45–50 metre) kadar operatörlü kiralık mobil dış cephe asansörü; Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve Gemlik merkez ilçelerinde ise marangozlu ve ambalajlı asansörlü evden eve nakliyat hizmeti veriyoruz.</p>
             <p>7/24 kesintisiz hizmet ve WhatsApp ile 5 dakikada net fiyat teklifi: +90 505 608 07 00. Ana sayfa: https://bursakiralikasansor.com — Evden eve nakliyat: https://bursakiralikasansor.com/bursa-evden-eve-nakliyat</p>
-            <p>Google İşletme Profilimiz: 5.0/5 ortalama ve 14 yorum. <a href="https://maps.app.goo.gl/W5D6w9hQQ39QvVy29">Google profilini görüntüle</a>.</p>
+            <p>Google İşletme Profilimiz: 5.0/5 ortalama ve 16 yorum. <a href="https://maps.app.goo.gl/W5D6w9hQQ39QvVy29">Google profilini görüntüle</a>.</p>
           </section>
         </div>
       </body>

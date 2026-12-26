@@ -17,7 +17,7 @@ export function Testimonials() {
               <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
             ))}
           </div>
-          <span>Google Doğrulanmış Müşteri Puanı: 5.0 / 5.0 · 14 Yorum</span>
+          <span>Google Doğrulanmış Müşteri Puanı: 5.0 / 5.0 · 16 Yorum</span>
         </div>
 
         <h2 className="text-3xl md:text-5xl font-display font-bold text-secondary dark:text-white mb-4">

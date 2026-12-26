@@ -99,7 +99,7 @@ export default function AboutPageClient() {
                 Bursa genelinde eşyalara ve bina ortak alanlarına sıfır zarar prensibiyle, zamanında kurulan güvenli dış cephe asansörlü taşıma hizmeti sunmak.
               </p>
             </div>
-            <div className="bg-slate-100 dark:bg-slate-800/60 rounded-3xl p-8 border border-slate-200 dark:border-slate-700 hover:border-slate-300 dark:hover:border-slate-600 transition-colors mt-0 sm:mt-8">
+            <div className="bg-slate-100 dark:bg-slate-800/60 rounded-3xl p-8 border border-slate-200 dark:border-slate-700 hover:border-slate-300 dark:hover:border-slate-600 transition-colors">
               <div className="w-12 h-12 rounded-2xl bg-secondary dark:bg-slate-700 text-white flex items-center justify-center mb-6 shadow-lg shadow-black/10">
                 <Compass className="w-6 h-6" />
               </div>

@@ -15,7 +15,7 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Top Section */}
-        <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-10 mb-14">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-14">
 
           {/* İletişim */}
           <div className="lg:col-span-1">
@@ -80,7 +80,7 @@ export function Footer() {
                     <Star className="w-3.5 h-3.5 fill-amber-400" />
                     <Star className="w-3.5 h-3.5 fill-amber-400" />
                   </div>
-                  <span className="text-xs text-amber-300 font-bold">5.0 / 5.0 · 14 Yorum</span>
+                  <span className="text-xs text-amber-300 font-bold">5.0 / 5.0 · 16 Yorum</span>
                 </div>
                 <span className="text-[11px] text-slate-300 underline group-hover:text-white transition-colors">Yorum Yaz ↗</span>
               </a>
