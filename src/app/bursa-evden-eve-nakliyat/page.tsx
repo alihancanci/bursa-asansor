@@ -391,7 +391,7 @@ export default function BursaEvdenEveNakliyatPage() {
                 },
                 {
                   step: '03',
-                  title: 'Asansörlü Yükleme (Sıfır Hasar)',
+                  title: 'Dış Cephe Asansörlü Yükleme',
                   text: 'Hidrolik mobil asansörümüz balkona veya uygun pencereye yanaşarak eşyaları doğrudan kapalı çelik kasa nakliye aracına transfer eder.'
                 },
                 {

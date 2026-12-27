@@ -1,13 +1,34 @@
 import type { MetadataRoute } from "next";
 import { DISTRICTS, SERVICES } from "@/data";
-import { BLOG_POSTS } from "@/data/blog";
+import { BLOG_POSTS, parseBlogDateToIso } from "@/data/blog";
 
 const BASE_URL = "https://bursakiralikasansor.com";
 
-// Sabit tarihler: Google'ın lastModified sinyalini doğru okuması için
-const SITE_LAST_UPDATED = new Date("2026-12-20");
-const BLOG_LAST_UPDATED = new Date("2026-12-20");
-const SERVICE_PAGES_UPDATED = new Date("2026-12-20");
+// Gerçek son içerik güncellenme tarihleri (toplu sabit tarih yerine sayfa grubu bazlı gerçek değişiklik zamanı)
+const LAST_MOD_TODAY = new Date("2026-12-27");
+const LAST_MOD_SPECIALIST_EXPANSION = new Date("2026-12-20");
+const LAST_MOD_OUTER_DISTRICTS = new Date("2026-12-18");
+
+// 301 yönlendirmeli kopya slug listesi (hem sitemap hem generateStaticParams tarafından dışlanır)
+export const REDIRECTED_DUPLICATE_SLUGS = [
+  "bursa-merkez-kiralik-asansor",
+  "bursa-merkez-evden-eve-nakliyat",
+  "bursa-merkez-evden-eve-asansorlu-nakliyat",
+  "bursa-merkez-asansorlu-ev-tasima",
+  "mudanya-evden-eve-asansorlu-nakliyat",
+  "mudanya-asansorlu-ev-tasima",
+  "nilufer-evden-eve-asansorlu-nakliyat",
+  "nilufer-asansorlu-ev-tasima",
+  "osmangazi-evden-eve-asansorlu-nakliyat",
+  "osmangazi-asansorlu-ev-tasima",
+  "yildirim-evden-eve-asansorlu-nakliyat",
+  "yildirim-asansorlu-ev-tasima",
+  "gursu-evden-eve-asansorlu-nakliyat",
+  "gursu-asansorlu-ev-tasima",
+  "inegol-evden-eve-asansorlu-nakliyat",
+  "gemlik-evden-eve-asansorlu-nakliyat",
+  "gemlik-asansorlu-ev-tasima",
+];
 
 // 6 Ana Hedef İlçe (Merkez + Yakın Çevre) + Bursa Merkez
 export const FOCUS_DISTRICTS = [
@@ -60,19 +81,40 @@ export const CORE_SERVICES_ALL_DISTRICTS = [
   "evden-eve-nakliyat",
 ];
 
+export function isCanonicalServiceCombination(districtSlug: string, serviceSlug: string): boolean {
+  const isFocusDistrict = FOCUS_DISTRICTS.includes(districtSlug);
+  const isOuterKiralikDistrict = OUTER_KIRALIK_ASANSOR_DISTRICTS.includes(districtSlug);
+  const allowedServices = districtSlug === "bursa-merkez"
+    ? [...FOCUS_DISTRICT_SERVICES, ...BURSA_MERKEZ_B2B_SERVICES]
+    : isFocusDistrict
+    ? FOCUS_DISTRICT_SERVICES
+    : isOuterKiralikDistrict
+    ? ["kiralik-asansor"]
+    : [];
+
+  if (!allowedServices.includes(serviceSlug)) return false;
+  const pageSlug = `${districtSlug}-${serviceSlug}`;
+  return !REDIRECTED_DUPLICATE_SLUGS.includes(pageSlug);
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
+  const latestBlogMod = BLOG_POSTS.reduce((latest, post) => {
+    const d = new Date(post.updatedAt ? `${post.updatedAt}T12:00:00+03:00` : parseBlogDateToIso(post.date));
+    return d > latest ? d : latest;
+  }, new Date("2026-03-24"));
+
   const staticPages: MetadataRoute.Sitemap = [
-    { url: BASE_URL, lastModified: SITE_LAST_UPDATED, changeFrequency: "daily", priority: 1.0 },
-    { url: `${BASE_URL}/bursa-evden-eve-nakliyat`, lastModified: SITE_LAST_UPDATED, changeFrequency: "daily", priority: 0.98 },
-    { url: `${BASE_URL}/bursa-sehirler-arasi-evden-eve-nakliyat`, lastModified: SITE_LAST_UPDATED, changeFrequency: "weekly", priority: 0.92 },
-    { url: `${BASE_URL}/asansor-ve-tasinma-hesaplayici`, lastModified: SITE_LAST_UPDATED, changeFrequency: "weekly", priority: 0.92 },
-    { url: `${BASE_URL}/hizmet-bolgelerimiz`, lastModified: SITE_LAST_UPDATED, changeFrequency: "weekly", priority: 0.9 },
-    { url: `${BASE_URL}/hakkimizda`, lastModified: SITE_LAST_UPDATED, changeFrequency: "monthly", priority: 0.75 },
-    { url: `${BASE_URL}/calismalarimiz`, lastModified: new Date("2026-12-17"), changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/blog`, lastModified: BLOG_LAST_UPDATED, changeFrequency: "weekly", priority: 0.85 },
+    { url: BASE_URL, lastModified: LAST_MOD_TODAY, changeFrequency: "daily", priority: 1.0 },
+    { url: `${BASE_URL}/bursa-evden-eve-nakliyat`, lastModified: LAST_MOD_TODAY, changeFrequency: "daily", priority: 0.98 },
+    { url: `${BASE_URL}/bursa-sehirler-arasi-evden-eve-nakliyat`, lastModified: LAST_MOD_TODAY, changeFrequency: "weekly", priority: 0.92 },
+    { url: `${BASE_URL}/asansor-ve-tasinma-hesaplayici`, lastModified: LAST_MOD_TODAY, changeFrequency: "weekly", priority: 0.92 },
+    { url: `${BASE_URL}/hizmet-bolgelerimiz`, lastModified: LAST_MOD_TODAY, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${BASE_URL}/hakkimizda`, lastModified: LAST_MOD_TODAY, changeFrequency: "monthly", priority: 0.75 },
+    { url: `${BASE_URL}/calismalarimiz`, lastModified: new Date("2026-12-20"), changeFrequency: "monthly", priority: 0.7 },
+    { url: `${BASE_URL}/blog`, lastModified: latestBlogMod, changeFrequency: "weekly", priority: 0.85 },
   ];
 
-  // Blog posts
+  // Blog posts — her yazı kendi gerçek yayın veya son içerik güncelleme tarihini taşır
   const blogPages: MetadataRoute.Sitemap = BLOG_POSTS.map((post) => {
     const isMajorDistrictBlog = [
       "nilufer-kiralik-asansor-yuksek-kat-nakliyat",
@@ -84,9 +126,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       "asansorlu-evden-eve-nakliyat"
     ].includes(post.slug);
 
+    const postLastModified = post.updatedAt
+      ? new Date(`${post.updatedAt}T12:00:00+03:00`)
+      : new Date(parseBlogDateToIso(post.date));
+
     return {
       url: `${BASE_URL}/blog/${post.slug}`,
-      lastModified: BLOG_LAST_UPDATED,
+      lastModified: postLastModified,
       changeFrequency: "weekly" as const,
       priority: isMajorDistrictBlog ? 0.88 : 0.75,
     };
@@ -129,45 +175,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   for (const district of DISTRICTS) {
     const isFocusDistrict = FOCUS_DISTRICTS.includes(district.slug);
     const isOuterKiralikDistrict = OUTER_KIRALIK_ASANSOR_DISTRICTS.includes(district.slug);
-    const allowedServices = district.slug === "bursa-merkez"
-      ? [...FOCUS_DISTRICT_SERVICES, ...BURSA_MERKEZ_B2B_SERVICES]
-      : isFocusDistrict
-      ? FOCUS_DISTRICT_SERVICES
-      : isOuterKiralikDistrict
-      ? ["kiralik-asansor"]
-      : [];
 
     for (const service of SERVICES) {
-      if (!allowedServices.includes(service.slug)) {
-        continue; // Zayıf / aranmayan kombinasyonları sitemap'e koyma
+      if (!isCanonicalServiceCombination(district.slug, service.slug)) {
+        continue;
       }
 
       const pageSlug = `${district.slug}-${service.slug}`;
-
-      // bursa-merkez ve ilçe kopya sayfaları ana otorite sayfalarına 301 yönlendirildiği için sitemap e ekleme
-      if (
-        [
-          "bursa-merkez-kiralik-asansor",
-          "bursa-merkez-evden-eve-nakliyat",
-          "bursa-merkez-evden-eve-asansorlu-nakliyat",
-          "bursa-merkez-asansorlu-ev-tasima",
-          "mudanya-evden-eve-asansorlu-nakliyat",
-          "mudanya-asansorlu-ev-tasima",
-          "nilufer-evden-eve-asansorlu-nakliyat",
-          "nilufer-asansorlu-ev-tasima",
-          "osmangazi-evden-eve-asansorlu-nakliyat",
-          "osmangazi-asansorlu-ev-tasima",
-          "yildirim-evden-eve-asansorlu-nakliyat",
-          "yildirim-asansorlu-ev-tasima",
-          "gursu-evden-eve-asansorlu-nakliyat",
-          "gursu-asansorlu-ev-tasima",
-          "inegol-evden-eve-asansorlu-nakliyat",
-          "gemlik-evden-eve-asansorlu-nakliyat",
-          "gemlik-asansorlu-ev-tasima",
-        ].includes(pageSlug)
-      ) {
-        continue;
-      }
 
       let pagePriority = isFocusDistrict ? 0.8 : isOuterKiralikDistrict ? 0.75 : 0.65;
 
@@ -177,9 +191,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
         pagePriority = 0.90;
       }
 
+      const recentlyUpdatedService =
+        pageSlug === "bursa-merkez-kiralik-asansor-fiyatlari" ||
+        service.slug === "evden-eve-nakliyat";
+
+      const pageLastMod = recentlyUpdatedService
+        ? LAST_MOD_TODAY
+        : isOuterKiralikDistrict
+        ? LAST_MOD_OUTER_DISTRICTS
+        : LAST_MOD_SPECIALIST_EXPANSION;
+
       servicePages.push({
         url: `${BASE_URL}/${pageSlug}`,
-        lastModified: SERVICE_PAGES_UPDATED,
+        lastModified: pageLastMod,
         changeFrequency: PRIMARY_AUTHORITY_SLUGS.includes(pageSlug) ? "daily" as const : "weekly" as const,
         priority: pagePriority,
       });

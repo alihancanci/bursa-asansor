@@ -21,12 +21,12 @@ export default function AboutPageClient() {
     },
     {
       icon: ShieldCheck,
-      title: "Hasarsız Dış Cephe Transferi",
+      title: "Özenli Dış Cephe Transferi",
       description: "Dar apartman merdivenleri ve bina içi yolcu asansörü yasaklarına takılmadan, balkondan veya pencereden doğrudan araca yükleme."
     },
     {
       icon: Users,
-      title: "Sertifikalı Operatör & Marangoz",
+      title: "Deneyimli Operatör & Marangoz",
       description: "Her kiralamada makine operatörü fiyata dahildir; komple ev taşımalarında uzman marangoz ve hijyenik paketleme ekibi görev alır."
     }
   ];
@@ -78,7 +78,7 @@ export default function AboutPageClient() {
             </h2>
             <div className="space-y-4 text-slate-700 dark:text-slate-300 leading-relaxed text-base">
               <p>
-                <strong>Bursa Kiralık Asansör CNC Evden Eve Nakliyat</strong> olarak Bursa&apos;nın yüksek katlı sitelerinde, dar sokaklarında ve eğimli mahallelerinde klasik merdiven taşımacılığının yol açtığı eşya ve bina hasarlarını ortadan kaldırmak için kurulan özmal ekipmanlı yerel bir işletmeyiz.
+                <strong>Bursa Kiralık Asansör CNC Evden Eve Nakliyat</strong> olarak Bursa&apos;nın yüksek katlı sitelerinde, dar sokaklarında ve eğimli mahallelerinde klasik merdiven taşımacılığının yol açtığı eşya ve bina yıpranmalarını önlemek için kurulan özmal ekipmanlı yerel bir işletmeyiz.
               </p>
               <p>
                 Aracı veya komisyoncu olmadan, kendi teleskopik dış cephe asansör filomuzla hem bireysel müşterilere ve inşaat/mobilya ustalarına <Link href="/" className="text-primary font-bold hover:underline">Bursa kiralık asansör</Link> (saatlik/günlük operatörlü kurulum) desteği veriyor hem de merkez ilçelerimizde kapalı çelik kasa araçlarımızla anahtar teslim <Link href="/bursa-evden-eve-nakliyat" className="text-primary font-bold hover:underline">Bursa evden eve nakliyat</Link> operasyonları yürütüyoruz.
@@ -96,7 +96,7 @@ export default function AboutPageClient() {
               </div>
               <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-3">Misyonumuz</h3>
               <p className="text-slate-700 dark:text-slate-300 leading-relaxed text-sm">
-                Bursa genelinde eşyalara ve bina ortak alanlarına sıfır zarar prensibiyle, zamanında kurulan güvenli dış cephe asansörlü taşıma hizmeti sunmak.
+                Bursa genelinde eşyalara ve bina ortak alanlarına özenli koruma anlayışıyla, zamanında kurulan güvenli dış cephe asansörlü taşıma hizmeti sunmak.
               </p>
             </div>
             <div className="bg-slate-100 dark:bg-slate-800/60 rounded-3xl p-8 border border-slate-200 dark:border-slate-700 hover:border-slate-300 dark:hover:border-slate-600 transition-colors">

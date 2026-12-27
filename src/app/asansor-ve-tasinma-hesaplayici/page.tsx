@@ -80,7 +80,7 @@ export default function CalculatorPage() {
         <section className="bg-gradient-to-b from-[#0b1626] via-[#071320] to-[#0b1626] py-12 sm:py-16 border-b-4 border-primary/40 text-white">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="inline-flex items-center gap-2 bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
-              ✓ %100 Ücretsiz · Telefon veya E-Posta Zorunluluğu Yok
+              ✓ Tamamen Ücretsiz · Telefon veya E-Posta Zorunluluğu Yok
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-display font-black text-white leading-tight mb-4">
               Dış Cephe Asansör Uygunluk &amp; <span className="text-primary">Ev Taşıma Hacim (m³) Hesaplayıcı</span>

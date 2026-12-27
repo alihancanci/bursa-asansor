@@ -29,7 +29,7 @@ export function getDistrictFaqs(
       },
       {
         q: "Mobil asansör kiralama fiyatına operatör ve kurulum dahil mi?",
-        a: "Evet. Tüm saatlik ve günlük kiralamalarımızda sertifikalı operatörümüz, aracın adrese gelmesi, 4 noktalı hidrolik denge kurulumu ve yakıt fiyata dahildir; iş bitiminde sürpriz ek ücret talep edilmez.",
+        a: "Evet. Tüm saatlik ve günlük kiralamalarımızda deneyimli operatörümüz, aracın adrese gelmesi, 4 noktalı hidrolik denge kurulumu ve yakıt fiyata dahildir; iş bitiminde sürpriz ek ücret talep edilmez.",
       },
       {
         q: "Sadece tek parça koltuk, buzdolabı veya cam balkon için saatlik asansör kiralanabilir mi?",
@@ -76,7 +76,7 @@ export function getDistrictFaqs(
       },
       {
         q: "Mudanya saatlik asansör kiralama ücretine operatör dahil mi?",
-        a: "Evet. Saatlik veya günlük tüm mobil asansör kiralamalarımızda makineyi kullanan sertifikalı uzman operatörümüz fiyata dahildir; kurulum 20–30 dakikada tamamlanır.",
+        a: "Evet. Saatlik veya günlük tüm mobil asansör kiralamalarımızda makineyi kullanan deneyimli uzman operatörümüz fiyata dahildir; kurulum 20–30 dakikada tamamlanır.",
       },
       {
         q: "Güzelyalı ve Mudanya sahilinde rüzgarlı (poyraz) havalarda asansör kurulur mu?",
@@ -98,7 +98,7 @@ export function getDistrictFaqs(
         },
         {
           q: "Nilüfer asansör kiralamada operatör ve taşıma ekibi fiyata dahil mi?",
-          a: "Sertifikalı operatör tüm asansör kiralamalarına dahildir. İhtiyaca göre yükleme/taşıma personeli ve kapalı kasa nakliye aracı da sağlayabiliriz.",
+          a: "Deneyimli operatör tüm asansör kiralamalarına dahildir. İhtiyaca göre yükleme/taşıma personeli ve kapalı kasa nakliye aracı da sağlayabiliriz.",
         },
         {
           q: "Nilüfer'de saatlik ve günlük asansör kiralama var mı?",
@@ -162,7 +162,7 @@ export function getDistrictFaqs(
       },
       {
         q: "Osmangazi kiralık asansör fiyatına operatör dahil mi?",
-        a: "Evet. Saatlik ve günlük tüm kiralamalarda sertifikalı operatörümüz ve kurulum fiyata dahildir. Cephe fotoğrafını 0505 608 07 00 WhatsApp hattına göndererek 5 dakikada teklif alabilirsiniz.",
+        a: "Evet. Saatlik ve günlük tüm kiralamalarda deneyimli operatörümüz ve kurulum fiyata dahildir. Cephe fotoğrafını 0505 608 07 00 WhatsApp hattına göndererek 5 dakikada teklif alabilirsiniz.",
       },
       {
         q: "Osmangazi'de tadilat malzemesi, moloz veya tek parça mobilya için saatlik asansör kiralanabilir mi?",
@@ -228,7 +228,7 @@ export function getDistrictFaqs(
       },
       {
         q: "Gürsu kiralık asansör ücretine operatör ve kurulum dahil mi?",
-        a: "Evet. Tüm saatlik ve günlük kiralamalarda sertifikalı operatörümüz ve 15. kata kadar kurulum ücrete dahildir.",
+        a: "Evet. Tüm saatlik ve günlük kiralamalarda deneyimli operatörümüz ve 15. kata kadar kurulum ücrete dahildir.",
       },
       {
         q: "Gürsu'da çeyiz, mobilya veya inşaat malzemesi için saatlik asansör kiralanabilir mi?",
@@ -261,7 +261,7 @@ export function getDistrictFaqs(
       },
       {
         q: "Gemlik saatlik asansör kiralama ücretine operatör dahil mi?",
-        a: "Evet. Saatlik ve günlük tüm kiralamalarda sertifikalı operatörümüz ve 4 noktalı hidrolik denge kurulumu fiyata dahildir.",
+        a: "Evet. Saatlik ve günlük tüm kiralamalarda deneyimli operatörümüz ve 4 noktalı hidrolik denge kurulumu fiyata dahildir.",
       },
       {
         q: "Gemlik'te fiyat teklifi ve uygunluk kontrolü nasıl yapılır?",

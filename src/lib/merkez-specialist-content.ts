@@ -12,7 +12,7 @@ export const MERKEZ_SPECIALIST_CONTENT: Record<string, MerkezSpecialistEntry> = 
     heroLead:
       "Tek parça eşya çıkarımı, kendi aracıyla taşınan aileler ve Bursa dışından gelen nakliye firmaları için 25 dakikada kurulan, operatör dahil saatlik dış cephe asansörü.",
     htmlContent: `
-      <p><strong>Bursa saatlik asansör kiralama</strong> hizmetimiz; komple nakliye paketi satın almak zorunda kalmadan yalnızca dış cephe yükleme veya indirme ihtiyacı olan bireysel müşteriler, esnaflar ve meslektaş nakliyeciler için tasarlanmıştır. Sertifikalı operatörümüz aracı adresinize getirir, 20–30 dakika içinde balkon veya uygun pencereye kurar ve işiniz bittiği anda ek ücret çıkarmadan süreci tamamlar.</p>
+      <p><strong>Bursa saatlik asansör kiralama</strong> hizmetimiz; komple nakliye paketi satın almak zorunda kalmadan yalnızca dış cephe yükleme veya indirme ihtiyacı olan bireysel müşteriler, esnaflar ve meslektaş nakliyeciler için tasarlanmıştır. Deneyimli operatörümüz aracı adresinize getirir, 20–30 dakika içinde balkon veya uygun pencereye kurar ve işiniz bittiği anda ek ücret çıkarmadan süreci tamamlar.</p>
       <h2>Bursa'da Saatlik Mobil Asansör Hangi Durumlarda Kiralanır?</h2>
       <ul>
         <li><strong>Şehir Dışından Bursa'ya Gelen Nakliye Araçları:</strong> İstanbul, Ankara, İzmir ve diğer illerden Bursa'ya ev eşyası getiren nakliye ekiplerine Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve Gemlik'te dakik operatörlü asansör desteği sağlıyoruz.</li>
@@ -66,7 +66,7 @@ export const MERKEZ_SPECIALIST_CONTENT: Record<string, MerkezSpecialistEntry> = 
       <ul>
         <li><strong>Sabit Kurulum Maliyeti Yoktur:</strong> Binaya dübel atılmaz, cephe mantolamasına zarar verilmez; iş bitiminde araç toplanıp sahadan ayrılır.</li>
         <li><strong>400 Kg Geniş Sepet Kapasitesi:</strong> Paletli yapı kimyasalları, yalıtım levhaları, çatı kiremitleri, iskele aparatları ve doğrama kasaları tek seferde üst katlara ulaştırılır.</li>
-        <li><strong>İSG Uyumlu MYK Belgeli Operatör:</strong> Şantiye sahasında makineyi yalnızca sertifikalı operatörümüz yönetir; bina önü emniyet şeridi ve denge ayakları standart olarak kurulur.</li>
+        <li><strong>İSG Kurallarına Uygun Deneyimli Operatör:</strong> Şantiye sahasında makineyi yalnızca deneyimli operatörümüz yönetir; bina önü emniyet şeridi ve denge ayakları standart olarak kurulur.</li>
       </ul>
       <div class="my-6 overflow-x-auto rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-navy-light">
         <table class="w-full text-left text-xs sm:text-sm my-0">

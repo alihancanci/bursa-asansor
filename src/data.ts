@@ -34,7 +34,7 @@ export const USPS = [
   {
     icon: "UserCheck",
     title: "Uzman Operatör Kadrosu",
-    desc: "Sertifikalı ve yılların deneyimine sahip operatörlerimizle sıfır riskli taşıma sağlıyoruz."
+    desc: "Yılların deneyimine sahip operatörlerimizle kontrollü ve özenli dış cephe taşıması sağlıyoruz."
   },
   {
     icon: "Zap",
@@ -180,7 +180,7 @@ export const DISTRICTS: District[] = [
     name: "Mustafakemalpaşa",
     neighborhoods: ["Tatvap", "Yalıntaş", "Hamzabey", "Barış", "Fevzipaşa", "Lalaşahin"],
     seoParagraph: "Mustafakemalpaşa Adnan Menderes Meydanı çevresindeki ticari alanlarda ve Lalşahin gibi tarihi yerleşimlerde asansörlü nakliyatın hızı kritik önemdedir. Yalıntaş ve Hamzabey'deki yeni sitelerden ilçe merkezindeki işlek caddelere kadar her noktada trafiği aksatmadan, eşyalarınızı balkon cephesinden seri bir şekilde indiriyoruz.",
-    localNote: "İşlek ilçe merkezlerinde, operatörümüz çevre güvenliğini sağlayan bariyerlerle çalışarak yayaların güvenliğini garanti altına alır.",
+    localNote: "İşlek ilçe merkezlerinde, operatörümüz çevre güvenliğini sağlayan bariyerlerle çalışarak yaya ve cephe emniyetini korur.",
     latitude: 40.0356,
     longitude: 28.4117,
     wikidataId: "Q1025550",
@@ -289,7 +289,7 @@ export const SERVICES: Service[] = [
       
       <p>Hizmet ağımız kapsamında <strong>15. kata kadar</strong> olan tüm dairelere asansör kurabiliyoruz. Özellikle <strong>asansörlü taşımacılık</strong> gerektiren yüksek katlı binalarda, gelişmiş teknolojiye sahip makinelerimiz ve uzman ekibimizle taşıma süresini yarı yarıya indiriyoruz. İş güvenliği kurallarından asla taviz vermeden çalışan firmamızda, <strong>operatör her zaman asansörün başındadır</strong>. {district} civarında güvenilir <strong>asansörlü nakliyat</strong> çözümleri arıyorsanız doğru adrestesiniz.</p>
 
-      <p>Amacımız sıfır hasar ve maksimum müşteri memnuniyetidir. Tam saatinde adresinizde hazır bulunan ekibimiz, oldukça özenli bir çalışma sergiler. Ayrıca, araç ve taşıma elemanı bulunmayan müşterilerimiz için <strong>gerekli durumlarda taşıma personeli (hamal) ve nakliye kamyonu desteği de verilir</strong>. Haftanın her günü, günün her saati <strong>7/24 hizmet veriyoruz</strong>.</p>
+      <p>Amacımız eşyalarınızı çizilmeden taşımak ve yüksek müşteri memnuniyetidir. Tam saatinde adresinizde hazır bulunan ekibimiz, oldukça özenli bir çalışma sergiler. Ayrıca, araç ve taşıma elemanı bulunmayan müşterilerimiz için <strong>gerekli durumlarda taşıma personeli (hamal) ve nakliye kamyonu desteği de verilir</strong>. Haftanın her günü, günün her saati <strong>7/24 hizmet veriyoruz</strong>.</p>
       <h3>Hizmet Süreci ve Fiyatlandırma</h3>
       <p>{district} bölgesinde kiralık asansör fiyatları ve evden eve nakliyat ücretleri; taşınılacak eşyanın miktarına, asansörün kurulacağı kat yüksekliğine (15. kata kadar hizmetimiz mevcuttur) ve kiralama süresine göre değişiklik gösterir. Kesin ve net bir fiyat teklifi alabilmek için iletişim numaramız üzerinden bizimle 7/24 irtibata geçebilirsiniz. Fiyat belirlemede sürpriz maliyetler çıkarılmaz, her şey baştan konuşulur.</p>
       <p><strong>Kurulum Uygunluğu:</strong> Asansör aracımızın binaya güvenli bir şekilde yanaşabilmesi için park alanı ve bina önünde ağaç, elektrik teli gibi engellerin bulunmaması önemlidir. Operatörümüz kurulum uygunluğunu değerlendirir ve asansörün başından hiç ayrılmayarak güvenli taşıma sürecini yönetir. İhtiyaç duymanız halinde nakliye kamyonu ve eşya taşıma personeli (hamal) desteği de sağlamaktayız.</p>

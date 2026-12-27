@@ -17,7 +17,7 @@ const trTranslations = {
     title1: "Bursa Kiralık",
     title2: "Mobil Asansör",
     title3: "Ev & Eşya Taşıma Asansörü",
-    subtitle: "Bursa ev taşıma asansörü ve saatlik eşya taşıma asansörü kiralama hizmetiyle 15. kata kadar güvenli kurulum. Nilüfer, Mudanya, Osmangazi, Yıldırım ve Gürsu başta olmak üzere tüm Bursa'da 7/24 operatörlü, net fiyat ve ücretsiz keşif garantisi.",
+    subtitle: "Bursa ev taşıma asansörü ve saatlik eşya taşıma asansörü kiralama hizmetiyle 15. kata kadar güvenli kurulum. Nilüfer, Mudanya, Osmangazi, Yıldırım ve Gürsu başta olmak üzere tüm Bursa'da 7/24 operatörlü, net fiyat ve ücretsiz ön değerlendirme.",
     cta_call: "Hemen Ara Fiyat Al",
     cta_whatsapp: "WhatsApp'tan Teklif İste",
     image_alt: "Bursa Kiralık Asansör CNC Evden Eve Nakliyat Hizmeti"
@@ -29,10 +29,10 @@ const trTranslations = {
     f2_title: "7/24 Hizmet",
     f2_desc: "Kesintisiz destek",
     f3_title: "Uzman Operatör",
-    f3_desc: "Sıfır iş kazası",
+    f3_desc: "Deneyimli kontrol",
     f3_subdesc: "Uzman personel her zaman asansörün başında.",
     f4_title: "Uygun Fiyat",
-    f4_desc: "Garantili hizmet"
+    f4_desc: "Şeffaf teklif"
   },
   footer: {
     desc: "Bursa ve çevre illerde profesyonel asansör kiralama ve CNC evden eve nakliyat hizmetleri.",
@@ -51,8 +51,8 @@ const trTranslations = {
     select_language: "Dil Seçin"
   },
   service_page: {
-    category_elevator_desc: "{{district}} bölgesindeki yapıların çoğunlukla dar balkon girişlerine veya yüksek katlı mimariye sahip olduğunun bilincindeyiz. Bu yüzden asansör kurulumu öncesinde çevre güvenliğini sağlıyor ve mobilyalarınızın binanın iç asansörüne sığmadığı durumlarda dış cepheden %100 güvenli transfer gerçekleştiriyoruz.",
-    category_moving_desc: "{{district}} lokasyonunda nakliye sürecini planlarken sadece eşya taşımıyor, bölgenin trafik saatlerini ve park yasaklarını da hesaba katıyoruz. Deneyimli ekibimizle eşyalarınızı paketliyor, asansörlü sistemimizle sıfır riskle yeni adresinize ulaştırıyoruz.",
+    category_elevator_desc: "{{district}} bölgesindeki yapıların çoğunlukla dar balkon girişlerine veya yüksek katlı mimariye sahip olduğunun bilincindeyiz. Bu yüzden asansör kurulumu öncesinde çevre güvenliğini sağlıyor ve mobilyalarınızın binanın iç asansörüne sığmadığı durumlarda dış cepheden güvenli transfer gerçekleştiriyoruz.",
+    category_moving_desc: "{{district}} lokasyonunda nakliye sürecini planlarken sadece eşya taşımıyor, bölgenin trafik saatlerini ve park yasaklarını da hesaba katıyoruz. Deneyimli ekibimizle eşyalarınızı paketliyor, asansörlü sistemimizle özenle yeni adresinize ulaştırıyoruz.",
     regional_survey: "Bölgesel Keşif Dahil",
     fast_fleet: "Hızlı Geniş Araç Filosu"
   },
@@ -68,7 +68,7 @@ const trTranslations = {
     operator_control: "Operatör<br/>Kontrolü",
     active_network: "İlçede<br/>Aktif Ağ",
     free_appraisal: "Ücretsiz<br/>Ekspertiz",
-    customer_sat: "Hasar<br/>Garantisi",
+    customer_sat: "Dış Cephe<br/>Taşıma",
     service_network: "Hizmet Ağımız",
     service_network_desc: "Türkiye'nin en aktif çalışan asansörlü nakliyat ağıyla, her noktadayız.",
     districts_desc: "Bursa'nın tüm ilçelerine en kısa sürede mobil asansör ulaştırıyoruz.",
@@ -95,8 +95,6 @@ const trTranslations = {
     }
   }
 };
-
-const isBrowser = typeof window !== 'undefined';
 
 i18n
   .use(initReactI18next)

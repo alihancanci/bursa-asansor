@@ -223,7 +223,7 @@ export default function BursaSehirlerArasiNakliyatPage() {
           <section>
             <div className="text-center max-w-3xl mx-auto mb-10">
               <h2 className="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mb-3">
-                Uzun Yolda Eşya Hasarını Nasıl Sıfırlıyoruz?
+                Uzun Yolda Eşya Yıpranmasını Nasıl Önlüyoruz?
               </h2>
               <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base">
                 Şehirler arası nakliyat, yüzlerce kilometrelik yol titreşimi nedeniyle şehir içi taşımadan çok daha sıkı istif ve ambalaj disiplini gerektirir.
@@ -249,7 +249,7 @@ export default function BursaSehirlerArasiNakliyatPage() {
                 },
                 {
                   icon: Wrench,
-                  title: 'Söküm ve Varış İli Montaj Garantisi',
+                  title: 'Söküm ve Varış İli Marangoz Montajı',
                   desc: 'Gardırop, yatak odası, yemek masası ve beyaz eşyalar uzman marangozumuzca sökülür; varış şehrindeki yeni evinizde eksiksiz kurularak teslim edilir.',
                 },
                 {
@@ -423,7 +423,7 @@ export default function BursaSehirlerArasiNakliyatPage() {
                 },
                 {
                   q: 'Kaç gün önceden şehirler arası nakliyat randevusu almalıyım?',
-                  a: 'İstanbul, Ankara, İzmir gibi yakın hatlarda 2–3 gün, diğer bölgelerde ve yaz/tayin sezonunda 5–7 gün önceden rezervasyon yapmanız istediğiniz gün ve saat için araç tahsisini garanti altına alır.',
+                  a: 'İstanbul, Ankara, İzmir gibi yakın hatlarda 2–3 gün, diğer bölgelerde ve yaz/tayin sezonunda 5–7 gün önceden rezervasyon yapmanız istediğiniz gün ve saat için araç planlamasını kolaylaştırır.',
                 },
               ].map((faq) => (
                 <div

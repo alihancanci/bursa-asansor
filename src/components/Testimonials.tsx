@@ -1,30 +1,36 @@
 "use client";
 import { Star, ExternalLink } from "lucide-react";
-import { REVIEWS } from "@/data/reviews";
-import { GOOGLE_REVIEW_LINK } from "@/data";
+import { REVIEWS, GOOGLE_TOTAL_REVIEW_COUNT, GOOGLE_AVERAGE_RATING } from "@/data/reviews";
+import { GOOGLE_MAPS_LINK, GOOGLE_REVIEW_LINK } from "@/data";
 import Marquee from "./ui/marquee";
 
 export function Testimonials() {
   const firstRow = REVIEWS.slice(0, 8);
-  const secondRow = REVIEWS.slice(8, 16);
+  const secondRow = REVIEWS.slice(8);
 
   return (
     <section className="py-20 bg-white dark:bg-background overflow-hidden content-visibility-auto relative border-y border-slate-200 dark:border-white/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12 text-center">
-        <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/20 text-amber-700 dark:text-amber-400 mb-4 text-xs font-bold tracking-wide">
+        <a
+          href={GOOGLE_MAPS_LINK}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/20 hover:border-amber-400 text-amber-700 dark:text-amber-400 mb-4 text-xs font-bold tracking-wide transition-colors"
+        >
           <div className="flex items-center gap-0.5">
             {[...Array(5)].map((_, i) => (
               <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
             ))}
           </div>
-          <span>Google Doğrulanmış Müşteri Puanı: 5.0 / 5.0 · 16 Yorum</span>
-        </div>
+          <span>Google İşletme Puanı: {GOOGLE_AVERAGE_RATING} / 5.0 · {GOOGLE_TOTAL_REVIEW_COUNT} Yorum</span>
+          <ExternalLink className="w-3 h-3 ml-0.5" />
+        </a>
 
         <h2 className="text-3xl md:text-5xl font-display font-bold text-secondary dark:text-white mb-4">
           Bizi Tercih Eden <span className="text-primary">Müşterilerimiz</span>
         </h2>
         <p className="text-gray-700 dark:text-slate-300 max-w-2xl mx-auto font-medium mb-6">
-          Müşteri memnuniyetini %100 oranında tutmayı hedefliyoruz. İşimizi şansa bırakmıyoruz, Bursa&apos;nın her noktasına kaliteyi asansörle ulaştırıyoruz.
+          Google Haritalar işletme profilimizde yer alan gerçek müşteri değerlendirmelerimiz. Tüm yorumları doğrudan Google İşletme sayfamızdan inceleyebilir veya deneyiminizi paylaşabilirsiniz.
         </p>
 
         {/* Google Doğrudan 5 Yıldız & Yorum Yap Butonu */}

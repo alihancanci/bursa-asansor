@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { DISTRICTS } from '@/data';
-import { BLOG_POSTS } from '@/data/blog';
+import { BLOG_POSTS, parseBlogDateToIso } from '@/data/blog';
 import BlogPostClient from './BlogPostClient';
 
 type Props = {
@@ -44,7 +44,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: snippetDescription,
       type: 'article',
       url: `https://bursakiralikasansor.com/blog/${post.slug}`,
-      publishedTime: post.date,
+      publishedTime: parseBlogDateToIso(post.date),
+      modifiedTime: post.updatedAt ? `${post.updatedAt}T12:00:00+03:00` : parseBlogDateToIso(post.date),
       authors: [post.author],
     },
     twitter: {
@@ -63,13 +64,10 @@ export default async function BlogPost({ params }: Props) {
     notFound();
   }
 
-  let isoDate = "2026-04-01T09:00:00.000Z";
-  if (post.date) {
-    const d = new Date(post.date);
-    if (!isNaN(d.getTime())) {
-      isoDate = d.toISOString();
-    }
-  }
+  const publishedIso = parseBlogDateToIso(post.date);
+  const modifiedIso = post.updatedAt
+    ? `${post.updatedAt}T12:00:00+03:00`
+    : publishedIso;
 
   const mentionedDistricts = DISTRICTS.filter(
     (d) => d.slug !== "bursa-merkez" && (post.content.includes(d.name) || post.title.includes(d.name))
@@ -106,8 +104,8 @@ export default async function BlogPost({ params }: Props) {
           "name": "Bursa Kiralık Asansör CNC Evden Eve Nakliyat",
           "logo": { "@type": "ImageObject", "url": "https://bursakiralikasansor.com/icon.png", "width": 512, "height": 512 }
         },
-        "datePublished": isoDate,
-        "dateModified": "2026-12-20T12:00:00.000Z",
+        "datePublished": publishedIso,
+        "dateModified": modifiedIso,
         "image": imageUrl,
         "about": [
           { "@type": "Thing", "name": post.keywords?.[0] || post.category },

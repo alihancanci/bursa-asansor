@@ -96,12 +96,12 @@ export default function HomePageClient() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-5 inline-flex items-center gap-2 rounded-xl bg-white/95 px-4 py-2.5 text-sm font-bold text-slate-900 shadow-sm hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-                aria-label="Google İşletme Profilimizi açın: 5 üzerinden 5.0 yıldız, 16 yorum"
+                aria-label="Google İşletme Profilimizi açın: 5 üzerinden 5.0 yıldız, 28 yorum"
               >
                 <span className="inline-flex text-amber-500" aria-hidden="true">
                   {Array.from({ length: 5 }, (_, index) => <Star key={index} className="h-4 w-4 fill-current" />)}
                 </span>
-                <span>Google’da 5.0 / 5 · 16 yorum</span>
+                <span>Google’da 5.0 / 5 · 28 yorum</span>
                 <ExternalLink className="h-3.5 w-3.5 text-slate-500" aria-hidden="true" />
               </a>
 
@@ -523,7 +523,7 @@ export default function HomePageClient() {
                 <div className="font-semibold text-slate-100">{t('features.f2_title', 'Kesintisiz')}<br />Hizmet</div>
               </div>
               <div className="bg-primary p-6 rounded-3xl shadow-lg text-center transform translate-y-8">
-                <div className="text-4xl font-display font-black text-white mb-2">%100</div>
+                <div className="text-4xl font-display font-black text-white mb-2">Tam</div>
                 <div className="font-semibold text-white/90" dangerouslySetInnerHTML={{ __html: t('home.operator_control', 'Operatör<br/>Kontrolü') }} />
               </div>
               <div className="bg-white dark:bg-navy-light p-6 rounded-3xl shadow-lg border border-border dark:border-white/10 text-center">
@@ -535,8 +535,8 @@ export default function HomePageClient() {
                 <div className="font-semibold text-secondary dark:text-white" dangerouslySetInnerHTML={{ __html: t('home.free_appraisal', 'Ücretsiz<br/>Ekspertiz') }} />
               </div>
               <div className="bg-secondary p-6 rounded-3xl shadow-lg text-center">
-                <div className="text-4xl font-display font-black text-white mb-2">Sıfır</div>
-                <div className="font-semibold text-slate-100" dangerouslySetInnerHTML={{ __html: t('home.customer_sat', 'Hasar<br/>Garantisi') }} />
+                <div className="text-4xl font-display font-black text-white mb-2">Özenli</div>
+                <div className="font-semibold text-slate-100" dangerouslySetInnerHTML={{ __html: t('home.customer_sat', 'Dış Cephe<br/>Taşıma') }} />
               </div>
             </div>
           </div>

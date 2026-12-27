@@ -83,7 +83,7 @@ export const DISTRICT_FIELD_PROOF: Record<string, DistrictFieldProof> = {
         src: "/images/references/bursa-asansorlu-nakliyat-uygulamalari-referans-4.jpg",
         alt: "Osmangazi Demirtaş marangozlu asansörlü evden eve nakliyat",
         title: "Demirtaş & Emek Komple Evden Eve Nakliyat",
-        caption: "Balonlu ambalaj, marangoz montajı ve dış cephe asansörlü sıfır hasar ev taşıma.",
+        caption: "Balonlu ambalaj, marangoz montajı ve dış cephe asansörlü özenli ev taşıma.",
       },
     ],
     neighborhoodMatrix: [

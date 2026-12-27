@@ -5,6 +5,8 @@ export interface BlogPost {
   excerpt: string;
   content: string; // HTML string
   date: string;
+  updatedAt?: string;
+  updatedDisplay?: string;
   readTime: string;
   category: string;
   author: string;
@@ -14,6 +16,35 @@ export interface BlogPost {
   faqs?: { q: string; a: string }[];
 }
 
+const TR_MONTHS: Record<string, string> = {
+  Ocak: "01",
+  Şubat: "02",
+  Mart: "03",
+  Nisan: "04",
+  Mayıs: "05",
+  Haziran: "06",
+  Temmuz: "07",
+  Ağustos: "08",
+  Eylül: "09",
+  Ekim: "10",
+  Kasım: "11",
+  Aralık: "12",
+};
+
+export function parseBlogDateToIso(dateStr: string): string {
+  if (/^\d{4}-\d{2}-\d{2}/.test(dateStr)) {
+    return `${dateStr.slice(0, 10)}T09:00:00+03:00`;
+  }
+  const parts = dateStr.trim().split(/\s+/);
+  if (parts.length === 3) {
+    const day = parts[0].padStart(2, "0");
+    const month = TR_MONTHS[parts[1]] ?? "04";
+    const year = parts[2];
+    return `${year}-${month}-${day}T09:00:00+03:00`;
+  }
+  return "2026-04-01T09:00:00+03:00";
+}
+
 export const BLOG_POSTS: BlogPost[] = [
   {
     id: "1",
@@ -21,6 +52,8 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "2027 Evden Eve Nakliyat Rehberi: Fiyatlar ve Dikkat Edilmesi Gerekenler",
     excerpt: "Evden eve nakliyat sürecinde maliyetleri nasıl düşürebilirsiniz? 2027 yılı güncel nakliye fiyatları, asansörlü taşıma avantajları ve doğru firma seçimi için kapsamlı rehber.",
     date: "24 Mart 2026",
+    updatedAt: "2026-12-26",
+    updatedDisplay: "Aralık 2026 (2027 Sezonu Güncellemesi)",
     readTime: "6 dk okuma",
     category: "Nakliyat Rehberi",
     author: "Bursa Kiralık Asansör ve Evden Eve Nakliyat Ekibi",
@@ -42,8 +75,8 @@ export const BLOG_POSTS: BlogPost[] = [
         <li><strong>Ek Hizmetler (Paketleme ve Montaj):</strong> Eşyaların güvenli bir şekilde demonte edilip balonlu patpat ve kraft koruyucu malzemelerle sarılması taşımanın seyrini değiştirir. Özellikle beyaz eşya ve büyük mobilyalar (gardırop vb.) için uzman marangoz desteği almanız faydalı olacaktır.</li>
       </ul>
 
-      <h3>Neden Garantili ve Kurumsal Firmalarla Çalışmalısınız?</h3>
-      <p>Merdiven altı firmalarla çalışmak, kısa vadede tasarruf sağlasa da eşyalarınızın (%100 hasarsız taşıma vaadine rağmen) hasar görmesi durumunda karşınızda muhatap bulamamanıza neden olabilir. Sitemizin ana sayfasındaki <a href="/#map" class="text-primary font-semibold hover:underline">Hizmet Ağımız</a> haritasından da görebileceğiniz üzere, Bursa'nın tüm ilçelerine profesyonel ve garantili hizmet veriyoruz. Değerli elektronik eşyalarınız ve mobilyalarınız uzman ellere emanet.</p>
+      <h3>Neden Özmal Ekipmanlı ve Yerel Firmalarla Çalışmalısınız?</h3>
+      <p>Kayıt dışı çalışan ekipler kısa vadede tasarruf gibi görünse de eşyalarınızın zarar görmesi durumunda karşınızda muhatap bulamamanıza neden olabilir. Sitemizin ana sayfasındaki <a href="/#map" class="text-primary font-semibold hover:underline">Hizmet Ağımız</a> haritasından da görebileceğiniz üzere, Bursa'nın tüm ilçelerine bakımlı ekipman ve deneyimli kadroyla hizmet veriyoruz.</p>
 
       <h2>Paketleme Konusunda Altın Kurallar</h2>
       <p>Doğru <strong>eşya paketleme</strong> teknikleri kullanıldığında kırılma riski sıfıra yaklaşır:</p>
@@ -53,7 +86,7 @@ export const BLOG_POSTS: BlogPost[] = [
         <li><strong>Ağır Kolileri Küçültün:</strong> Genellikle kitaplar büyük kolilere doldurulur ve taşınması çok güçleşir. Kitapları her zaman küçük kolilere paylaştırın.</li>
       </ol>
       
-      <p class="mt-6 border-l-4 border-primary pl-4 py-2 bg-slate-50 dark:bg-slate-800/50 italic text-slate-700 dark:text-slate-300">Özetle, evden eve nakliyat 2027 yılında şansa bırakılmayacak kadar teferruatlı bir iştir. Doğru fiyat araştırması ve asansörlü sistemlere sahip kurumsal bir taşıma firması seçerek işinizi garantiye alın!</p>
+      <p class="mt-6 border-l-4 border-primary pl-4 py-2 bg-slate-50 dark:bg-slate-800/50 italic text-slate-700 dark:text-slate-300">Özetle, evden eve nakliyat 2027 yılında aceleye getirilmeyecek kadar detaylı bir organizasyondur. Doğru fiyat araştırması ve dış cephe asansörlü sistemlere sahip yerel bir taşıma ekibi seçerek süreci rahatça tamamlayabilirsiniz.</p>
     `
   },
   {
@@ -81,7 +114,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <h3>Asansörlü Taşımacılığın Başlıca Avantajları</h3>
       <ul class="list-disc pl-5 mt-4 space-y-3">
-        <li><strong>%100 Eşya Güvenliği:</strong> Merdiven dairesinden taşınan çok büyük koltuk takımlarının (örneğin beyaz renkli veya oymalı eşyaların) duvarlara ve korkuluklara sürtünerek zarar görmesi an meselesidir. Asansör kabini geniş ve sabittir.</li>
+        <li><strong>Yüksek Eşya Güvenliği:</strong> Merdiven dairesinden taşınan çok büyük koltuk takımlarının (örneğin beyaz renkli veya oymalı eşyaların) duvarlara ve korkuluklara sürtünerek zarar görmesi sık yaşanır. Asansör sepeti geniş ve dengelidir.</li>
         <li><strong>Komşuları Rahatsız Etmeme:</strong> Apartmanın asansörünü bir gün boyunca iptal etmek veya merdiven boşluğunda eko yapan taşıma sesleri komşuluk ilişkilerini zedeler. Dışarıdan sistem (mobil asansör cihazı) sessiz ve binadan bağımsızdır.</li>
         <li><strong>Personel Yorgunluğunu Sıfırlama:</strong> Yorulan insanın hata yapma (eşya düşürme vb.) ihtimali artar. Makineler yorulmaz, eşyanızın yere çakılma riskini bitiriririz. Sistemlerimizde operatör başından hiç ayrılmaz.</li>
         <li><strong>Şantiye İhtiyaçları:</strong> Sadece ev taşıma da değil; yüksek katlardaki inşaat projelerinde moloz atımı (<a href="/bursa-merkez-moloz-indirme-asansoru" class="text-primary font-semibold hover:underline">Moloz indirme</a>) veya yeni alınan camların (örneğin <a href="/bursa-merkez-cam-ve-pencere-tasima-asansoru" class="text-primary font-semibold hover:underline">cephe camı taşıma</a>) transferi saatler değil dakikalar sürer.</li>
@@ -169,6 +202,8 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Eşya Taşıma Asansörü Kaçıncı Kata Kadar Çıkar? (15. Kat)",
     excerpt: "Kiralık eşya taşıma asansörü kaçıncı kata kadar çıkar? 2. kattan 15. kata (45-50 metre) mobil dış cephe nakliyat asansörü kat tablosu, rüzgar toleransı ve kurulum şartları.",
     date: "28 Mart 2026",
+    updatedAt: "2026-12-27",
+    updatedDisplay: "Aralık 2026",
     readTime: "7 dk okuma",
     category: "Lojistik & Teknoloji",
     author: "Bursa Kiralık Asansör ve Evden Eve Nakliyat Ekibi",
@@ -230,13 +265,13 @@ export const BLOG_POSTS: BlogPost[] = [
       <h3>Kapasite ve Yükseklik Limitleri (15. Kat / 45-50 Metre Gerçeği)</h3>
       <p>Türkiye'de ve Avrupa'da profesyonel dış cephe nakliyat asansörleri 2. kattan 15. kata kadar güvenli hizmet verebilecek şekilde tasarlanmıştır. Ortalama 45–50 metre teleskopik bom uzunluğuna sahip bu makineler, <a href="/gursu-kiralik-asansor" class="text-primary font-semibold hover:underline">Gürsu asansör kiralama</a> dahil tüm çok katlı konut ve şantiye malzeme sevkiyatlarında standart olarak kullanılır.</p>
       
-      <p>Biz, Bursa genelinde iş ve müşteri güvenliğini %100 oranında garanti edebildiğimiz, rüzgar ve zemin statiği sınırları içinde en yüksek emniyeti sunan <strong>15. kata (yaklaşık 45-50 metreye) kadar çıkabilen</strong> son teknoloji hidrolik araçlarla hizmet veriyoruz. Komple taşınma talepleriniz için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa asansörlü evden eve nakliyat</a> sayfamızı da inceleyebilirsiniz.</p>
+      <p>Biz, Bursa genelinde rüzgar ve zemin statiği sınırları içinde güvenli çalışma imkânı sunan <strong>15. kata (yaklaşık 45-50 metreye) kadar çıkabilen</strong> periyodik bakımlı hidrolik araçlarla hizmet veriyoruz. Komple taşınma talepleriniz için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa asansörlü evden eve nakliyat</a> sayfamızı da inceleyebilirsiniz.</p>
 
       <h3>Rüzgâr Hızı ve Fizik Kuralları (Emniyet Limitleri)</h3>
       <p>Yerden 45 metre yüksekte hava akımları, zemine kıyasla çok daha serttir. <strong>Dış cephe asansörü</strong> platformu açıldığında bir yelken görevi görür. Özellikle rüzgâr alan sahil kesimlerinde (<a href="/mudanya-kiralik-asansor" class="text-primary font-semibold hover:underline">Mudanya kiralık asansör</a>), yüksek katlı sitelerde (<a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör</a>) ve eğimli yamaçlarda (<a href="/yildirim-kiralik-asansor" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör</a>) iş güvenliği limitleri titizlikle uygulanır:</p>
       <ul class="list-disc pl-5 mt-4 space-y-2">
         <li><strong>Güvenli Rüzgar Limitleri:</strong> Sistem, saniyede 10-12 metreden esen rüzgarlara kadar stabilitesini korur. Bu limitin üzerinde makine kullanılmaz, fırtınanın dinmesi beklenir.</li>
-        <li><strong>Ağırlık Dağılımı:</strong> Bom ne kadar yükseğe açılırsa, sepetin taşıyabileceği maksimum yük o kadar düşer (Momentum prensibi). 3. katta 400 kg taşıyan bir sepet, 15. kata ulaştığında makine sağlığı için maksimum 200-250 kg yük ile gönderilmelidir. <a href="/osmangazi-kiralik-asansor" class="text-primary font-semibold hover:underline">Operatör belgesi</a> sahibi uzmanlarımız bu hesaplamaları milimetrik yapar.</li>
+        <li><strong>Ağırlık Dağılımı:</strong> Bom ne kadar yükseğe açılırsa, sepetin taşıyabileceği maksimum yük o kadar düşer (Momentum prensibi). 3. katta 400 kg taşıyan bir sepet, 15. kata ulaştığında makine sağlığı için maksimum 200-250 kg yük ile gönderilmelidir. <a href="/osmangazi-kiralik-asansor" class="text-primary font-semibold hover:underline">Osmangazi kiralık asansör</a> sahasındaki deneyimli operatörlerimiz bu yük dağılımını titizlikle kontrol eder.</li>
       </ul>
 
       <h2>Balkon veya Pencere Uygunluğu</h2>
@@ -261,6 +296,8 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Ev Taşıma Vinci & Eşya Taşıma Vinci Kiralama (2027 Farkı)",
     excerpt: "Bursa ev taşıma vinci (mobil eşya taşıma asansörü) ile sepetli vinç farkı nedir? 15. kata 25 dk kurulum, güvenlik ve 2027 saatlik kiralama karşılaştırması.",
     date: "29 Mart 2026",
+    updatedAt: "2026-12-26",
+    updatedDisplay: "Aralık 2026 (2027 Güncellemesi)",
     readTime: "8 dk okuma",
     category: "Lojistik & Teknoloji",
     author: "Bursa Kiralık Asansör ve Evden Eve Nakliyat Ekibi",
@@ -274,7 +311,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     content: `
       <div class="bg-blue-50 dark:bg-blue-950/30 border-l-4 border-primary p-5 rounded-r-xl my-6">
-        <p class="mb-3 font-medium"><strong>Kısa Yanıt:</strong> Halk arasında <strong>ev taşıma vinci</strong>, <strong>eşya taşıma vinci</strong> veya <strong>evden eve vinç</strong> olarak aranan raylı dış cephe mobil asansörümüz; ev eşyası, mobilya, cam balkon, alçıpan, parke ve çuvallı moloz çıkarımında klasik halatlı/sepetli vinçlere göre <strong>%50 daha ekonomik ve sallantısız olduğu için %100 daha güvenlidir</strong>. Bursa genelinde 15. kata 25 dakikada operatörlü kurulum yapıyoruz:</p>
+        <p class="mb-3 font-medium"><strong>Kısa Yanıt:</strong> Halk arasında <strong>ev taşıma vinci</strong>, <strong>eşya taşıma vinci</strong> veya <strong>evden eve vinç</strong> olarak aranan raylı dış cephe mobil asansörümüz; ev eşyası, mobilya, cam balkon, alçıpan, parke ve çuvallı moloz çıkarımında klasik halatlı/sepetli vinçlere göre <strong>çok daha ekonomik ve sallantısız olduğu için daha güvenlidir</strong>. Bursa genelinde 15. kata 25 dakikada operatörlü kurulum yapıyoruz:</p>
         <div class="flex flex-wrap gap-3 pt-1">
           <a href="/" class="inline-block bg-primary text-white text-sm font-bold px-4 py-2 rounded-lg hover:bg-orange-600 transition-colors">Saatlik Ev Taşıma Vinci / Asansör Kirala</a>
           <a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="inline-block bg-orange-600 text-white text-sm font-bold px-4 py-2 rounded-lg hover:bg-orange-700 transition-colors">2027 Saatlik Kiralama Rehberi</a>
@@ -335,6 +372,8 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Asansörlü Nakliyat Zorunlu mu? Bina Asansörü Cezası 2027",
     excerpt: "Asansörlü nakliyat zorunlu mu, bina asansöründe eşya taşımak yasak mı? 2027 yönetici kapatma hakkı, yük taşıma cezası ve 30 dk dış cephe asansörü çözümü.",
     date: "30 Mart 2026",
+    updatedAt: "2026-12-26",
+    updatedDisplay: "Aralık 2026 (2027 Güncellemesi)",
     readTime: "6 dk okuma",
     category: "Taşınma Planlaması",
     author: "Bursa Kiralık Asansör ve Evden Eve Nakliyat Ekibi",
@@ -458,7 +497,7 @@ export const BLOG_POSTS: BlogPost[] = [
     keywords: ["ücretsiz ekspertiz", "ücretsiz keşif", "yerinde keşif bursa", "asansörlü evden eve nakliyat keşif", "sürpriz maliyet yok", "stres olmadan taşınmak"],
     faqs: [
       { q: "Ücretsiz ekspertiz ne işe yarar?", a: "Uzman personelimiz adresinize gelerek eşyalarınızın hacmini, asansörün kurulacağı cepheyi ve rüzgar durumunu inceler. Böylece taşınma günü aksilik ve ekstra fiyat çıkmaz." },
-      { q: "Ekspertiz için ücret talep ediliyor mu?", a: "Hayır. Bursa Kiralık Asansör ve Evden Eve Nakliyat olarak tüm Bursa ilçelerinde ekspertiz hizmetimizi %100 ücretsiz olarak sunuyoruz." }
+      { q: "Ekspertiz için ücret talep ediliyor mu?", a: "Hayır. Bursa Kiralık Asansör ve Evden Eve Nakliyat olarak Bursa ilçelerinde ön keşif ve cephe değerlendirmesini tamamen ücretsiz sunuyoruz." }
     ],
     content: `
       <h2>Taşınma Stresini Sıfıra İndirmenin Sırrı: Ücretsiz Ekspertiz</h2>
@@ -480,18 +519,18 @@ export const BLOG_POSTS: BlogPost[] = [
       <ul class="list-disc pl-5 mt-4 space-y-2">
         <li><strong>Zaman Tasarrufu:</strong> Taşınma günü asansör nereye kurulacak sokağı kim kapatacak kargaşası yaşanmaz, operasyon en hızlı şekilde başlar.</li>
         <li><strong>Uzman Paketleme Ekibi:</strong> Eksperimiz değerli ve kırılgan eşyalarınızı not ederek özel paketleme ekibimizi yönlendirir.</li>
-        <li><strong>%100 Memnuniyet:</strong> Amacımız süreci başından sonuna şeffaf bir şekilde yönetip, yeni evinizin anahtarını gülümseyerek açmanızı sağlamaktır.</li>
+        <li><strong>Şeffaf Süreç Yönetimi:</strong> Amacımız süreci başından sonuna açık bir şekilde yönetip, yeni evinizin anahtarını huzurla açmanızı sağlamaktır.</li>
       </ul>
 
-      <p class="mt-6 border-l-4 border-primary pl-4 py-2 bg-slate-50 dark:bg-slate-800/50 italic text-slate-700 dark:text-slate-300">Stres dolu bir güne "Hayır" demek ve bütçenizi önceden garantilemek istiyorsanız, taşıma gününden en az 5-7 gün önce bizleri arayıp ücretsiz ekspertiz randevunuzu hemen oluşturabilirsiniz. Bursa'nın her ilçesine keşif ağımız aktiftir!</p>
+      <p class="mt-6 border-l-4 border-primary pl-4 py-2 bg-slate-50 dark:bg-slate-800/50 italic text-slate-700 dark:text-slate-300">Son dakika fiyat sürprizlerine "Hayır" demek ve bütçenizi önceden netleştirmek istiyorsanız, taşıma gününden birkaç gün önce bizi arayıp ücretsiz keşif randevunuzu oluşturabilirsiniz.</p>
     `
   },
   {
     id: "evden-eve-tasinma-rehberi",
     slug: "bursa-evden-eve-tasinma-rehberi-stressiz-nakliyat",
     title: "Ev Taşınma Hazırlığı: Stressiz Kolileme ve Planlama İpuçları",
-    excerpt: "Ev değiştirmek yorucu mu geliyor? Taşınma öncesi kolileme, eşya ayıklama ve bina hazırlığını sıfır hasar ve sıfır stresle tamamlamanın pratik adımlarını derledik.",
-    date: "2026-03-25",
+    excerpt: "Ev değiştirmek yorucu mu geliyor? Taşınma öncesi kolileme, eşya ayıklama ve bina hazırlığını çiziksiz ve sakin biçimde tamamlamanın pratik adımlarını derledik.",
+    date: "25 Mart 2026",
     author: "Bursa Kiralık Asansör ve Evden Eve Nakliyat Ekibi",
     readTime: "6 dk okuma",
     category: "Taşınma Rehberi",
@@ -524,6 +563,8 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Asansörlü Taşımacılık Nedir? 15. Kat Kurulum Şartları 2027",
     excerpt: "Asansörlü taşımacılık ve dış cephe ev taşıma asansörü hangi binalara kurulur? 2027 sokak mesafesi, balkon ölçüsü, 15. kat sınırı ve kurulum rehberi.",
     date: "07 Nisan 2026",
+    updatedAt: "2026-12-26",
+    updatedDisplay: "Aralık 2026 (2027 Güncellemesi)",
     author: "Bursa Kiralık Asansör CNC Saha Ekibi",
     readTime: "8 dk okuma",
     category: "Lojistik & Teknoloji",
@@ -647,7 +688,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "10 Nisan 2026",
     readTime: "6 dk okuma",
     category: "Nakliyat Rehberi",
-    author: "Bursa Kiralık Asansör SüperSEO Editörü",
+    author: "Bursa Kiralık Asansör CNC Saha Ekibi",
     image: "/images/service-abstract.png",
     metaDescription: "Bursa'da en ucuz nakliyat firmalarını seçmenin gizli maliyetleri. Sürpriz asansör ücreti, çizilen eşyalar ve acemi nakliyeci tuzaklarından nasıl korunursunuz?",
     keywords: ["en ucuz nakliyat bursa", "ucuz nakliyat fiyatları", "bursa ev taşıma hataları", "asansör ekstra ücret", "güvenilir nakliyat bursa", "ucuz evden eve", "sürpriz nakliye ücreti"],
@@ -664,8 +705,8 @@ export const BLOG_POSTS: BlogPost[] = [
       <h3>2. "Sözde" Güvenlik ve Çizilen Beyaz Eşyalar</h3>
       <p>Pek çok firma "eşyalarınız güvende" dese de, profesyonel paketleme yapılmadığı sürece bu sözlerin bir karşılığı yoktur. Gerçek bir firma, profesyonel <a href="/osmangazi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Osmangazi evden eve nakliyat</a> veya <a href="/nilufer-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Nilüfer nakliyat</a> operasyonlarında, tüm beyaz eşyaları (Buzdolabı, çamaşır makinesi) koruyucu balonlu naylonlarla sarar. Sokak arası hamallarla çalışan "ucuz firmalar", koruma malzemesi kullanmadığı için 2.000 TL tasarruf edeyim derken 40.000 TL'lik buzdolabınızdan olursunuz.</p>
 
-      <h3>3. Mutabakatsız ve Belgesiz İş Yapmak</h3>
-      <p>Taşınma günü yaşanabilecek bir anlaşmazlıkta elinizde resmi bir belge yoksa hiçbir hak iddia edemezsiniz. Profesyonel nakliyat şirketleri taşıma başından sonuna kadar sizi yasal olarak garanti altına alan evraklarla çalışır.</p>
+      <h3>3. Hizmet Kapsamını Önceden Netleştirmemek</h3>
+      <p>Taşınma öncesinde hangi işlerin (dış cephe asansörü, marangoz söküm-kurulumu, beyaz eşya ambalajı ve kat bilgileri) ücrete dahil olduğunu baştan yazılı mesaj veya keşifle netleştirmemek taşınma sabahı tartışmalara yol açar. Güvenilir yerel firmalar tüm kapsamı ve net ücreti iş başlamadan önce açıkça paylaşır.</p>
 
       <h2>Ucuz İşçilik, Kötü Montaj Demektir</h2>
       <p>Nakliyat sadece "eşyayı kamyona taşımak" değildir. Özellikle yatak odası dolabı ve TV üniteleri gibi modüler parçaların sökülüp yeni evde terazide tekrar kurulması marangozluk becerisi gerektirir. Piyasadan günlük toplanan personeller, mobilyalarınızın menteşe kısımlarını yalama yapar, dolap kapaklarınız bir daha asla tam kapanmaz.</p>
@@ -673,7 +714,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <div class="bg-primary/10 border-l-4 border-primary p-6 rounded-r-xl mt-8 mb-6">
         <h4 class="text-lg font-bold text-secondary dark:text-white mb-2">Peki Ne Yapmalısınız?</h4>
         <p class="text-slate-700 dark:text-slate-300">
-          Riski sıfırlamak için, işlemi başından sonuna kadar <a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">fiks fiyat garantisi</a> ile sunan ve <strong>kendine ait asansör filosu bulunan</strong> kurumsal firmalarla çalışmalısınız. Detaylı keşif ve %100 güvenli taşıma sözü için hemen <a href="https://wa.me/905056080700" class="text-primary font-bold hover:underline">WhatsApp Üzerinden Teklif Alın (0505 608 07 00)</a>.
+          Sürpriz yaşamamak için, işlemi başından sonuna kadar <a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">baştan konuşulan net fiyatla</a> sunan ve <strong>kendine ait asansör filosu bulunan</strong> yerel firmalarla çalışmalısınız. Ön keşif ve net fiyat teklifi için hemen <a href="https://wa.me/905056080700" class="text-primary font-bold hover:underline">WhatsApp Üzerinden Teklif Alın (0505 608 07 00)</a>.
         </p>
       </div>
     `
@@ -686,7 +727,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "11 Nisan 2026",
     readTime: "7 dk okuma",
     category: "Güvenlik & İnternet",
-    author: "Bursa Kiralık Asansör SüperSEO Editörü",
+    author: "Bursa Kiralık Asansör CNC Saha Ekibi",
     image: "/images/references/bursa-mobil-asansor-kiralama-referans-1.jpg",
     metaDescription: "Armut ve benzeri sitelerdeki kapora dolandırıcılığına dikkat! Bursa'da güvenilir nakliyat firması seçme yöntemleri ve dolandırıcılardan korunma rehberi.",
     keywords: ["nakliye dolandırıcılığı", "kapora dolandırıcıları", "armut nakliyat şikayet", "güvenilir nakliyat firması bursa", "bursa kiralık asansör şikayet", "nakliyat tavsiye bursa"],
@@ -722,14 +763,14 @@ export const BLOG_POSTS: BlogPost[] = [
     id: "9",
     slug: "merdivenden-ev-tasima-devri-bitti-dis-cephe-asansoru-avantajlari",
     title: "Merdivenden Ev Taşıma Devri Bitti: Eşyalarınız Neden Dış Cephe Asansörü ile Taşınmalı?",
-    excerpt: "Hamal gücüyle merdivenden çıkartılan eşyalarınızın %90'ının neden çizildiğini hiç düşündünüz mü? Eski tip nakliyeyi unutturacak devrim: Dış Cephe (Mobil) Asansörleriyle %100 Hasarsız Taşımacılık.",
+    excerpt: "Merdivenden insan gücüyle indirilen büyük mobilya ve beyaz eşyaların neden sıkça çizildiğini inceledik. Dış cephe mobil asansörleriyle güvenli ve hızlı taşıma rehberi.",
     date: "12 Nisan 2026",
     readTime: "5 dk okuma",
     category: "Lojistik & Teknoloji",
-    author: "Bursa Kiralık Asansör SüperSEO Editörü",
+    author: "Bursa Kiralık Asansör CNC Saha Ekibi",
     image: "/images/references/yuksek-kat-esya-tasima-asansoru-referans-3.jpg",
     metaDescription: "Merdivenden ev taşımanın zararları. Beyaz eşya çizikleri ve mobilya kırıklarını engelleyen en kesin yöntem: Bursa mobil dış cephe kiralık asansörleri.",
-    keywords: ["merdivenden ev taşıma", "cephe asansörü faydaları", "eşyalar neden çizilir", "sıfır hasar nakliyat", "asansörlü evden eve bursa", "eşya taşıma teknikleri"],
+    keywords: ["merdivenden ev taşıma", "cephe asansörü faydaları", "eşyalar neden çizilir", "özenli nakliyat", "asansörlü evden eve bursa", "eşya taşıma teknikleri"],
     content: `
       <h2>Merdiven Dairesinde Yankılanan "Dikkat Et Çarptı!" Sesine Son</h2>
       <p>Eski usul merdiven taşımalarında apartman girişinden üst katlara kadar yükselen <em>"köşeyi kurtar, duvara sürttü"</em> sesleri herkesin tanıdığı bir manzaradır; özellikle yüksek katlı sitelerde <a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör</a> kurulumu bu karmaşayı tamamen bitirir.</p>
@@ -1177,7 +1218,7 @@ export const BLOG_POSTS: BlogPost[] = [
             <tr>
               <td class="font-bold p-4 border border-slate-200 dark:border-slate-700">Eşya & Mobilya Çizilme Riski</td>
               <td class="p-4 border border-slate-200 dark:border-slate-700">Yüksek (Merdiven boşluğu dönüş açıları dar)</td>
-              <td class="p-4 border border-slate-200 dark:border-slate-700 font-bold text-emerald-600">Sıfır Hasar (Doğrudan sepete sabitleme)</td>
+              <td class="p-4 border border-slate-200 dark:border-slate-700 font-bold text-emerald-600">Çok Düşük Risk (Doğrudan sepete sabitleme)</td>
             </tr>
             <tr class="bg-slate-50 dark:bg-slate-800/50">
               <td class="font-bold p-4 border border-slate-200 dark:border-slate-700">Apartman ve Site Yönetim Cezası</td>
@@ -1335,7 +1376,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         q: "Uludağ'dan inen sert rüzgarlarda asansör çalıştırılır mı?",
-        a: "Sistemlerimizde yer alan dijital anemometre (rüzgar ölçer) sayesinde anlık rüzgar hızı takip edilir. 45 km/s hız limitinin altındaki havalarda çift gergili çelik halat sistemiyle %100 güvenli çalışır; fırtına anlarında güvenlik için ara verilir."
+        a: "Sistemlerimizde yer alan dijital anemometre (rüzgar ölçer) sayesinde anlık rüzgar hızı takip edilir. 45 km/s hız limitinin altındaki havalarda çift gergili çelik halat sistemiyle dengeli ve güvenli çalışır; fırtına anlarında güvenlik için ara verilir."
       }
     ],
     content: `
@@ -1404,7 +1445,7 @@ export const BLOG_POSTS: BlogPost[] = [
     id: "mudanya-kiralik-asansor-guzelyali-nakliyat",
     slug: "mudanya-kiralik-asansor-guzelyali-nakliyat",
     title: "Mudanya & Güzelyalı Rüzgarlı Sahil Taşımacılığı Rehberi",
-    excerpt: "Mudanya ve Güzelyalı'da sert deniz poyrazına dayanıklı dış cephe nakliye asansörü. Bademli villalarında ve sahil binalarında sıfır çizik garantisi.",
+    excerpt: "Mudanya ve Güzelyalı'da sert deniz poyrazına dayanıklı dış cephe nakliye asansörü. Bademli villalarında ve sahil binalarında merdiven çiziklerini önleyen taşıma.",
     date: "14 Eylül 2026",
     readTime: "7 dk okuma",
     category: "Lokal Rehber",
@@ -1472,13 +1513,13 @@ export const BLOG_POSTS: BlogPost[] = [
             <tr class="bg-slate-50 dark:bg-slate-800/50">
               <td class="font-bold p-4 border border-slate-200 dark:border-slate-700">Lüks Mobilya & Parke Koruması</td>
               <td class="p-4 border border-slate-200 dark:border-slate-700">Dar merdiven korkuluklarında çizilme riski</td>
-              <td class="p-4 border border-slate-200 dark:border-slate-700">Dışarıdan direkt odaya indirme: Sıfır temas garantisi</td>
+              <td class="p-4 border border-slate-200 dark:border-slate-700">Dışarıdan doğrudan balkona aktarım: İç merdivene temas yok</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <h2>Mudanya'da Kolay ve Garantili Keşif Adımları</h2>
+      <h2>Mudanya'da Hızlı ve Ücretsiz Ön Keşif Adımları</h2>
       <p>Mudanya veya Güzelyalı'da sorunsuz taşınmak için:</p>
       <ol class="list-decimal pl-5 mt-4 space-y-2 mb-6">
         <li>Binanızın deniz veya cadde cephesinden çekilmiş bir fotoğrafını hazırlayın.</li>
@@ -1501,6 +1542,8 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Gürsu Yüksek Kat ve Site Taşımacılığı Saha Rehberi (2027)",
     excerpt: "Gürsu Kurtuluş, Yenidoğan, Zafer ve İstiklal mahallelerinde 15. kata kadar dış cephe kiralık asansör kurulumu, evden eve taşıma ve saatlik kiralama detayları.",
     date: "05 Kasım 2026",
+    updatedAt: "2026-12-26",
+    updatedDisplay: "Aralık 2026 (2027 Güncellemesi)",
     readTime: "6 dk okuma",
     category: "Bölgesel Rehber",
     author: "Bursa Kiralık Asansör ve Evden Eve Nakliyat Ekibi",
@@ -1542,11 +1585,11 @@ export const BLOG_POSTS: BlogPost[] = [
       <ul class="list-disc pl-5 mt-4 space-y-3 mb-6">
         <li><strong>Kurtuluş ve Zafer Mahallesi:</strong> Yeni konut projelerinde site içi peyzaj alanlarına zarar vermeden, geniş erişim açılı teleskopik bomlarımızla 15. kata kadar kurulum yapıyoruz.</li>
         <li><strong>Yenidoğan ve İstiklal Mahallesi:</strong> Yoğun sokak yapısında trafiği engellemeden kompakt araçlarımızla hızlı kurulum gerçekleştiriyor, taşınma süresini 4-5 saatten 1-1.5 saate indiriyoruz.</li>
-        <li><strong>Gürsu Organize Sanayi ve Ticari Alanlar:</strong> Ofis mobilyaları, tekstil makineleri veya yapı malzemelerinin üst katlara güvenli sevkiyatında MYK belgeli operatörlerimizle destek veriyoruz.</li>
+        <li><strong>Gürsu Organize Sanayi ve Ticari Alanlar:</strong> Ofis mobilyaları, tekstil makineleri veya yapı malzemelerinin üst katlara güvenli sevkiyatında deneyimli operatörlerimizle destek veriyoruz.</li>
       </ul>
 
       <h2>Gürsu Kiralık Asansör Fiyatları ve Ev Taşıma Teklifi</h2>
-      <p><a href="/gursu-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gürsu kiralık asansör fiyatları</a>; eşyanın çıkacağı kat yüksekliğine, çalışma süresine (saatlik veya günlük) ve kurulum yapılacak adresin mesafesine göre şeffaf biçimde belirlenir. Komple ev taşıma taleplerinizde ise ücretsiz ekspertiz desteğimizle net fiyat garantisi sunuyoruz.</p>
+      <p><a href="/gursu-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Gürsu kiralık asansör fiyatları</a>; eşyanın çıkacağı kat yüksekliğine, çalışma süresine (saatlik veya günlük) ve kurulum yapılacak adresin mesafesine göre şeffaf biçimde belirlenir. Komple ev taşıma taleplerinizde ise ücretsiz ekspertiz desteğimizle baştan konuşulan net fiyat teklifi sunuyoruz.</p>
 
       <p>Komşu ilçelerimizdeki hizmetlerimiz için <a href="/yildirim-kiralik-asansor" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör</a>, <a href="/osmangazi-kiralik-asansor" class="text-primary font-semibold hover:underline">Osmangazi kiralık asansör</a> ve <a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör</a> sayfalarımızı da inceleyebilirsiniz.</p>
     `

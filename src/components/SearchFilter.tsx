@@ -101,6 +101,17 @@ export function SearchFilter() {
   const [service, setService] = useState(SERVICES[0].slug);
 
   const handleNavigate = () => {
+    const coreDistricts = ["nilufer", "osmangazi", "yildirim", "mudanya", "gursu", "gemlik"];
+    if (district === "bursa-merkez" && service === "kiralik-asansor") {
+      router.push("/");
+      return;
+    }
+    if (
+      ["evden-eve-nakliyat", "evden-eve-asansorlu-nakliyat", "asansorlu-ev-tasima", "asansorlu-komple-ev-tasima", "sehir-ici-nakliye"].includes(service)
+    ) {
+      router.push(coreDistricts.includes(district) ? `/${district}-evden-eve-nakliyat` : "/bursa-evden-eve-nakliyat");
+      return;
+    }
     router.push(`/${district}-${service}`);
   };
 

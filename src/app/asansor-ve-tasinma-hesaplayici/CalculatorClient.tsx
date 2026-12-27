@@ -149,7 +149,7 @@ export default function CalculatorClient() {
       totalBoxes,
       wardrobeBoxes: preset.wardrobeBoxes,
       truckClass,
-      crewText: mode === "elevator_only" ? "MYK Sertifikalı Asansör Operatörü Dahil" : preset.crewText,
+      crewText: mode === "elevator_only" ? "Deneyimli Asansör Operatörü Dahil" : preset.crewText,
       durationText,
     };
   }, [extraCounts, facade, floor, homeSize, mode, street]);

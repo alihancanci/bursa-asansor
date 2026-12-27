@@ -10,8 +10,6 @@ const nextConfig = {
   images: {
     unoptimized: false,
   },
-  // Vercel build-time optimizations (TypeScript)
-  typescript: { ignoreBuildErrors: true },
 
   async redirects() {
     const districts = [

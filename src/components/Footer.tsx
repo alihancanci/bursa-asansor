@@ -80,13 +80,13 @@ export function Footer() {
                     <Star className="w-3.5 h-3.5 fill-amber-400" />
                     <Star className="w-3.5 h-3.5 fill-amber-400" />
                   </div>
-                  <span className="text-xs text-amber-300 font-bold">5.0 / 5.0 · 16 Yorum</span>
+                  <span className="text-xs text-amber-300 font-bold">5.0 / 5.0 · 28 Yorum</span>
                 </div>
                 <span className="text-[11px] text-slate-300 underline group-hover:text-white transition-colors">Yorum Yaz ↗</span>
               </a>
               <div className="bg-white/5 border border-white/10 px-3 py-2 rounded-lg flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-green-400" />
-                <span className="text-xs text-slate-200 font-medium">MYK Sertifikalı Operatör</span>
+                <span className="text-xs text-slate-200 font-medium">Deneyimli Operatör Dahil</span>
               </div>
               <div className="bg-white/5 border border-white/10 px-3 py-2 rounded-lg flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-blue-400" />

@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { DISTRICTS, SERVICES } from '@/data';
-import { FOCUS_DISTRICTS, FOCUS_DISTRICT_SERVICES, BURSA_MERKEZ_B2B_SERVICES, OUTER_KIRALIK_ASANSOR_DISTRICTS } from '@/app/sitemap';
+import { FOCUS_DISTRICTS, FOCUS_DISTRICT_SERVICES, BURSA_MERKEZ_B2B_SERVICES, OUTER_KIRALIK_ASANSOR_DISTRICTS, isCanonicalServiceCombination } from '@/app/sitemap';
 import ServicePageClient from './ServicePageClient';
 
 export const revalidate = 604800; // Sayfaları arka planda haftada 1 kez (7 gün) otomatik yenileyerek taze tutar.
@@ -10,17 +10,19 @@ type Props = {
   params: Promise<{ slug: string }>
 }
 
-// En önemli ilçeleri Build aşamasında önceden oluşturuyoruz (Pre-rendering).
-// Bu hem SEO botları için hem de kullanıcı deneyimi için hızı garanti eder.
+// Yalnızca yönlendirilmeyen aktif/kanonik kombinasyonları build aşamasında önceden oluşturuyoruz;
+// diğer olası kombinasyonlar ISR (revalidate) üzerinden gerektiğinde üretilir.
 export async function generateStaticParams() {
   const params = [];
-  
+
   for (const d of DISTRICTS) {
     for (const s of SERVICES) {
-      params.push({ slug: `${d.slug}-${s.slug}` });
+      if (isCanonicalServiceCombination(d.slug, s.slug)) {
+        params.push({ slug: `${d.slug}-${s.slug}` });
+      }
     }
   }
-  
+
   return params;
 }
 
