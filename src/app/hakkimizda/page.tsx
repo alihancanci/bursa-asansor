@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
-import { DISTRICTS } from '@/data';
 import { getCanonicalUrl } from '@/lib/seo';
+import { getOrganizationSchema } from '@/lib/schema';
 import AboutPageClient from './AboutPageClient';
 
 export const metadata: Metadata = {
@@ -52,53 +52,11 @@ export default function AboutPage() {
           }
         ]
       },
-      {
-        "@type": ["Organization", "LocalBusiness", "MovingCompany"],
-        "@id": "https://bursakiralikasansor.com/#organization",
-        "name": "Bursa Kiralık Asansör CNC Evden Eve Nakliyat",
-        "alternateName": [
-          "Bursa Kiralık Asansör CNC Asansör Kiralama",
-          "Bursa Kiralık Asansör CNC",
-          "Bursa CNC Asansör Kiralama"
-        ],
-        "description": canonicalDescription,
-        "url": "https://bursakiralikasansor.com",
-        "mainEntityOfPage": { "@id": "https://bursakiralikasansor.com/hakkimizda#webpage" },
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://bursakiralikasansor.com/icon.png",
-          "width": 512,
-          "height": 512
-        },
-        "image": "https://bursakiralikasansor.com/opengraph.jpg",
-        "telephone": "+905056080700",
-        "email": "info@bursakiralikasansor.com",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Nilüfer",
-          "addressRegion": "Bursa",
-          "addressCountry": "TR"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 40.1885,
-          "longitude": 29.0610
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "00:00",
-            "closes": "23:59"
-          }
-        ],
-        "areaServed": DISTRICTS.filter((d) => d.slug !== "bursa-merkez").map((district) => ({
-          "@type": "AdministrativeArea",
-          "name": district.name,
-          ...(district.wikidataId ? { "sameAs": `https://www.wikidata.org/wiki/${district.wikidataId}` } : {}),
-          "containedInPlace": { "@type": "City", "name": "Bursa", "addressCountry": "TR" }
-        })),
-        "knowsAbout": [
+      getOrganizationSchema({
+        description: canonicalDescription,
+        mainEntityOfPageId: "https://bursakiralikasansor.com/hakkimizda#webpage",
+        includeAreaServed: true,
+        knowsAbout: [
           "Bursa Kiralık Asansör",
           "Mobil Dış Cephe Asansörü Kiralama",
           "Bursa Evden Eve Nakliyat",
@@ -106,14 +64,7 @@ export default function AboutPage() {
           "Saatlik Eşya Taşıma Asansörü",
           "İnşaat Cephe ve Malzeme Taşıma Asansörü"
         ],
-        "sameAs": [
-          "https://maps.app.goo.gl/W5D6w9hQQ39QvVy29",
-          "https://share.google/7NMadojGkWXunqIYz",
-          "https://www.facebook.com/bursakiralikasansor",
-          "https://www.instagram.com/bursaevdenevetasimaa/",
-          "https://www.tiktok.com/@cnc.asansor"
-        ]
-      }
+      })
     ]
   };
 

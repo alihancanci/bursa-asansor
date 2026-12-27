@@ -1119,7 +1119,7 @@ export const BLOG_POSTS: BlogPost[] = [
         <li><strong>Asansör kaçıncı kata kadar çıkar?</strong> Sistemlerimiz güvenle <strong>15. kata kadar</strong> erişim sağlar. Ayrıntılar için <a href="/blog/kacinci-kata-kadar-cikar" class="text-primary font-semibold hover:underline">mobil asansör kat kapasitesi</a> yazımıza bakın.</li>
         <li><strong>Sokak dar ise ne olur?</strong> Uzmanlarımız ücretsiz keşifte dar sokak konfigürasyonlarını inceler; pek çok zorlu konumda kurulum sağlayabiliyoruz.</li>
         <li><strong>Kötü havada çalışır mı?</strong> Güçlü rüzgar veya yoğun yağış durumunda güvenlik protokolü gereğince işlem ertelenebilir. Operatörümüz kararı anlık olarak verir.</li>
-        <li><strong>Asansörü ben kullanabilir miyim?</strong> Hayır; iş güvenliği kanunları gereği asansörü yalnızca operatör belgeli uzmanımız kullanır.</li>
+        <li><strong>Asansörü ben kullanabilir miyim?</strong> Hayır; iş güvenliği kuralları gereği asansörü yalnızca deneyimli operatörümüz kullanır.</li>
       </ul>
 
       <hr class="my-8 border-slate-200 dark:border-slate-700" />
@@ -1141,7 +1141,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <h2>Sonuç: Profesyonel Destek ile Taşınmak Artık Zor Değil</h2>
       <p>Ev taşımak, doğru planlama ve doğru ekip ile <strong>büyüleyici bir yeni başlangıca</strong> dönüşebilir. Bu rehberdeki adımları takip ederek hem maddi kayıpları hem de stresi minimuma indirebilirsiniz.</p>
 
-      <p>Bursa'nın tüm ilçelerinde <strong>asansörlü evden eve nakliyat ve kiralık asansör</strong> hizmetleri için deneyimli ekibimizle iletişime geçin. Ücretsiz keşif, sabit fiyat garantisi ve 7/24 hizmet anlayışıyla yanınızdayız.</p>
+      <p>Bursa'nın tüm ilçelerinde <strong>asansörlü evden eve nakliyat ve kiralık asansör</strong> hizmetleri için deneyimli ekibimizle iletişime geçin. Ücretsiz keşif, baştan konuşulan net fiyat ve 7/24 hizmet anlayışıyla yanınızdayız.</p>
 
       <div class="bg-primary/10 border-l-4 border-primary p-6 rounded-r-xl mt-8 mb-6">
         <h4 class="text-lg font-bold text-secondary dark:text-white mb-2">Hemen Randevu Alın</h4>
@@ -1435,7 +1435,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <div class="bg-primary/10 border-l-4 border-primary p-6 rounded-r-xl mt-8 mb-6">
         <h4 class="text-xl font-bold text-secondary dark:text-white mb-2">Yıldırım’ın Dik Yokuşlarında Eşyalarınızı Riske Atmayın</h4>
         <p class="text-slate-700 dark:text-slate-300">
-          Teleferik'ten Millet Mahallesi'ne kadar Yıldırım'ın her noktasında güvenli terazi sabitlemeli asansörlerimizle hizmetinizdeyiz. <a href="https://wa.me/905056080700" class="text-primary font-bold hover:underline">WhatsApp'tan hemen ulaşın</a>, sabit fiyat garantisiyle taşınma gününüzü rezerve edin.
+          Teleferik'ten Millet Mahallesi'ne kadar Yıldırım'ın her noktasında güvenli terazi sabitlemeli asansörlerimizle hizmetinizdeyiz. <a href="https://wa.me/905056080700" class="text-primary font-bold hover:underline">WhatsApp'tan hemen ulaşın</a>, baştan konuşulan net fiyatla taşınma gününüzü rezerve edin.
         </p>
       </div>
       <p>Yıldırım ilçemize özel hizmet sayfalarımız: <a href="/yildirim-kiralik-asansor" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör</a>, <a href="/yildirim-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Yıldırım saatlik asansör kiralama</a>, <a href="/yildirim-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör fiyatları</a> ve <a href="/yildirim-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Yıldırım evden eve nakliyat</a>.</p>

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
 import { getCanonicalUrl } from '@/lib/seo';
+import { getOrganizationSchema } from '@/lib/schema';
 import { CTASection } from '@/components/CTASection';
 import { Testimonials } from '@/components/Testimonials';
 import {
@@ -70,22 +71,9 @@ const jsonLd = {
         },
       ],
     },
-    {
-      '@type': ['LocalBusiness', 'MovingCompany'],
-      '@id': 'https://bursakiralikasansor.com/#organization',
-      name: 'Bursa Kiralık Asansör CNC Evden Eve Nakliyat',
-      url: 'https://bursakiralikasansor.com',
-      logo: 'https://bursakiralikasansor.com/icon.png',
+    getOrganizationSchema({
       image: 'https://bursakiralikasansor.com/images/references/bursa-asansorlu-nakliyat-uygulamalari-referans-4.jpg',
-      telephone: '+905056080700',
-      email: 'info@bursakiralikasansor.com',
-      address: {
-        '@type': 'PostalAddress',
-        addressLocality: 'Nilüfer',
-        addressRegion: 'Bursa',
-        addressCountry: 'TR',
-      },
-    },
+    }),
     {
       '@type': 'Service',
       '@id': 'https://bursakiralikasansor.com/bursa-sehirler-arasi-evden-eve-nakliyat#service',

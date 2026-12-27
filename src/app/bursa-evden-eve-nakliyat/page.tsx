@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Image from 'next/image';
 import { getCanonicalUrl } from '@/lib/seo';
+import { getOrganizationSchema } from '@/lib/schema';
 import { CTASection } from '@/components/CTASection';
 import { Testimonials } from '@/components/Testimonials';
 import { 
@@ -67,35 +68,9 @@ const jsonLd = {
         }
       ]
     },
-    {
-      "@type": ["LocalBusiness", "MovingCompany"],
-      "@id": "https://bursakiralikasansor.com/#organization",
-      "name": "Bursa Kiralık Asansör CNC Evden Eve Nakliyat",
-      "url": "https://bursakiralikasansor.com",
-      "logo": "https://bursakiralikasansor.com/icon.png",
-      "image": "https://bursakiralikasansor.com/images/references/bursa-asansorlu-nakliyat-uygulamalari-referans-4.jpg",
-      "telephone": "+905056080700",
-      "email": "info@bursakiralikasansor.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Nilüfer",
-        "addressRegion": "Bursa",
-        "addressCountry": "TR"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 40.1885,
-        "longitude": 29.0610
-      },
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-          "opens": "00:00",
-          "closes": "23:59"
-        }
-      ]
-    },
+    getOrganizationSchema({
+      image: "https://bursakiralikasansor.com/images/references/bursa-asansorlu-nakliyat-uygulamalari-referans-4.jpg",
+    }),
     {
       "@type": "Service",
       "@id": "https://bursakiralikasansor.com/bursa-evden-eve-nakliyat#service",
