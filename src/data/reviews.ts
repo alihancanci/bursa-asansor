@@ -7,7 +7,7 @@ export interface CustomerReview {
 }
 
 // Google İşletme Profilimizde (Bursa Kiralık Asansör CNC Asansör Kiralama) yer alan gerçek yazılı müşteri yorumları
-export const GOOGLE_TOTAL_REVIEW_COUNT = 28;
+export const GOOGLE_TOTAL_REVIEW_COUNT = 29;
 export const GOOGLE_AVERAGE_RATING = "5.0";
 
 export const REVIEWS: CustomerReview[] = [
