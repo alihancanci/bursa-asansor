@@ -100,7 +100,7 @@ export default function WorksPageClient() {
             Saha Çalışmalarımız &amp; 15. Kat Dış Cephe Kurulum Referansları
           </h1>
           <p className="text-xl text-gray-800 dark:text-slate-300 max-w-3xl leading-relaxed">
-            Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu ve Gemlik başta olmak üzere sahada gerçekleştirdiğimiz gerçek <Link href="/" className="text-primary font-bold hover:underline">Bursa kiralık asansör</Link> kurulumları ve <Link href="/bursa-evden-eve-nakliyat" className="text-primary font-bold hover:underline">Bursa evden eve nakliyat</Link> operasyonlarımızdan örnekler.
+            Nilüfer, Mudanya, Osmangazi, Yıldırım, Gürsu ve Gemlik başta olmak üzere sahada gerçekleştirdiğimiz gerçek <Link href="/" className="text-primary font-bold hover:underline">Bursa kiralık asansör</Link> kurulumları ve <Link href="/bursa-evden-eve-nakliyat" className="text-primary font-bold hover:underline">Bursa evden eve asansör ve asansörlü evden eve nakliyat</Link> operasyonlarımızdan örnekler.
           </p>
         </div>
         <h2 className="sr-only">Çalışma Örneklerimiz</h2>

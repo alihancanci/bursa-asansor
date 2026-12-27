@@ -302,7 +302,7 @@ export const BLOG_POSTS: BlogPost[] = [
     category: "Lojistik & Teknoloji",
     author: "Bursa Kiralık Asansör ve Evden Eve Nakliyat Ekibi",
     image: "/images/service-abstract.png",
-    metaDescription: "Bursa ev taşıma vinci (mobil eşya taşıma asansörü) saatlik kiralama ve sepetli vinç farkı: 15. kata 25 dk kurulum, %50 ekonomik: 0505 608 07 00.",
+    metaDescription: "Bursa ev taşıma vinci (mobil eşya taşıma asansörü) saatlik kiralama ve sepetli vinç farkı: 15. kata 25 dk kurulum, ekonomik ve güvenli: 0505 608 07 00.",
     keywords: ["ev taşıma vinci", "eşya taşıma vinç", "evden eve vinç", "asansörlü vinç", "ev taşıma vinç kiralama bursa", "inşaat cephe asansörü", "moloz indirme asansörü"],
     faqs: [
       { q: "Kaç tona kadar malzeme çıkarabilir?", a: "Vinçler tonlarca ağırlığı kaldırabilirken, mobil asansörlerin sepeti yaklaşık 300-400 kg kapasitelidir. Fakat asansörler peşpeşe sürekli tur atarak (seri transfer) günlük tonaja ulaşmada vinçleri yenebilir." },
@@ -381,7 +381,7 @@ export const BLOG_POSTS: BlogPost[] = [
     metaDescription: "Asansörlü nakliyat zorunlu mu, bina asansöründe eşya taşımak yasak mı? 2027 yönetici kapatma hakkı, yük taşıma cezası ve 30 dk dış cephe çözümü.",
     keywords: ["apartman asansöründe eşya taşımak yasak mı", "asansörle eşya taşımak yasak mı", "asansörde eşya taşımak yasak mı", "asansörde yük taşıma cezası", "bina asansöründe eşya taşıma", "asansörlü nakliyat zorunlu mu", "taşınırken asansör zorunlu mu"],
     faqs: [
-      { q: "Apartman asansöründe eşya veya yük taşımanın cezası var mı?", a: "Evet. Site yönetim planına aykırı şekilde yolcu asansöründe eşya taşındığında yönetim idari para cezası kesebilir ve asansörde meydana gelen tüm teknik arıza/bakım masraflarını taşınan kişiye fatura edebilir." },
+      { q: "Apartman asansöründe eşya veya yük taşıma kısıtlaması var mı?", a: "634 Sayılı Kat Mülkiyeti Kanunu'nda doğrudan eşya taşımayı yasaklayan özel bir ceza maddesi bulunmasa da, yönetim planı (KMK m. 28) ve ortak alanları koruma yükümlülüğü (KMK m. 18–19) kapsamında pek çok apartman ve site yönetimi yolcu asansörüyle yük taşınmasını kısıtlayabilmektedir. Taşıma sırasında oluşabilecek teknik arıza veya kabin hasarı giderleri ise zarara sebep olan taraftan talep edilebilir." },
       { q: "Asansörlü nakliyat zorunlu mu?", a: "Yasal olarak devlet tarafından getirilmiş genel bir zorunluluk olmasa da, 3. kat ve üzerindeki çok katlı site ve apartmanların yönetim planlarında bina içi yolcu asansörüyle yük taşınması yasaklandığı için fiilen dış cephe asansörlü nakliyat zorunlu hale gelmektedir." },
       { q: "Yönetici apartmanın asansörünü taşınmaya kapatabilir mi?", a: "Evet. Kat Mülkiyeti Kanunu ve bina yönetim planında 'Yolcu asansöründe yük taşınamaz' hükmü varsa yönetici ve bina görevlisi asansörü taşınmaya kapatma hakkına sahiptir." },
       { q: "Oturduğum ev 2. katta, yine de asansör kurmak mantıklı mı?", a: "Binanızın merdiven boşluğu genişse beden gücüyle taşınabilir. Ancak merdivenler darsa, 2. kat bile olsa büyük mobilyalarınızın hasar görmemesi için asansör kurulması tavsiye edilir." }
@@ -390,7 +390,7 @@ export const BLOG_POSTS: BlogPost[] = [
       
       <div class="bg-red-50 dark:bg-red-950/30 border-l-4 border-red-500 p-6 rounded-r-xl my-8">
         <h3 class="text-xl font-bold mb-2 text-red-700 dark:text-red-400">Kısa Yanıt: Apartman Asansöründe Eşya Taşımak Yasak mı?</h3>
-        <p class="mb-4 text-red-900 dark:text-slate-200"><strong>Evet, bina yönetim planlarının %90'ında yasaktır.</strong> 634 Sayılı Kat Mülkiyeti Kanunu ve site/apartman yönetim planlarına göre; insan (yolcu) taşıma amacıyla tescil edilmiş bina içi asansörlerle ağır mobilya, beyaz eşya ve inşaat malzemesi taşımak yasaktır. Yasağa rağmen taşıma yapıldığında <strong>asansörde yük taşıma cezası</strong> uygulanır ve olası motor/kabin hasarı taşınan kişiye fatura edilir. Bu nedenle 3. kat ve üzeri taşınmalarda <a href="/" class="font-bold underline">Bursa kiralık asansör</a> (dış cephe mobil asansörü) veya <a href="/bursa-evden-eve-nakliyat" class="font-bold underline">Bursa asansörlü evden eve nakliyat</a> tercih edilmelidir.</p>
+        <p class="mb-4 text-red-900 dark:text-slate-200"><strong>Pek çok apartman ve site yönetim planında kısıtlanmaktadır.</strong> 634 Sayılı Kat Mülkiyeti Kanunu&apos;nda doğrudan eşya taşımayı yasaklayan özel bir ceza maddesi bulunmasa da; yönetim planı (KMK m. 28) ve ortak alanlara zarar vermeme yükümlülüğü (KMK m. 18–19) kapsamında insan taşıma amaçlı yolcu asansörleriyle ağır mobilya ve beyaz eşya taşınmasına sıkça izin verilmez. Taşıma sırasında oluşan olası motor veya kabin hasarlarının onarım gideri taşınan taraftan talep edilebilir. Bu nedenle 3. kat ve üzeri taşınmalarda <a href="/" class="font-bold underline">Bursa kiralık asansör</a> (dış cephe mobil asansörü) veya <a href="/bursa-evden-eve-nakliyat" class="font-bold underline">Bursa asansörlü evden eve nakliyat</a> tercih edilmelidir.</p>
         <div class="flex flex-wrap gap-3">
           <a href="/" class="inline-block bg-primary text-white text-sm font-bold px-4 py-2 rounded-lg hover:bg-orange-600 transition-colors">Saatlik Dış Cephe Asansörü Kirala</a>
           <a href="/bursa-merkez-kiralik-asansor-fiyatlari" class="inline-block bg-orange-600 text-white text-sm font-bold px-4 py-2 rounded-lg hover:bg-orange-700 transition-colors">2027 Kiralık Asansör Fiyatları</a>
@@ -416,9 +416,9 @@ export const BLOG_POSTS: BlogPost[] = [
       
       <p>Yönetim planında yolcu asansöründe eşya ve mobilya taşınması yasaklanmışsa:</p>
       <ul class="list-disc pl-5 mt-3 space-y-2">
-        <li><strong>İdari Para Cezası:</strong> Site yönetimi genel kurul kararıyla belirlenen iç ceza tarifesini uygulayabilir.</li>
-        <li><strong>Arıza ve Hasar Tazmini:</strong> Taşıma sırasında asansör motorunun arızalanması, halat aşınması veya kabin içindeki kaplamaların çizilmesi halinde tüm onarım ve servis masrafları doğrudan eşyayı taşıyana rücu edilir.</li>
-        <li><strong>Hukuki Sorumluluk:</strong> Olası bir kazada veya asansörün düşme riskinde doğacak maddi/manevi zararlardan taşıyıcı ve mülk sakini sorumlu tutulur.</li>
+        <li><strong>Yönetim Planı Kısıtlamaları (KMK m. 28):</strong> Site veya apartman yönetim planında yolcu asansörünün yük taşımada kullanılamayacağı belirtilmişse, yönetici ortak alanı koruma amacıyla taşıma sırasında asansörü kapatma yoluna gidebilir.</li>
+        <li><strong>Arıza ve Hasar Tazmini (KMK m. 18–19):</strong> Taşıma sırasında asansör motorunun arızalanması, halat aşınması veya kabin içindeki kaplamaların çizilmesi halinde onarım ve servis masrafları zarara sebep olan taraftan talep edilebilir.</li>
+        <li><strong>Hukuki Sorumluluk:</strong> Olası bir kazada veya aşırı yükleme kaynaklı hasarda doğacak maddi zararlardan taşıyıcı ve ilgili daire sakini sorumlu tutulabilir.</li>
       </ul>
 
       <h2>Tek Çözüm Yolu: Dış Cephe Asansörü Kiralama</h2>
@@ -699,7 +699,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Bursa Kiralık Asansör CNC olarak <a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör</a> ve ilçe nakliyat sahalarında en çok mağduriyet yaratan 5 hatayı aşağıda derledik.</p>
 
       <h3>1. Son Dakika "Asansör Gerekliymiş" Sürprizi (Bait-and-Switch)</h3>
-      <p>En sık rastlanan taktik, telefonda eşyalarınızı dinleyip piyasanın %30 altında fiyat verilmesidir. Taşınma sabahı kamyon kapıya yanaştığında ekip sorumlusu merdivenin dar olduğunu söyleyip dışarıdan ekstra ücretle asansör çağırmak ister; oysa kendi özmal <a href="/" class="text-primary font-semibold hover:underline">Bursa asansör kiralama</a> filosu olan firmalarda asansör kurulumu en baştan planlanır ve fiyata dahildir.</p>
+      <p>En sık rastlanan taktik, telefonda eşyalarınızı dinleyip piyasanın oldukça altında fiyat verilmesidir. Taşınma sabahı kamyon kapıya yanaştığında ekip sorumlusu merdivenin dar olduğunu söyleyip dışarıdan ekstra ücretle asansör çağırmak ister; oysa kendi özmal <a href="/" class="text-primary font-semibold hover:underline">Bursa asansör kiralama</a> filosu olan firmalarda asansör kurulumu en baştan planlanır ve fiyata dahildir.</p>
       <p>O an eşyalar toplanmış ve eski evi boşaltmak zorunda olduğunuz için o astronomik rakamı çaresizce ödersiniz. Bizim sistemimizde ise <a href="/" class="text-primary font-semibold hover:underline">kiralık mobil asansörümüz</a> zaten işin merkezindedir ve fiyatlarımız karşılıklı mutabakatla tamamen sabittir.</p>
 
       <h3>2. "Sözde" Güvenlik ve Çizilen Beyaz Eşyalar</h3>
@@ -791,7 +791,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <ul class="list-decimal pl-5 mt-4 mb-6 space-y-2">
         <li>Sokağınıza yanaşan aracımızdan çıkan teleskopik kol, tam <strong>15. kata kadar (yaklaşık 45 metre)</strong> uzanabilir.</li>
         <li>Devasa büyüklükteki eşya sepeti, bir kerede bütün bir koltuk takımını hiç sarsmadan aşağıya, kamyonetin yanına indirir.</li>
-        <li>Duvara sürtünme ihtimali fiziksel olarak <strong>%0'a düşer</strong>.</li>
+        <li>Duvara sürtünme ihtimali fiziksel olarak <strong>en aza iner</strong>.</li>
         <li>Taşıma süresi 8 saatten, yaklaşık <strong>2-3 saate</strong> kadar iner.</li>
         <li>Komşularınızı apartman boşluğunda işgal etmezsiniz.</li>
       </ul>
@@ -1194,7 +1194,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Nilüfer ilçesi kentsel dokusu itibarıyla geniş bulvarlara sahip olsa da site içi operasyonlarda belirli kritik kurallar barındırır. Taşınma planınızı oluştururken <a href="/nilufer-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Nilüfer evden eve nakliyat</a> sayfamızı da inceleyebilirsiniz.</p>
       
       <ul class="list-disc pl-5 mt-4 space-y-3 mb-6">
-        <li><strong>Site Yönetim Katı Kuralları:</strong> Balat, 23 Nisan, Ertuğrul ve Altınşehir mahallelerindeki site yönetimlerinin %90'ı ortak alan asansörlerinin eşya taşımak amacıyla çalıştırılmasını yasaklamıştır. Koruyucu kılıf takılsa dahi motor aksamı aşırı yükten zarar görebileceği için yüklü cezalar kesilmektedir.</li>
+        <li><strong>Site Yönetim Kuralları:</strong> Balat, 23 Nisan, Ertuğrul ve Altınşehir mahallelerindeki pek çok site yönetimi ortak alan asansörlerinin eşya taşımak amacıyla kullanılmasını kısıtlamaktadır; aşırı yük kaynaklı teknik arızalarda onarım masrafı sorumluya yansıtılabilir.</li>
         <li><strong>Görükle ve Ataevler Hatlarında Parklanma:</strong> Görükle'de özellikle eğitim-öğretim başlangıç ve bitiş dönemlerinde sokak parklanması had safhadadır. Mobil asansörün 4 hidrolik pistonunun açılabilmesi için sabah saat 08:30 öncesi operasyon başlangıcı önerilir.</li>
         <li><strong>Fransız Balkon ve Salon Camı Avantajı:</strong> Nilüfer'deki binaların çoğunda yere kadar uzanan çift kanatlı camlar ve geniş balkonlar mevcuttur. Çift raylı kılavuz sistemimiz balkona temas etmeden, arada 5 cm emniyet payı bırakarak milimetrik sıfırlama yapar.</li>
       </ul>
@@ -1389,7 +1389,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Yıldırım sahasında başarıyı belirleyen 3 kritik faktör:</p>
       
       <ul class="list-disc pl-5 mt-4 space-y-3 mb-6">
-        <li><strong>Hidrolik Terazi ve Takoz Güvencesi:</strong> Mollafenari, Teleferik ve Teferrüç hatlarında sokak eğimleri %15-20 seviyelerine kadar çıkabilir. Bağımsız hidrolik pistonlarımız eğimi sıfırlayarak sepetin dik bir ray hattında sürtünmesiz kaymasını sağlar.</li>
+        <li><strong>Hidrolik Terazi ve Takoz Güvencesi:</strong> Mollafenari, Teleferik ve Teferrüç hatlarındaki dik ve eğimli sokaklarda bağımsız hidrolik pistonlarımız eğimi dengeleyerek sepetin dik bir ray hattında sürtünmesiz kaymasını sağlar.</li>
         <li><strong>Millet Mahallesi ve Erikli Modern Siteleri:</strong> Yıldırım'ın parlayan bölgesi Millet Mahallesi'nde binalar yüksektir. 8. kattan sonra bina merdivenlerinden eşya indirmek personeli tüketir; mobil asansörümüz 1.5 saatte evi boşaltır.</li>
         <li><strong>Dar Spiral Apartman Merdivenleri:</strong> Yıldırım’daki 4-5 katlı aile apartmanlarında merdivenler dönemeçlidir. L koltuk, gardırop kapağı veya bazaların merdivenden dönmesi imkansızdır; dış cephe asansörü tek rasyonel çözümdür.</li>
       </ul>
@@ -1412,8 +1412,8 @@ export const BLOG_POSTS: BlogPost[] = [
             </tr>
             <tr>
               <td class="font-bold p-4 border border-slate-200 dark:border-slate-700">Eşya Çarpma Oranı</td>
-              <td class="p-4 border border-slate-200 dark:border-slate-700">Dar spiral merdiven köşelerinde %40 hasar</td>
-              <td class="p-4 border border-slate-200 dark:border-slate-700 font-bold text-primary">Doğrudan balkondan sepete sabitleme: %0 hasar</td>
+              <td class="p-4 border border-slate-200 dark:border-slate-700">Dar spiral merdiven köşelerinde yüksek çizilme riski</td>
+              <td class="p-4 border border-slate-200 dark:border-slate-700 font-bold text-primary">Doğrudan balkondan sepete sabitleme: Çok düşük risk</td>
             </tr>
             <tr class="bg-slate-50 dark:bg-slate-800/50">
               <td class="font-bold p-4 border border-slate-200 dark:border-slate-700">Toplam Taşıma Süresi</td>

@@ -97,6 +97,48 @@ export function isCanonicalServiceCombination(districtSlug: string, serviceSlug:
   return !REDIRECTED_DUPLICATE_SLUGS.includes(pageSlug);
 }
 
+/**
+ * Herhangi bir ilçe + hizmet çiftini sitedeki tek kanonik, indekslenen ve
+ * yönlendirmesiz (non-301) nihai URL'ye çözümler.
+ */
+export function getCanonicalServiceHref(districtSlug: string, serviceSlug: string): string {
+  const isNakliyat = [
+    "evden-eve-nakliyat",
+    "evden-eve-asansorlu-nakliyat",
+    "asansorlu-ev-tasima",
+    "asansorlu-komple-ev-tasima",
+    "sehir-ici-nakliye",
+  ].includes(serviceSlug);
+
+  if (isNakliyat) {
+    if (FOCUS_DISTRICTS.includes(districtSlug) && districtSlug !== "bursa-merkez") {
+      return `/${districtSlug}-evden-eve-nakliyat`;
+    }
+    return "/bursa-evden-eve-nakliyat";
+  }
+
+  if (districtSlug === "bursa-merkez") {
+    if (serviceSlug === "kiralik-asansor") return "/";
+    if (isCanonicalServiceCombination("bursa-merkez", serviceSlug)) {
+      return `/bursa-merkez-${serviceSlug}`;
+    }
+    return "/";
+  }
+
+  if (FOCUS_DISTRICTS.includes(districtSlug)) {
+    if (isCanonicalServiceCombination(districtSlug, serviceSlug)) {
+      return `/${districtSlug}-${serviceSlug}`;
+    }
+    return `/${districtSlug}-kiralik-asansor`;
+  }
+
+  if (OUTER_KIRALIK_ASANSOR_DISTRICTS.includes(districtSlug)) {
+    return `/${districtSlug}-kiralik-asansor`;
+  }
+
+  return "/";
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const latestBlogMod = BLOG_POSTS.reduce((latest, post) => {
     const d = new Date(post.updatedAt ? `${post.updatedAt}T12:00:00+03:00` : parseBlogDateToIso(post.date));

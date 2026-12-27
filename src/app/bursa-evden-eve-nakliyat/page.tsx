@@ -19,9 +19,9 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Bursa Evden Eve Nakliyat | Asansörlü & Marangozlu Ev Taşıma',
+    absolute: 'Bursa Asansörlü Evden Eve Nakliyat | Evden Eve Asansör',
   },
-  description: 'Bursa evden eve nakliyat ve asansörlü ev taşıma: 15. kata özmal mobil asansör, marangoz ve ambalaj dahil. WhatsApp ile 5 dk net fiyat: 0505 608 07 00.',
+  description: 'Bursa asansörlü evden eve nakliyat ve evden eve asansör hizmeti: 15. kata dış cephe asansörü, marangoz ve ambalaj dahil. Net fiyat: 0505 608 07 00.',
   keywords: [
     'bursa evden eve nakliyat',
     'bursa asansörlü nakliyat',
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     canonical: getCanonicalUrl('/bursa-evden-eve-nakliyat'),
   },
   openGraph: {
-    title: 'Bursa Evden Eve Nakliyat | Asansörlü & Marangozlu Ev Taşıma',
+    title: 'Bursa Asansörlü Evden Eve Nakliyat | Evden Eve Asansör',
     description: 'Bursa genelinde 15. kata kadar dış cephe asansörlü, marangozlu ve patpat ambalajlı evden eve nakliyat. Ücretsiz keşif ve net fiyat: 0505 608 07 00.',
     url: getCanonicalUrl('/bursa-evden-eve-nakliyat'),
     type: 'website',
@@ -195,11 +195,11 @@ export default function BursaEvdenEveNakliyatPage() {
             </div>
 
             <h1 className="text-3xl sm:text-4xl md:text-6xl font-black text-white mb-6 leading-tight tracking-tight">
-              Bursa Evden Eve <span className="text-primary">Nakliyat</span> &amp; Asansörlü Taşımacılık
+              Bursa Asansörlü Evden Eve <span className="text-primary">Nakliyat</span> &amp; Evden Eve Asansör
             </h1>
 
             <p className="text-slate-300 text-base sm:text-lg md:text-xl leading-relaxed mb-8 max-w-3xl mx-auto font-normal">
-              <strong className="text-white font-semibold">Bursa evden eve nakliyat</strong> ve <strong className="text-white font-semibold">Bursa ev taşıma</strong> işlerimizde; Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve Gemlik genelinde 15. kata (45–50m) ulaşan kendi dış cephe asansör filomuz, usta marangozumuz, çift kat patpat ambalajımız ve kapalı çelik kasa araçlarımızla eşyalarınızı aynı gün güvenle yeni evinize taşıyoruz.
+              <strong className="text-white font-semibold">Bursa asansörlü evden eve nakliyat</strong> ve <strong className="text-white font-semibold">Bursa evden eve asansör</strong> hizmetimizde; Nilüfer, Osmangazi, Yıldırım, Mudanya, Gürsu ve Gemlik genelinde 15. kata (45–50m) ulaşan kendi dış cephe asansör filomuz, usta marangozumuz, çift kat patpat ambalajımız ve kapalı çelik kasa araçlarımızla eşyalarınızı aynı gün güvenle yeni evinize taşıyoruz.
             </p>
 
             <div className="max-w-xl mx-auto">
@@ -327,7 +327,7 @@ export default function BursaEvdenEveNakliyatPage() {
                     <td className="p-3.5">Yüksek/Yatay Erişimli Asansör</td>
                     <td className="p-3.5">5-6 Kişilik VIP Ekip + Çift Marangoz</td>
                     <td className="p-3.5">6 – 8 Saat</td>
-                    <td className="p-3.5 font-semibold text-emerald-600 dark:text-emerald-400">Yerinde Ekspertiz &amp; Yazılı Mutabakat</td>
+                    <td className="p-3.5 font-semibold text-emerald-600 dark:text-emerald-400">Ücretsiz Yerinde Keşif &amp; Sabit Fiyat</td>
                   </tr>
                 </tbody>
               </table>

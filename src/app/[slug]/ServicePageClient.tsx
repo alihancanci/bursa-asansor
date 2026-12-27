@@ -14,6 +14,7 @@ import { DISTRICT_FIELD_PROOF } from "@/lib/district-proof";
 import { MERKEZ_SPECIALIST_CONTENT } from "@/lib/merkez-specialist-content";
 import { REVIEWS } from "@/data/reviews";
 import { trackPhoneClick, trackWhatsAppClick } from "@/lib/analytics";
+import { getCanonicalServiceHref } from "@/app/sitemap";
 
 export default function ServicePageClient() {
   const { t } = useTranslation();
@@ -837,10 +838,10 @@ export default function ServicePageClient() {
       <div class="my-6 p-5 rounded-xl bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10">
         <h3 class="text-base font-bold mb-3">${district.name} Hızlı Hizmet & Fiyat Bağlantıları</h3>
         <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm list-none pl-0">
-          <li>👉 <a href="${district.slug === "bursa-merkez" ? "/" : `/${district.slug}-kiralik-asansor`}" class="text-primary font-semibold hover:underline">${district.name} Kiralık Asansör</a></li>
-          <li>👉 <a href="/${district.slug}-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">${district.name} Saatlik Asansör Kiralama</a></li>
-          <li>👉 <a href="/${district.slug}-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">${district.name} Kiralık Asansör Fiyatları</a></li>
-          <li>👉 <a href="${district.slug === "bursa-merkez" ? "/bursa-evden-eve-nakliyat" : `/${district.slug}-evden-eve-nakliyat`}" class="text-primary font-semibold hover:underline">${district.name} Evden Eve Nakliyat</a></li>
+          <li>👉 <a href="${getCanonicalServiceHref(district.slug, "kiralik-asansor")}" class="text-primary font-semibold hover:underline">${district.name} Kiralık Asansör</a></li>
+          <li>👉 <a href="${getCanonicalServiceHref(district.slug, "saatlik-asansor-kiralama")}" class="text-primary font-semibold hover:underline">${district.name} Saatlik Asansör Kiralama</a></li>
+          <li>👉 <a href="${getCanonicalServiceHref(district.slug, "kiralik-asansor-fiyatlari")}" class="text-primary font-semibold hover:underline">${district.name} Kiralık Asansör Fiyatları</a></li>
+          <li>👉 <a href="${getCanonicalServiceHref(district.slug, "evden-eve-nakliyat")}" class="text-primary font-semibold hover:underline">${district.name} Evden Eve Nakliyat</a></li>
           ${blogLinkHtml}
         </ul>
       </div>
@@ -853,8 +854,8 @@ export default function ServicePageClient() {
   const isFocusDistrict = ["bursa-merkez", "nilufer", "osmangazi", "yildirim", "mudanya", "gursu", "gemlik"].includes(district.slug);
   const isNakliyat = service.slug.includes("nakliyat") || service.slug.includes("tasima") || service.slug.includes("ev-tasima");
   const internalCrossHref = isNakliyat
-    ? (district.slug === "bursa-merkez" ? "/" : `/${district.slug}-kiralik-asansor`)
-    : (!isFocusDistrict || district.slug === "bursa-merkez" ? "/bursa-evden-eve-nakliyat" : `/${district.slug}-evden-eve-nakliyat`);
+    ? getCanonicalServiceHref(district.slug, "kiralik-asansor")
+    : getCanonicalServiceHref(district.slug, "evden-eve-nakliyat");
 
   const internalCrossLabel = isNakliyat
     ? `${district.name} Kiralık Asansör & Saatlik Kiralama`
@@ -1463,7 +1464,7 @@ export default function ServicePageClient() {
               <h3 className="font-display font-bold text-base text-gray-900 dark:text-white mb-4 pb-3 border-b-2 border-gray-200 dark:border-white/10">{t('service_page.nearby_districts', 'Öncelikli Hizmet İlçelerimiz')}</h3>
               <div className="flex flex-wrap gap-2">
                 {DISTRICTS.filter(d => d.slug !== district.slug && ["mudanya", "nilufer", "osmangazi", "yildirim", "gursu", "gemlik"].includes(d.slug)).map(d => (
-                  <Link key={d.slug} href={`/${d.slug}-${service.slug}`} className="inline-block px-3 py-1.5 bg-gray-50 dark:bg-navy border-2 border-gray-200 dark:border-white/10 hover:bg-primary hover:border-primary text-xs font-semibold rounded-lg text-gray-700 dark:text-slate-300 hover:text-white transition-colors">{d.name}</Link>
+                  <Link key={d.slug} href={getCanonicalServiceHref(d.slug, service.slug)} className="inline-block px-3 py-1.5 bg-gray-50 dark:bg-navy border-2 border-gray-200 dark:border-white/10 hover:bg-primary hover:border-primary text-xs font-semibold rounded-lg text-gray-700 dark:text-slate-300 hover:text-white transition-colors">{d.name}</Link>
                 ))}
                 <Link href="/" className="inline-block px-3 py-1.5 bg-primary/10 border-2 border-primary/30 text-xs font-semibold rounded-lg text-primary hover:bg-primary hover:text-white transition-colors">{t('common.view_all', 'Ana Sayfa')}</Link>
               </div>

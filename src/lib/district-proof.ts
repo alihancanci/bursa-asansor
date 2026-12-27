@@ -27,7 +27,7 @@ export const DISTRICT_FIELD_PROOF: Record<string, DistrictFieldProof> = {
     districtSlug: "nilufer",
     districtName: "Nilüfer",
     operationalSummary:
-      "Nilüfer'deki çok bloklu rezidans ve sitelerin %90'ından fazlasında bina içi yolcu asansörüyle mobilya taşınması site yönetim planıyla yasaklanmıştır. 45–50 metre teleskopik dış cephe asansörlerimiz site otoparkı ve peyzaj sınırlarına zarar vermeden doğrudan balkon veya Fransız cama kurulur.",
+      "Nilüfer'deki pek çok çok bloklu rezidans ve sitede bina içi yolcu asansörüyle mobilya taşınması site yönetim planlarıyla kısıtlanabilmektedir. 45–50 metre teleskopik dış cephe asansörlerimiz site otoparkı ve peyzaj sınırlarına zarar vermeden doğrudan balkon veya Fransız cama kurulur.",
     capacityAndRuleNote:
       "Nilüfer sitelerinde hafta sonu ve 09:00–18:00 taşınma saati kısıtları yaygın olduğundan ay sonu randevularınızı 2–4 gün önceden planlamanız önerilir; acil saatlik asansör taleplerinde aynı gün 30 dakikada sevk yapılır.",
     photos: [
