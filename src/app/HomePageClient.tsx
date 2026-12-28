@@ -221,8 +221,8 @@ export default function HomePageClient() {
                   <Link href={`/${d.slugPrefix}-kiralik-asansor-fiyatlari`} className="text-slate-700 dark:text-slate-300 hover:text-primary transition-colors">
                     Fiyatlar
                   </Link>
-                  <Link href={`/${d.slugPrefix}-evden-eve-nakliyat`} className="text-slate-700 dark:text-slate-300 hover:text-primary transition-colors">
-                    Evden Eve
+                  <Link href={`/${d.slugPrefix}-evden-eve-nakliyat`} title={`${d.name} Evden Eve Nakliyat`} className="text-slate-700 dark:text-slate-300 hover:text-primary transition-colors">
+                    {d.name} Evden Eve
                   </Link>
                   <Link href={`/${d.slugPrefix}-saatlik-asansor-kiralama`} className="text-slate-700 dark:text-slate-300 hover:text-primary transition-colors">
                     Saatlik Kiralama
@@ -571,7 +571,9 @@ export default function HomePageClient() {
                   <Link href="/yildirim-kiralik-asansor" className="text-primary font-semibold not-italic hover:underline">Yıldırım kiralık asansör</Link>{" "}
                   kurulumlarında sokak eğimi ve kablo mesafesi;{" "}
                   <Link href="/nilufer-kiralik-asansor" className="text-primary font-semibold not-italic hover:underline">Nilüfer kiralık asansör</Link>{" "}
-                  bölgelerinde ise site içi yanaşma alanı önceden değerlendirilir.
+                  bölgelerinde site içi yanaşma alanı,{" "}
+                  <Link href="/mudanya-evden-eve-nakliyat" className="text-primary font-semibold not-italic hover:underline">Mudanya evden eve nakliyat</Link>{" "}
+                  ve Güzelyalı/Bademli sahil hattında ise rüzgar ve bahçe mesafesi önceden değerlendirilir.
                 </p>
               </div>
             </motion.div>

@@ -5,7 +5,7 @@ import { BLOG_POSTS, parseBlogDateToIso } from "@/data/blog";
 const BASE_URL = "https://bursakiralikasansor.com";
 
 // Gerçek son içerik güncellenme tarihleri (toplu sabit tarih yerine sayfa grubu bazlı gerçek değişiklik zamanı)
-const LAST_MOD_TODAY = new Date("2026-12-27");
+const LAST_MOD_TODAY = new Date("2026-12-28");
 const LAST_MOD_SPECIALIST_EXPANSION = new Date("2026-12-20");
 const LAST_MOD_OUTER_DISTRICTS = new Date("2026-12-18");
 

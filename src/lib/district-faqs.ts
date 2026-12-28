@@ -110,15 +110,15 @@ export function getDistrictFaqs(
       return [
         {
           q: "Nilüfer evden eve nakliyat fiyatı neye göre belirlenir?",
-          a: "Mesafe, taşınmanın tahmini süresi, katlar ve taşınma kapsamı (ambalaj, marangoz, dış cephe asansörü) değerlendirilir. Bursa Kiralık Asansör CNC olarak fiyat öncesi ücretsiz ekspertiz/keşif yapıyoruz.",
+          a: "Dairenin oda sayısı ve eşya hacmi (1+1, 2+1, 3+1, 4+1), eski ve yeni adresin kat durumu, iki adres arası mesafe, site otopark/peyzaj yanaşma koşulları ile marangoz, çift kat ambalaj ve dış cephe asansörü kapsamı birlikte değerlendirilir. Bursa Kiralık Asansör CNC olarak ücretsiz keşif veya WhatsApp ön değerlendirmesi sonrası değişmeyen sabit fiyat sunuyoruz.",
         },
         {
-          q: "Özlüce, Balat ve Görükle sitelerinde dış cephe asansörü kurulabilir mi?",
-          a: "Evet. Site yönetiminin izin verdiği saatlerde peyzaj ve otopark alanını koruyarak 15. kata kadar dış cepheden asansör kuruyor, bina içi asansörü kullanmadan güvenli taşıma yapıyoruz.",
+          q: "Özlüce, Balat ve 23 Nisan sitelerinde dış cephe asansörü kurulabilir mi?",
+          a: "Evet. Site yönetiminin izin verdiği çalışma saatlerine uyarak, otopark giriş yüksekliği ve peyzaj mesafesini önceden kontrol ediyor; uygun cephelerde 15. kata kadar bina içi yolcu asansörünü kullanmadan doğrudan balkondan taşıma yapıyoruz.",
         },
         {
           q: "Taşıma personeli, marangoz ve nakliye aracı sağlıyor musunuz?",
-          a: "Evet. Nilüfer'de taşınma ihtiyacınıza göre kapalı kasa nakliye aracı, ambalajlı taşıma personeli ve mobilya söküm-montaj marangozu sağlıyoruz. 7/24 iletişim: 0505 608 07 00.",
+          a: "Evet. Nilüfer komple evden eve nakliyat hizmetimizde kapalı çelik kasa nakliye kamyonu, çift kat patpat ambalajlı taşıma ekibi, mobilya söküm-kurulum marangozu ve mobil dış cephe asansörü tek paket halinde sağlanır. 7/24 iletişim: 0505 608 07 00.",
         },
       ];
     }

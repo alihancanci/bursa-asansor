@@ -269,6 +269,7 @@ export default async function ServicePage({ params }: Props) {
   }
 
   const isFocusDistrict = FOCUS_DISTRICTS.includes(district.slug);
+  const isEvdenEveService = service.slug === "evden-eve-nakliyat";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -281,6 +282,7 @@ export default async function ServicePage({ params }: Props) {
         "name": `${district.name} ${service.name} | Bursa Kiralık Asansör CNC Evden Eve Nakliyat`,
         "relatedLink": isFocusDistrict
           ? [
+              ...(isEvdenEveService ? ["https://bursakiralikasansor.com/bursa-evden-eve-nakliyat"] : []),
               `https://bursakiralikasansor.com/${district.slug === "bursa-merkez" ? "" : `${district.slug}-kiralik-asansor`}`,
               `https://bursakiralikasansor.com/${district.slug}-saatlik-asansor-kiralama`,
               `https://bursakiralikasansor.com/${district.slug}-kiralik-asansor-fiyatlari`,
@@ -298,7 +300,12 @@ export default async function ServicePage({ params }: Props) {
         "@type": "Service",
         "@id": `https://bursakiralikasansor.com/${fullSlug}#service`,
         "name": `${district.name} ${service.name}`,
-        "description": isFocusDistrict
+        "serviceType": isEvdenEveService
+          ? "Asansörlü Evden Eve Nakliyat ve Ev Taşıma"
+          : service.name,
+        "description": isEvdenEveService
+          ? `${district.name} evden eve nakliyat, marangozlu mobilya söküm-kurulumu, çift kat ambalajlama ve 15. kata kadar dış cephe asansörlü ev taşıma hizmetleri.`
+          : isFocusDistrict
           ? `${district.name} kiralık asansör, saatlik asansör kiralama ve asansörlü evden eve nakliyat hizmetleri.`
           : `${district.name} kiralık asansör ve 15. kata kadar operatörlü mobil dış cephe asansörü kiralama hizmetleri.`,
         "provider": { "@id": `https://bursakiralikasansor.com/#organization` },
@@ -385,7 +392,7 @@ export default async function ServicePage({ params }: Props) {
           "addressCountry": "TR"
         }
       },
-      // Breadcrumb navigasyonu
+      // Breadcrumb navigasyonu (Görsel HTML breadcrumb ile birebir senkronize)
       {
         "@type": "BreadcrumbList",
         "@id": `https://bursakiralikasansor.com/${fullSlug}#breadcrumb`,
@@ -401,6 +408,27 @@ export default async function ServicePage({ params }: Props) {
                 "@type": "ListItem",
                 "position": 2,
                 "name": service.name,
+                "item": `https://bursakiralikasansor.com/${fullSlug}`
+              }
+            ]
+          : isEvdenEveService
+          ? [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Ana Sayfa",
+                "item": "https://bursakiralikasansor.com"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Bursa Evden Eve Nakliyat",
+                "item": "https://bursakiralikasansor.com/bursa-evden-eve-nakliyat"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": `${district.name} Evden Eve Nakliyat`,
                 "item": `https://bursakiralikasansor.com/${fullSlug}`
               }
             ]

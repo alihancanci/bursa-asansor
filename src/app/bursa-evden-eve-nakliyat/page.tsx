@@ -20,9 +20,9 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Bursa Asansörlü Evden Eve Nakliyat | Evden Eve Asansör',
+    absolute: 'Bursa Evden Eve Nakliyat | Asansörlü Ev Taşıma | CNC',
   },
-  description: 'Bursa asansörlü evden eve nakliyat ve evden eve asansör hizmeti: 15. kata dış cephe asansörü, marangoz ve ambalaj dahil. Net fiyat: 0505 608 07 00.',
+  description: 'Bursa evden eve nakliyat ve asansörlü ev taşıma hizmeti: Nilüfer, Mudanya, Osmangazi, Yıldırım genelinde 15. kata asansör, marangoz ve ambalaj: 0505 608 07 00.',
   keywords: [
     'bursa evden eve nakliyat',
     'bursa asansörlü nakliyat',
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     canonical: getCanonicalUrl('/bursa-evden-eve-nakliyat'),
   },
   openGraph: {
-    title: 'Bursa Asansörlü Evden Eve Nakliyat | Evden Eve Asansör',
+    title: 'Bursa Evden Eve Nakliyat | Asansörlü Ev Taşıma | CNC',
     description: 'Bursa genelinde 15. kata kadar dış cephe asansörlü, marangozlu ve patpat ambalajlı evden eve nakliyat. Ücretsiz keşif ve net fiyat: 0505 608 07 00.',
     url: getCanonicalUrl('/bursa-evden-eve-nakliyat'),
     type: 'website',
@@ -106,12 +106,12 @@ const jsonLd = {
 const EVDEN_EVE_WHATSAPP_TEXT = "Merhaba, Bursa asansörlü evden eve nakliyat için oda/kat bilgimle 5 dakikada net fiyat teklifi alabilir miyim?";
 
 const districtLinks = [
-  { name: 'Nilüfer', slug: 'nilufer' },
-  { name: 'Osmangazi', slug: 'osmangazi' },
-  { name: 'Yıldırım', slug: 'yildirim' },
-  { name: 'Mudanya', slug: 'mudanya' },
-  { name: 'Gürsu', slug: 'gursu' },
-  { name: 'Gemlik', slug: 'gemlik' },
+  { name: 'Nilüfer', slug: 'nilufer', summary: 'Özlüce, Balat, Ataevler, 23 Nisan ve Görükle yüksek katlı site taşımaları.' },
+  { name: 'Osmangazi', slug: 'osmangazi', summary: 'Hamitler, Yunuseli, Demirtaş yeni siteleri ve Çekirge/Dikkaldırım dar sokak nakliyatı.' },
+  { name: 'Yıldırım', slug: 'yildirim', summary: 'Millet, Erikli, Mesken ve Teleferik eğimli sokaklarda hidrolik terazili ev taşıma.' },
+  { name: 'Mudanya', slug: 'mudanya', summary: 'Güzelyalı, Bademli, Burgaz, Halitpaşa ve Trilye sahil apartmanı, yazlık ve villa nakliyatı.' },
+  { name: 'Gürsu', slug: 'gursu', summary: 'Kurtuluş, Yenidoğan, Zafer ve Gürsu TOKİ konutlarında dış cephe asansörlü taşıma.' },
+  { name: 'Gemlik', slug: 'gemlik', summary: 'Hisar, Eşref Dinçer, Kumla ve Kurşunlu sahil hattı marangozlu evden eve nakliyat.' },
 ];
 
 const sahaPhotos = [
@@ -458,15 +458,22 @@ export default function BursaEvdenEveNakliyatPage() {
               {districtLinks.map((d) => (
                 <div
                   key={d.slug}
-                  className="p-4 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl shadow-xs flex flex-col gap-2"
+                  className="p-4 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl shadow-xs flex flex-col justify-between gap-2.5"
                 >
-                  <div className="flex items-center gap-2 font-bold text-slate-900 dark:text-white text-sm">
-                    <MapPin className="w-4 h-4 text-primary shrink-0" />
-                    <span>{d.name} Bölgesi</span>
+                  <div className="space-y-1.5">
+                    <div className="flex items-center gap-2 font-bold text-slate-900 dark:text-white text-sm">
+                      <MapPin className="w-4 h-4 text-primary shrink-0" />
+                      <Link href={`/${d.slug}-evden-eve-nakliyat`} className="hover:text-primary transition-colors">
+                        {d.name} Evden Eve Nakliyat
+                      </Link>
+                    </div>
+                    <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                      {d.summary}
+                    </p>
                   </div>
-                  <div className="flex flex-col gap-1 text-xs font-semibold">
+                  <div className="flex flex-col gap-1 text-xs font-semibold pt-2 border-t border-slate-100 dark:border-slate-700/70">
                     <Link href={`/${d.slug}-evden-eve-nakliyat`} className="text-primary hover:underline">
-                      → {d.name} Evden Eve Nakliyat
+                      → {d.name} Evden Eve Nakliyat &amp; Fiyatlar
                     </Link>
                     <Link href={`/${d.slug}-kiralik-asansor`} className="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors">
                       → {d.name} Kiralık Asansör

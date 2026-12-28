@@ -2,6 +2,7 @@ export interface CustomerReview {
   id: number;
   name: string;
   district: string;
+  districtSlug?: string;
   rating: number;
   text: string;
 }
@@ -15,6 +16,7 @@ export const REVIEWS: CustomerReview[] = [
     id: 1,
     name: "Hividar A.",
     district: "Mudanya · Google Yorumu",
+    districtSlug: "mudanya",
     rating: 5,
     text: "Mudanya'ya taşınırken çok yardımcı oldular. Daha önce bir evden eve firması yüzüstü bıraktığı için açıkçası biraz tedirgindim ama çok iyi hizmet aldım. 5. kata taşındık ilk kez asansörlü taşınma deneyimi yaşadım; hassas eşyalarımda özellikle dikkatli davrandılar, daha önce elle taşımada yaşanan çizik sorunları asansörlü taşımada hiç olmadı hem de çok hızlı bitti. Mobilyaların kurulmasında yardımcı oldular. Bursa’da taşınma sürecinde olan, asansörlü nakliyat arayan herkese gönül rahatlığıyla tavsiye ederim.",
   },
@@ -57,6 +59,7 @@ export const REVIEWS: CustomerReview[] = [
     id: 7,
     name: "Alihan Ç.",
     district: "Mudanya · Google Yorumu",
+    districtSlug: "mudanya",
     rating: 5,
     text: "Bursa Mudanya'daki 3. kat daireme taşınırken evden eve asansörlü nakliyat hizmeti aldık. Dar sokak olmasına rağmen operatör arkadaş çok tecrübeliydi, aracı çok rahat yanaştırdı. Eşyalarımız söz verildiği tarih ve saatte özenle taşındı. Beyaz eşya, mobilya gibi parça eşya taşıma ve saatlik asansör kiralama gibi ihtiyacı olan herkese gönül rahatlığıyla tavsiye ederim.",
   },

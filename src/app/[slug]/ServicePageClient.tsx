@@ -44,7 +44,10 @@ export default function ServicePageClient() {
   const hasDistrictSearchContent = priorityDistricts.includes(district.slug) && districtServiceSlugs.includes(service.slug);
   const fieldProof = DISTRICT_FIELD_PROOF[district.slug];
   const merkezSpecialist = district.slug === "bursa-merkez" ? MERKEZ_SPECIALIST_CONTENT[service.slug] : undefined;
-  const localDistrictReviews = REVIEWS.filter((r) => r.district === district.name).slice(0, 4);
+  const localDistrictReviews = REVIEWS.filter(
+    (r) => r.districtSlug === district.slug || r.district === district.name
+  ).slice(0, 4);
+  const isEvdenEveService = service.slug === "evden-eve-nakliyat";
   const isB2BService = [
     "insaat-cephe-asansoru",
     "insaat-malzemesi-tasima-asansoru",
@@ -112,7 +115,9 @@ export default function ServicePageClient() {
       <p>Yalnızca dış cephe asansörü kiralamak istiyorsanız <a href="/mudanya-kiralik-asansor" class="text-primary font-semibold hover:underline">Mudanya kiralık asansör</a> ve <a href="/mudanya-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Mudanya saatlik asansör kiralama</a> sayfalarımızı inceleyebilir, güncel ücretlendirme kriterleri için <a href="/mudanya-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Mudanya kiralık asansör fiyatları</a> rehberimize göz atabilirsiniz.</p>
       <h2>Kumyaka, Trilye ve Bademli'de Neme Dayanıklı Ambalaj &amp; Villa Taşıma</h2>
       <p>Mudanya sahil hattındaki <strong>Kumyaka, Trilye, Güzelyalı ve Burgaz</strong> konutlarında eşyalarınızı deniz nemine karşı streç film ve çift katmanlı balonlu naylonla koruyarak paketliyoruz. <strong>Bademli ve Çağrışan</strong> müstakil villalarında ise ev eşyasının yanı sıra bahçe mobilyaları, teras ve garaj eşyaları dahil planlama yapıyoruz.</p>
-      <p>Özel kapsamlı taşımalarınız için <a href="/bursa-merkez-villa-tasimaciligi" class="text-primary font-semibold hover:underline">Bursa villa taşımacılığı</a>, İstanbul ⇄ Mudanya/Güzelyalı dahil 81 il taşımalarınız için <a href="/bursa-sehirler-arasi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa şehirler arası evden eve nakliyat</a> ve yazlık kısmi eşyalar için <a href="/bursa-merkez-parca-esya-tasima" class="text-primary font-semibold hover:underline">Bursa parça eşya taşıma</a> sayfalarımızı inceleyebilirsiniz.</p>`;
+      <p>Özel kapsamlı taşımalarınız için <a href="/bursa-merkez-villa-tasimaciligi" class="text-primary font-semibold hover:underline">Bursa villa taşımacılığı</a>, İstanbul ⇄ Mudanya/Güzelyalı dahil 81 il taşımalarınız için <a href="/bursa-sehirler-arasi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa şehirler arası evden eve nakliyat</a>, yazlık kısmi eşyalar için <a href="/bursa-merkez-parca-esya-tasima" class="text-primary font-semibold hover:underline">Bursa parça eşya taşıma</a> ve Bursa geneli paketlerimiz için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfalarımızı inceleyebilirsiniz.</p>
+      <h2>Mudanya Evden Eve Nakliyat Fiyatları Nasıl Belirlenir? (2027)</h2>
+      <p><strong>Mudanya evden eve nakliyat fiyatları</strong>; taşınacak konutun oda sayısına (1+1 yazlık daireden 4+1 müstakil villaya kadar), eski ve yeni adresin kat durumuna, dış cephe mobil asansörü kurulumuna ve güzergah mesafesine (Mudanya içi, Mudanya ⇄ Nilüfer / Osmangazi / Yıldırım veya İstanbul hattı) göre hesaplanır. Ücretsiz yerinde keşif veya WhatsApp üzerinden oda/cephe fotoğrafı sonrasında paylaştığımız fiyat sabittir; taşınma günü sonradan ek masraf çıkarılmaz.</p>`;
   } else if (district.slug === "mudanya" && service.slug === "kiralik-asansor") {
     htmlContent = `<p><strong>Mudanya kiralık asansör</strong> ve <strong>Mudanya asansör kiralama</strong> hizmetimizde, Güzelyalı'dan Bademli'ye, Halitpaşa'dan Ömerbey ve Burgaz'a kadar tüm mahallelerde <strong>15. kata (yaklaşık 45-50 metreye) kadar</strong> deneyimli operatör dahil mobil dış cephe asansörü kiralıyoruz. Ev eşyası, beyaz eşya, koltuk takımı, cam balkon, inşaat/tadilat malzemesi ve güneş paneli çıkarımı için saatlik veya günlük kiralama yapabilirsiniz.</p>
       <h2>Mudanya'da Neden Dış Cephe Mobil Asansör Kiralanmalı?</h2>
@@ -238,7 +243,7 @@ export default function ServicePageClient() {
     htmlContent = `<p><strong>Nilüfer evden eve nakliyat</strong> ve <strong>Nilüfer asansörlü ev taşıma</strong> operasyonlarımızda; Özlüce, Balat, Odunluk, Ertuğrul, 23 Nisan, Ataevler, Beşevler, İhsaniye, Altınşehir, Fethiye, Görükle, Kayapa ve Balkan mahallelerindeki site, rezidans ve villalarda çift kat patpat ambalajlı, marangozlu ve 15. kata kadar özmal dış cephe asansörlü taşıma sunuyoruz.</p>
       <h2>Nilüfer Evden Eve Nakliyat Operasyonumuz Nasıl Planlanır?</h2>
       <ul>
-        <li><strong>Site Yönetimi ve Çalışma Saati Uyumu:</strong> Nilüfer sitelerinin belirlediği taşınma saatlerine (genellikle 09:00–18:00) tam uyum sağlanır; bina içi asansör ve ortak koridorlar hiç kullanılmadığı için yönetim cezası veya depozito kesintisi riski ortadan kalkar.</li>
+        <li><strong>Site Yönetimi ve Çalışma Saati Uyumu:</strong> Nilüfer sitelerinin belirlediği taşınma saatlerine (genellikle 09:00–18:00) ve site yönetim izin süreçlerine uyum sağlanır; bina içi yolcu asansörü ve ortak koridorlar meşgul edilmeden doğrudan balkondan yükleme yapılır.</li>
         <li><strong>Çift Katmanlı Ambalaj ve Usta Marangoz:</strong> Mobilyalarınız, ankastre/beyaz eşyalarınız ve cam yüzeyler balonlu patpat naylon + kraft kağıtla sarılır; gardırop ve üniteler marangozumuz tarafından sökülüp yeni evinizde kurulur.</li>
         <li><strong>Özmal 15. Kat Mobil Asansör Avantajı:</strong> Aracı komisyoncu olmadan kendi mobil asansör filomuz ve kapalı çelik kasa kamyonlarımızla aynı gün içinde 3–5 saatte komple taşınma tamamlanır.</li>
       </ul>
@@ -277,7 +282,9 @@ export default function ServicePageClient() {
       </div>
       <h2>Nilüfer Özel Kapsamlı Taşımacılık Çözümlerimiz</h2>
       <p>Özlüce ve Balat'taki müstakil konutlar için <a href="/bursa-merkez-villa-tasimaciligi" class="text-primary font-semibold hover:underline">Bursa villa taşımacılığı</a>, Görükle öğrenci ve 1+1 daireler için <a href="/bursa-merkez-parca-esya-tasima" class="text-primary font-semibold hover:underline">Bursa parça eşya taşıma</a>, Odunluk ve FSM çevresi iş yerleri için <a href="/bursa-merkez-ofis-tasimaciligi" class="text-primary font-semibold hover:underline">Bursa ofis taşımacılığı</a> ve Türkiye geneli 81 il taşınmaları için <a href="/bursa-sehirler-arasi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa şehirler arası evden eve nakliyat</a> sayfalarımızı inceleyebilirsiniz.</p>
-      <p>Sadece dış cephe asansörü kiralamak isterseniz <a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör</a> ve <a href="/nilufer-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör fiyatları</a> sayfalarımızı, il geneli nakliyat detayları için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfamızı ziyaret edebilirsiniz.</p>`;
+      <p>Sadece dış cephe asansörü kiralamak isterseniz <a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör</a> ve <a href="/nilufer-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Nilüfer kiralık asansör fiyatları</a> sayfalarımızı, il geneli nakliyat detayları için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfamızı ziyaret edebilirsiniz.</p>
+      <h2>Nilüfer Evden Eve Nakliyat Fiyatları Nasıl Belirlenir? (2027)</h2>
+      <p><strong>Nilüfer evden eve nakliyat fiyatları</strong>; dairenin oda sayısına ve eşya hacmine (1+1, 2+1, 3+1, 4+1 veya müstakil konut), eski ve yeni adresin kat yüksekliğine, iki nokta arasındaki mesafeye ve site kurulum koşullarına (açık otopark/peyzaj yanaşma mesafesi ile izin verilen taşınma saatleri) göre hesaplanır. Ücretsiz keşif veya WhatsApp üzerinden iletilen oda ve bina cephesi bilgileriyle marangoz, çift kat ambalaj, kapalı çelik kasa kamyon ve 15. kata kadar dış cephe asansörü dahil net ve sabit fiyat teklifi sunulur.</p>`;
   } else if (district.slug === "nilufer" && (service.slug === "saatlik-asansor-kiralama" || service.slug === "kiralik-asansor-fiyatlari")) {
     htmlContent = `<p><strong>Nilüfer saatlik asansör kiralama</strong> ve <strong>Nilüfer kiralık asansör fiyatları</strong>; kurulum yapılacak mahalle (Özlüce, Balat, Ataevler, Beşevler, Görükle, İhsaniye vb.), kat yüksekliği (2. kattan 15. kata kadar), çalışma süresi ve taşınacak yük türüne göre belirlenir. <strong>Deneyimli operatör ve kurulum kiralama bedeline dahildir.</strong></p>
       <h2>Nilüfer'de Saatlik ve Günlük Asansör Kiralama Kullanım Alanları</h2>
@@ -799,53 +806,71 @@ export default function ServicePageClient() {
     };
     const engSpecText = districtEngineeringSpecs[district.slug] || "";
 
-    htmlContent += `
-      <h2>${district.name} Mahallelerinde Kiralık Asansör ve Evden Eve Nakliyat</h2>
-      <p>${hoodText}</p>
-      <p>${engSpecText}</p>
-      <div class="my-6 overflow-x-auto rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-navy-light">
-        <table class="w-full text-left text-xs sm:text-sm my-0">
-          <thead class="bg-slate-100 dark:bg-navy text-slate-800 dark:text-slate-200 font-bold">
-            <tr>
-              <th class="p-3 border-b border-slate-200 dark:border-white/10">${district.name} Kat Aralığı</th>
-              <th class="p-3 border-b border-slate-200 dark:border-white/10">Ortalama Kurulum</th>
-              <th class="p-3 border-b border-slate-200 dark:border-white/10">Kiralama Seçeneği</th>
-              <th class="p-3 border-b border-slate-200 dark:border-white/10">Hizmet Kapsamı</th>
-            </tr>
-          </thead>
-          <tbody class="divide-y divide-slate-200 dark:divide-white/10">
-            <tr>
-              <td class="p-3 font-semibold">2. – 6. Kat</td>
-              <td class="p-3">20 – 30 Dk</td>
-              <td class="p-3">Saatlik / Günlük</td>
-              <td class="p-3">Operatör + Kurulum Dahil</td>
-            </tr>
-            <tr>
-              <td class="p-3 font-semibold">7. – 11. Kat</td>
-              <td class="p-3">30 – 40 Dk</td>
-              <td class="p-3">Saatlik / Günlük</td>
-              <td class="p-3">Operatör + Kurulum Dahil</td>
-            </tr>
-            <tr>
-              <td class="p-3 font-semibold">12. – 15. Kat (45-50m)</td>
-              <td class="p-3">40 – 45 Dk</td>
-              <td class="p-3">Saatlik / Komple Taşıma</td>
-              <td class="p-3">Uzman Operatör + Ücretsiz Keşif</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="my-6 p-5 rounded-xl bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10">
-        <h3 class="text-base font-bold mb-3">${district.name} Hızlı Hizmet & Fiyat Bağlantıları</h3>
-        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm list-none pl-0">
-          <li>👉 <a href="${getCanonicalServiceHref(district.slug, "kiralik-asansor")}" class="text-primary font-semibold hover:underline">${district.name} Kiralık Asansör</a></li>
-          <li>👉 <a href="${getCanonicalServiceHref(district.slug, "saatlik-asansor-kiralama")}" class="text-primary font-semibold hover:underline">${district.name} Saatlik Asansör Kiralama</a></li>
-          <li>👉 <a href="${getCanonicalServiceHref(district.slug, "kiralik-asansor-fiyatlari")}" class="text-primary font-semibold hover:underline">${district.name} Kiralık Asansör Fiyatları</a></li>
-          <li>👉 <a href="${getCanonicalServiceHref(district.slug, "evden-eve-nakliyat")}" class="text-primary font-semibold hover:underline">${district.name} Evden Eve Nakliyat</a></li>
-          ${blogLinkHtml}
-        </ul>
-      </div>
-    `;
+    if (isEvdenEveService) {
+      htmlContent += `
+        <h2>${district.name} Mahallelerinde Asansörlü Evden Eve Nakliyat ve Ev Taşıma</h2>
+        <p>${hoodText}</p>
+        <p>${engSpecText}</p>
+        <div class="my-6 p-5 rounded-xl bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10">
+          <h3 class="text-base font-bold mb-3">${district.name} Ev Taşıma &amp; İlgili Hizmet Bağlantıları</h3>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm list-none pl-0">
+            <li>👉 <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa Evden Eve Nakliyat (Ana Merkez)</a></li>
+            <li>👉 <a href="${getCanonicalServiceHref(district.slug, "kiralik-asansor")}" class="text-primary font-semibold hover:underline">${district.name} Kiralık Asansör (Sadece Asansör)</a></li>
+            <li>👉 <a href="/bursa-sehirler-arasi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa Şehirler Arası Evden Eve Nakliyat</a></li>
+            <li>👉 <a href="/asansor-ve-tasinma-hesaplayici" class="text-primary font-semibold hover:underline">${district.name} Eşya Hacmi (m³) &amp; Asansör Hesaplayıcı</a></li>
+            ${blogLinkHtml}
+          </ul>
+        </div>
+      `;
+    } else {
+      htmlContent += `
+        <h2>${district.name} Mahallelerinde Kiralık Asansör ve Evden Eve Nakliyat</h2>
+        <p>${hoodText}</p>
+        <p>${engSpecText}</p>
+        <div class="my-6 overflow-x-auto rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-navy-light">
+          <table class="w-full text-left text-xs sm:text-sm my-0">
+            <thead class="bg-slate-100 dark:bg-navy text-slate-800 dark:text-slate-200 font-bold">
+              <tr>
+                <th class="p-3 border-b border-slate-200 dark:border-white/10">${district.name} Kat Aralığı</th>
+                <th class="p-3 border-b border-slate-200 dark:border-white/10">Ortalama Kurulum</th>
+                <th class="p-3 border-b border-slate-200 dark:border-white/10">Kiralama Seçeneği</th>
+                <th class="p-3 border-b border-slate-200 dark:border-white/10">Hizmet Kapsamı</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-white/10">
+              <tr>
+                <td class="p-3 font-semibold">2. – 6. Kat</td>
+                <td class="p-3">20 – 30 Dk</td>
+                <td class="p-3">Saatlik / Günlük</td>
+                <td class="p-3">Operatör + Kurulum Dahil</td>
+              </tr>
+              <tr>
+                <td class="p-3 font-semibold">7. – 11. Kat</td>
+                <td class="p-3">30 – 40 Dk</td>
+                <td class="p-3">Saatlik / Günlük</td>
+                <td class="p-3">Operatör + Kurulum Dahil</td>
+              </tr>
+              <tr>
+                <td class="p-3 font-semibold">12. – 15. Kat (45-50m)</td>
+                <td class="p-3">40 – 45 Dk</td>
+                <td class="p-3">Saatlik / Komple Taşıma</td>
+                <td class="p-3">Uzman Operatör + Ücretsiz Keşif</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="my-6 p-5 rounded-xl bg-slate-50 dark:bg-white/5 border border-slate-200 dark:border-white/10">
+          <h3 class="text-base font-bold mb-3">${district.name} Hızlı Hizmet & Fiyat Bağlantıları</h3>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm list-none pl-0">
+            <li>👉 <a href="${getCanonicalServiceHref(district.slug, "kiralik-asansor")}" class="text-primary font-semibold hover:underline">${district.name} Kiralık Asansör</a></li>
+            <li>👉 <a href="${getCanonicalServiceHref(district.slug, "saatlik-asansor-kiralama")}" class="text-primary font-semibold hover:underline">${district.name} Saatlik Asansör Kiralama</a></li>
+            <li>👉 <a href="${getCanonicalServiceHref(district.slug, "kiralik-asansor-fiyatlari")}" class="text-primary font-semibold hover:underline">${district.name} Kiralık Asansör Fiyatları</a></li>
+            <li>👉 <a href="${getCanonicalServiceHref(district.slug, "evden-eve-nakliyat")}" class="text-primary font-semibold hover:underline">${district.name} Evden Eve Nakliyat</a></li>
+            ${blogLinkHtml}
+          </ul>
+        </div>
+      `;
+    }
   }
 
   const targetedFaqs = getDistrictFaqs(district.slug, district.name, service.slug, service.faqs);
@@ -875,7 +900,7 @@ export default function ServicePageClient() {
 
   return (
     <>
-      {/* Breadcrumb strip — Silo PageRank Aktarımı: Tali sayfadan doğrudan ana ilçe otorite sayfasına akış */}
+      {/* Breadcrumb strip — Hizmete göre senkronize Silo PageRank Aktarımı */}
       <nav aria-label="Konum" className="bg-gray-100 dark:bg-navy border-b border-gray-300 dark:border-white/10 px-4 sm:px-6 py-3">
         <div className="max-w-7xl mx-auto flex items-center gap-1.5 text-sm text-gray-600 dark:text-slate-400">
           <Link href="/" className="hover:text-primary underline underline-offset-2 transition-colors">{t('nav.home', 'Ana Sayfa')}</Link>
@@ -886,6 +911,18 @@ export default function ServicePageClient() {
             <span className="text-gray-900 dark:text-white font-semibold" aria-current="page">
               {merkezSpecialist ? merkezSpecialist.h1Main : serviceName}
             </span>
+          ) : isEvdenEveService ? (
+            <>
+              <Link 
+                href="/bursa-evden-eve-nakliyat" 
+                className="hover:text-primary underline underline-offset-2 font-medium transition-colors"
+                title="Bursa Evden Eve Nakliyat Ana Sayfası"
+              >
+                Bursa Evden Eve Nakliyat
+              </Link>
+              <ChevronRight className="h-4 w-4" aria-hidden="true" />
+              <span className="text-gray-900 dark:text-white font-semibold" aria-current="page">{district.name} Evden Eve Nakliyat</span>
+            </>
           ) : (
             <>
               <Link 
@@ -937,6 +974,8 @@ export default function ServicePageClient() {
           <p className="text-xl text-slate-200 leading-relaxed max-w-2xl mb-8">
             {merkezSpecialist
               ? merkezSpecialist.heroLead
+              : isEvdenEveService
+              ? `${district.name} asansörlü evden eve nakliyat: kapalı çelik kasa kamyon, usta marangoz, çift kat patpat ambalaj ve 15. kata kadar dış cephe asansörüyle anahtar teslim ev taşıma.`
               : service.slug === 'kiralik-asansor' 
               ? `${district.name} için mobil dış cephe asansörü kiralama. Kurulum uygunluğu; adres, bina cephesi, kat ve taşınacak yüke göre değerlendirilir.`
               : serviceShortDesc}
@@ -950,7 +989,11 @@ export default function ServicePageClient() {
               <Phone className="w-6 h-6" /> {t('common.call_now', 'Hemen Ara')}
             </a>
             <a 
-              href={`https://wa.me/905056080700?text=${encodeURIComponent(`Merhaba, ${district.name} bölgesinde kiralık asansör / nakliyat hizmeti hakkında fiyat ve uygunluk bilgisi almak istiyorum.`)}`} 
+              href={`https://wa.me/905056080700?text=${encodeURIComponent(
+                isEvdenEveService
+                  ? `Merhaba, ${district.name} evden eve nakliyat hizmeti için oda sayısı ve kat bilgimle net fiyat teklifi almak istiyorum.`
+                  : `Merhaba, ${district.name} bölgesinde kiralık asansör / nakliyat hizmeti hakkında fiyat ve uygunluk bilgisi almak istiyorum.`
+              )}`} 
               onClick={() => trackWhatsAppClick(`${district.name} Hero`)}
               target="_blank" 
               rel="noopener noreferrer" 
@@ -1182,10 +1225,10 @@ export default function ServicePageClient() {
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                   <Link
-                    href="/bursa-merkez-kiralik-asansor-fiyatlari"
+                    href={isNakliyat ? "/bursa-evden-eve-nakliyat" : "/bursa-merkez-kiralik-asansor-fiyatlari"}
                     className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold px-5 py-3.5 rounded-xl transition-all border border-white/10 text-sm"
                   >
-                    <span>2027 Kiralık Asansör Fiyatları</span>
+                    <span>{isNakliyat ? "Bursa Evden Eve Nakliyat Paketleri" : "2027 Kiralık Asansör Fiyatları"}</span>
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                 </div>
@@ -1196,10 +1239,14 @@ export default function ServicePageClient() {
             <section className="mb-14 p-6 md:p-8 bg-[#f8fafc] dark:bg-[#0f172a] border-2 border-dashed border-[#cbd5e1] dark:border-[#334155] rounded-2xl shadow-sm">
               <h2 className="text-xl md:text-2xl font-display font-bold text-[#0f172a] dark:text-white mb-3 flex items-center gap-2">
                 <MapPin className="h-6 w-6 text-primary" />
-                {district.name} Asansör Kiralama ve Nakliyat Mahallelerimiz
+                {isEvdenEveService
+                  ? `${district.name} Evden Eve Nakliyat Hizmet Mahallelerimiz`
+                  : `${district.name} Asansör Kiralama ve Nakliyat Mahallelerimiz`}
               </h2>
               <p className="text-[#334155] dark:text-slate-300 leading-relaxed mb-5">
-                {hasDistrictSearchContent
+                {isEvdenEveService
+                  ? `${district.name} genelindeki tüm mahallelerde marangozlu, çift kat ambalajlı ve dış cephe asansörlü evden eve nakliyat hizmeti sunuyoruz. Oda sayısı, iki adres arası mesafe ve kat durumuna göre sabit fiyat teklifi hazırlanır.`
+                  : hasDistrictSearchContent
                   ? `${district.name} için hizmet talebi bu mahallelerden alınabilir. Asansörün adrese kurulup kurulamayacağı; cepheye erişim, aracın durabileceği alan, kat ve yük bilgisine göre teyit edilir.`
                   : `${district.name} ve çevresindeki adresler için kiralama talebi oluşturabilirsiniz. Kurulum uygunluğu adres ve bina koşulları incelendikten sonra netleştirilir.`}
               </p>
@@ -1327,7 +1374,11 @@ export default function ServicePageClient() {
             <div className="bg-gradient-to-br from-navy to-secondary rounded-3xl p-8 sm:p-12 text-center relative overflow-hidden shadow-2xl mb-12">
               <div className="relative z-10">
                 <h2 className="text-3xl font-display font-bold text-white mb-4">{t('cta.title', 'Hemen Fiyat Alın')}</h2>
-                <p className="text-slate-200 mb-8 max-w-xl mx-auto">{district.name} {t('cta.district_desc', 'bölgesindeki asansör talepleriniz için 5 dakika içinde net fiyat ve araç durum bilgisi alın.')}</p>
+                <p className="text-slate-200 mb-8 max-w-xl mx-auto">
+                  {isEvdenEveService
+                    ? `${district.name} evden eve nakliyat ve asansörlü ev taşıma talepleriniz için oda ve kat bilginizi iletin, 5 dakika içinde sürprizsiz net fiyat alın.`
+                    : `${district.name} ${t('cta.district_desc', 'bölgesindeki asansör talepleriniz için 5 dakika içinde net fiyat ve araç durum bilgisi alın.')}`}
+                </p>
                 <CTASection className="justify-center max-w-2xl mx-auto" locationName={`${district.name} Bottom`} />
               </div>
             </div>

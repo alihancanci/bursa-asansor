@@ -411,8 +411,8 @@ export const BLOG_POSTS: BlogPost[] = [
         <li><strong>Komşuların Hakkı:</strong> 15 katlı bir binada taşınma işlemi 5-6 saat sürdüğünde, asansörü meşgul eden taşıma firması yüzünden diğer komşular merdiven kullanmak zorunda kalır.</li>
       </ol>
 
-      <h2>Apartman Asansöründe Yük Taşıma Cezası Var mı? Yasal Boyut</h2>
-      <p>Pek çok kiracı ve ev sahibinin en çok merak ettiği konulardan biri: <em>"Bina asansöründe eşya taşımanın cezası var mı?"</em> <strong>Evet, vardır.</strong> 634 Sayılı Kat Mülkiyeti Kanunu uyarınca ana gayrimenkulün yönetim planı, tüm kat maliklerini ve kiracıları bağlayan bir sözleşme hükmündedir.</p>
+      <h2>Apartman Asansöründe Yük Taşıma Kısıtlaması ve Hasar Sorumluluğu</h2>
+      <p>Pek çok kiracı ve ev sahibinin en çok merak ettiği konulardan biri: <em>"Bina asansöründe eşya taşımanın yasal yaptırımı nedir?"</em> 634 Sayılı Kat Mülkiyeti Kanunu&apos;nda doğrudan eşya taşımayı yasaklayan tekil bir para cezası maddesi bulunmasa da, ana gayrimenkulün yönetim planı tüm kat maliklerini ve kiracıları bağlayan bir sözleşme hükmündedir. Özellikle yüksek katlı sitelerin yoğun olduğu bölgelerde <a href="/nilufer-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Nilüfer evden eve nakliyat</a> planlaması yapılırken site yönetim kuralları mutlaka önceden kontrol edilmelidir.</p>
       
       <p>Yönetim planında yolcu asansöründe eşya ve mobilya taşınması yasaklanmışsa:</p>
       <ul class="list-disc pl-5 mt-3 space-y-2">
@@ -1157,6 +1157,8 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Nilüfer Yüksek Katlı Sitelerde Asansörlü Taşıma Rehberi",
     excerpt: "Nilüfer'de 15. kata kadar mobil asansör kiralama. Özlüce, Balat ve Görükle sitelerinde bina içi hasarsız, cezasız, 2 saatte jet hızında taşınma çözümü.",
     date: "14 Eylül 2026",
+    updatedAt: "2026-12-28",
+    updatedDisplay: "Aralık 2026 (2027 Güncellemesi)",
     readTime: "7 dk okuma",
     category: "Lokal Rehber",
     author: "Bursa Kiralık Asansör CNC Saha Ekibi",
@@ -1191,7 +1193,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>Bursa'nın en yoğun göç alan ve modern konut projelerine ev sahipliği yapan ilçesinde, geleneksel taşımacılık yöntemleri hem site yönetimleriyle gerginlik yaratır hem de mobilyalarınızın ömrünü kısaltır. <a href="/nilufer-kiralik-asansor" class="text-primary font-semibold hover:underline">Nilüfer kiralık mobil asansör</a> çözümlerimiz, binanın dış cephesine kurulan teleskopik ray mekanizmasıyla ortak kullanım alanlarına hiç girmeden doğrudan evinizin salonuna veya balkonuna güvenli hat açar.</p>
 
       <h2>Nilüfer Saha Analizi: Site Yönetimleri, Balkon Açıları ve Rüzgar Riski</h2>
-      <p>Nilüfer ilçesi kentsel dokusu itibarıyla geniş bulvarlara sahip olsa da site içi operasyonlarda belirli kritik kurallar barındırır. Taşınma planınızı oluştururken <a href="/nilufer-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Nilüfer evden eve nakliyat</a> sayfamızı da inceleyebilirsiniz.</p>
+      <p>Nilüfer ilçesi kentsel dokusu itibarıyla geniş bulvarlara sahip olsa da site içi operasyonlarda belirli kritik kurallar barındırır. Yalnızca makine kiralamak yerine kapalı kasa kamyon, marangoz ve çift kat ambalaj dahil anahtar teslim taşınmak istiyorsanız doğrudan <a href="/nilufer-evden-eve-nakliyat" class="text-primary font-bold underline">Nilüfer Evden Eve Nakliyat</a> hizmet sayfamızdan komple ev taşıma teklifi alabilirsiniz.</p>
       
       <ul class="list-disc pl-5 mt-4 space-y-3 mb-6">
         <li><strong>Site Yönetim Kuralları:</strong> Balat, 23 Nisan, Ertuğrul ve Altınşehir mahallelerindeki pek çok site yönetimi ortak alan asansörlerinin eşya taşımak amacıyla kullanılmasını kısıtlamaktadır; aşırı yük kaynaklı teknik arızalarda onarım masrafı sorumluya yansıtılabilir.</li>
@@ -1221,9 +1223,9 @@ export const BLOG_POSTS: BlogPost[] = [
               <td class="p-4 border border-slate-200 dark:border-slate-700 font-bold text-emerald-600">Çok Düşük Risk (Doğrudan sepete sabitleme)</td>
             </tr>
             <tr class="bg-slate-50 dark:bg-slate-800/50">
-              <td class="font-bold p-4 border border-slate-200 dark:border-slate-700">Apartman ve Site Yönetim Cezası</td>
-              <td class="p-4 border border-slate-200 dark:border-slate-700">Duvar boyası ve yolcu asansörü risk cezaları</td>
-              <td class="p-4 border border-slate-200 dark:border-slate-700">Sıfır Risk (Ortak alanlara dokunulmaz)</td>
+              <td class="font-bold p-4 border border-slate-200 dark:border-slate-700">Apartman ve Site Ortak Alan Koruması</td>
+              <td class="p-4 border border-slate-200 dark:border-slate-700">Duvar boyası ve yolcu asansörü hasar tazmini riski</td>
+              <td class="p-4 border border-slate-200 dark:border-slate-700">Ortak koridor ve iç asansör kullanılmaz (site saatlerine uyumlu)</td>
             </tr>
             <tr>
               <td class="font-bold p-4 border border-slate-200 dark:border-slate-700">Toplam Maliyet & İşçilik Eforu</td>
@@ -1447,6 +1449,8 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Mudanya & Güzelyalı Rüzgarlı Sahil Taşımacılığı Rehberi",
     excerpt: "Mudanya ve Güzelyalı'da sert deniz poyrazına dayanıklı dış cephe nakliye asansörü. Bademli villalarında ve sahil binalarında merdiven çiziklerini önleyen taşıma.",
     date: "14 Eylül 2026",
+    updatedAt: "2026-12-28",
+    updatedDisplay: "Aralık 2026 (2027 Güncellemesi)",
     readTime: "7 dk okuma",
     category: "Lokal Rehber",
     author: "Bursa Kiralık Asansör CNC Saha Ekibi",
@@ -1476,7 +1480,11 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     content: `
       <h2>Mudanya Sahilinde Sert Poyraza Karşı Bilinçli Taşınma</h2>
-      <p>Güzelyalı sırtlarında veya Mudanya sahil şeridinde sert poyraz eserken yüksek kat balkonundan eşya indirmek, rüzgar hızı ve ray dengesi hesaba katılmazsa risklidir. Rüzgar kontrolü ve çift raylı hidrolik sistem kullandığımız <a href="/mudanya-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Mudanya asansörlü nakliyat</a> operasyonlarımızda sahil koşullarına tam uyumlu kurulum yapıyoruz.</p>
+      <p>Güzelyalı sırtlarında veya Mudanya sahil şeridinde sert poyraz eserken yüksek kat balkonundan eşya indirmek, rüzgar hızı ve ray dengesi hesaba katılmazsa risklidir. Rüzgar kontrolü ve çift raylı hidrolik sistem kullandığımız <a href="/mudanya-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Mudanya evden eve nakliyat</a> operasyonlarımızda sahil koşullarına tam uyumlu kurulum yapıyoruz.</p>
+
+      <div class="my-6 p-5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-primary/30 text-sm sm:text-base">
+        <strong>Anahtar Teslim Ev Taşıma mı Arıyorsunuz?</strong> Bu rehber Mudanya sahil hattındaki teknik kurulum koşullarını anlatır. Kapalı çelik kasa kamyon, marangozlu mobilya söküm-kurulumu, çift kat patpat ambalaj ve dış cephe asansörü dahil komple taşınma teklifi için doğrudan <a href="/mudanya-evden-eve-nakliyat" class="text-primary font-bold underline">Mudanya Evden Eve Nakliyat</a> veya il geneli <a href="/bursa-evden-eve-nakliyat" class="text-primary font-bold underline">Bursa Evden Eve Nakliyat</a> sayfamızı ziyaret edebilirsiniz.
+      </div>
 
       <p>Mudanya; kot farkı yüksek sahil siteleri, deniz basamakları ve Bademli/Çağrışan hattındaki lüks villa projeleriyle Bursa’nın en seçkin mimarisine sahiptir. <a href="/mudanya-kiralik-asansor" class="text-primary font-semibold hover:underline">Mudanya kiralık mobil asansör</a> filomuz, rüzgar güvenlik kilitleri ve uzun menzilli bomlarıyla eşyalarınızı doğrudan teras veya salonunuza taşır.</p>
 
