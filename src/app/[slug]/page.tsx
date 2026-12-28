@@ -200,9 +200,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
     description = gemlikServiceDescriptions[service.slug] ?? description;
   } else if (priorityDistricts.includes(district.slug) || district.slug === "bursa-merkez") {
+    const nakliyatDistrictDescriptions: Record<string, string> = {
+      nilufer: "Nilüfer evden eve nakliyat ve asansörlü ev taşıma. Özlüce, Balat, Ataevler, Görükle'de 15. kata marangozlu nakliye teklifi: 0505 608 07 00.",
+      osmangazi: "Osmangazi evden eve nakliyat ve asansörlü ev taşıma. Hamitler, Yunuseli, Emek ve Çekirge'de 15. kata marangozlu nakliye: 0505 608 07 00.",
+      yildirim: "Bursa Yıldırım evden eve nakliyat ve asansörlü ev taşıma. Millet, Erikli, Mesken ve Teleferik'te marangozlu nakliye fiyatı: 0505 608 07 00.",
+      gursu: "Gürsu evden eve nakliyat ve asansörlü ev taşıma. Kurtuluş, Yenidoğan, Zafer ve TOKİ'de 15. kata marangozlu nakliye teklifi: 0505 608 07 00.",
+    };
     const districtServiceDescriptions: Record<string, string> = {
-      "evden-eve-nakliyat": `${district.name} evden eve nakliyat ve asansörlü ev taşıma. ${topHoods} genelinde 15. kata kadar dış cephe asansörlü nakliye teklifi: 0505 608 07 00.`,
-      "evden-eve-asansorlu-nakliyat": `${district.name} asansörlü evden eve nakliyat. ${topHoods} mahallelerinde dış cephe asansörüyle güvenli ev taşıma fiyatı: 0505 608 07 00.`,
+      "evden-eve-nakliyat":
+        nakliyatDistrictDescriptions[district.slug] ??
+        `${district.name} evden eve nakliyat ve asansörlü ev taşıma. 15. kata dış cephe asansörlü, marangozlu nakliye teklifi: 0505 608 07 00.`,
+      "evden-eve-asansorlu-nakliyat": `${district.name} asansörlü evden eve nakliyat. ${topHoods} mahallelerinde dış cephe asansörlü ev taşıma: 0505 608 07 00.`,
       "saatlik-asansor-kiralama": `${district.name} saatlik asansör kiralama ve operatörlü dış cephe asansörü. ${topHoods} genelinde 7/24 kurulum ve fiyat: 0505 608 07 00.`,
       "kiralik-asansor-fiyatlari": `${district.name} kiralık asansör fiyatları (2027). Saatlik ve günlük mobil asansör kiralama ücretleri için ücretsiz keşif: 0505 608 07 00.`,
     };

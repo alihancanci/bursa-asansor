@@ -175,16 +175,20 @@ export function getDistrictFaqs(
     if (serviceSlug === "evden-eve-nakliyat") {
       return [
         {
-          q: "Yıldırım evden eve nakliyat fiyatı nasıl belirlenir?",
-          a: "Bursa Kiralık Asansör CNC'de eşya miktarı, iki adres arasındaki mesafe (Millet, Erikli, Mesken, Teleferik, Ertuğrulgazi vb.), katlar ve dış cephe asansörü erişimi değerlendirilerek ücretsiz keşif sonrası sabit fiyat sunulur.",
+          q: "Yıldırım evden eve nakliyat fiyatları 2027 yılında nasıl belirlenir?",
+          a: "Bursa Kiralık Asansör CNC olarak dairenin oda sayısı (1+1, 2+1, 3+1, 4+1), eski ve yeni adresin kat yüksekliği, iki adres arasındaki mesafe (Millet, Erikli, Mesken, Teleferik, Ertuğrulgazi vb.), marangoz/ambalaj kapsamı ve dış cephe asansörü veya dar sokak kamyonet aktarması ihtiyacına göre ücretsiz keşif sonrası sabit fiyat sunuyoruz.",
         },
         {
-          q: "Yıldırım'ın eğimli ve yokuşlu sokaklarında asansörlü taşıma güvenli mi?",
-          a: "Evet. Teleferik, Yeşilyayla ve Mesken gibi dik yokuşlu mahallelerde 4 bağımsız hidrolik terazi ayağı ile aracı tam dengeye alarak 15. kata kadar güvenli dış cephe taşıması yapıyoruz.",
+          q: "Yıldırım'ın eğimli ve dar sokaklarında (Teleferik, Mollaarap, Emirsultan) ev taşıma nasıl yapılır?",
+          a: "Dik yokuşlu sokaklarda 4 bağımsız hidrolik terazi ayağı ile mobil asansörümüzü tam dengeye alarak 15. kata kadar dış cepheden taşıma yapıyoruz. Büyük nakliye kamyonunun giremediği çok dar ara sokaklarda ise eşyalarınızı küçük boy kapalı kasa kamyonetimizle güvenle aktarıyoruz.",
         },
         {
-          q: "Evden eve nakliyat ile sadece asansör kiralama aynı hizmet mi?",
-          a: "Hayır. Asansör kiralama dış cephe ekipmanını ve operatörü kapsar. Komple evden eve nakliyat için kapalı kasa kamyon, ambalajlama, marangoz ve taşıma personeli ayrıca planlanır. İletişim: 0505 608 07 00.",
+          q: "Yıldırım evden eve nakliyat paketine mobilya söküm-kurulumu ve ambalajlama dahil mi?",
+          a: "Evet. Anahtar teslim Yıldırım nakliye paketimizde gardırop, yatak odası ve yemek masalarının marangozumuzca sökülüp yeni evde kurulması, beyaz eşya ve koltukların çift kat balonlu patpat naylonla ambalajlanması fiyata dahildir.",
+        },
+        {
+          q: "Evden eve nakliyat ile sadece kiralık asansör aynı hizmet mi?",
+          a: "Hayır. Yalnızca operatörlü asansör kiralama sadece dış cephe makinesini ve operatörü kapsar. Komple Yıldırım evden eve nakliyat hizmetimizde ise kapalı çelik kasa kamyon, çift kat ambalajlama, usta marangoz, taşıma ekibi ve mobil asansör tek paket olarak sunulur. Bilgi: 0505 608 07 00.",
         },
       ];
     }

@@ -428,14 +428,14 @@ export default function ServicePageClient() {
       </div>
       <p>Kısa süreli işler için <a href="/yildirim-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Yıldırım saatlik asansör kiralama</a>, fiyat bilgileri için <a href="/yildirim-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör fiyatları</a> ve komple taşınma için <a href="/yildirim-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Yıldırım evden eve nakliyat</a> sayfamızı inceleyebilirsiniz.</p>`;
   } else if (district.slug === "yildirim" && service.slug === "evden-eve-nakliyat") {
-    htmlContent = `<p><strong>Yıldırım evden eve nakliyat</strong> ve <strong>Yıldırım asansörlü ev taşıma</strong> operasyonlarımızda; Millet Mahallesi, Erikli, Ertuğrulgazi, Mesken, Teleferik, Esenevler, Bağlaraltı, Yavuzselim, Şükraniye, Yeşilyayla ve Duaçınarı genelinde özmal dış cephe asansörü, marangozlu montaj ekibi ve kapalı çelik kasa kamyonlarla özenli ambalajlı taşıma sunuyoruz.</p>
-      <h2>Yıldırım'da Asansörlü Evden Eve Nakliyat Süreci</h2>
+    htmlContent = `<p><strong>Bursa Yıldırım evden eve nakliyat</strong>, <strong>Yıldırım ev taşıma</strong> ve <strong>Yıldırım nakliye</strong> operasyonlarımızda; Millet Mahallesi, Erikli, Ertuğrulgazi, Mesken, Teleferik, Esenevler, Bağlaraltı, Yavuzselim, Şükraniye, Yeşilyayla ve Duaçınarı genelinde özmal dış cephe asansörü, marangozlu montaj ekibi ve kapalı çelik kasa kamyonlarla çift kat ambalajlı komple taşımacılık sunuyoruz.</p>
+      <h2>Yıldırım Evden Eve Nakliyat Süreci Nasıl İşler?</h2>
       <ul>
         <li><strong>Ücretsiz Cephe ve Eğim Keşfi:</strong> Yıldırım'ın eğimli veya dar sokaklı mahallelerinde aracın duracağı nokta ve balkon yanaşma açısı taşınma öncesi ücretsiz olarak teyit edilir; 4 noktalı hidrolik denge ayaklarımızla tam terazi kurulur.</li>
         <li><strong>Tam Ambalajlama ve Marangozluk:</strong> Tüm beyaz eşya ve mobilyalar darbe emici patpat naylonlarla sarılır; gardırop ve üniteler marangozumuz tarafından sökülüp yeni evinizde kurulur.</li>
-        <li><strong>Hızlı ve Sabit Fiyatlı Taşınma:</strong> Dış cephe asansörü sayesinde 3+1 bir dairenin yükleme ve indirme süresi yarıya iner, eşya hasarı riski sıfırlanır.</li>
+        <li><strong>Hızlı ve Sabit Fiyatlı Taşınma:</strong> Dış cephe asansörü sayesinde 3+1 bir dairenin yükleme ve indirme süresi yarıya iner, dar merdiven kaynaklı çarpma ve çizilme riski en aza indirilir.</li>
       </ul>
-      <h2>Yıldırım Ev Taşıma ve Asansörlü Nakliyat Planlama Tablosu</h2>
+      <h2>Yıldırım Ev Taşıma ve Nakliye Planlama Tablosu</h2>
       <div class="my-6 overflow-x-auto rounded-xl border border-slate-200 dark:border-white/10 bg-white dark:bg-navy-light">
         <table class="w-full text-left text-xs sm:text-sm my-0">
           <thead class="bg-slate-100 dark:bg-navy text-slate-800 dark:text-slate-200 font-bold">
@@ -468,9 +468,11 @@ export default function ServicePageClient() {
           </tbody>
         </table>
       </div>
-      <p>Sadece asansör kiralamak istiyorsanız <a href="/yildirim-kiralik-asansor" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör</a> ve <a href="/yildirim-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör fiyatları</a> sayfalarımıza, Bursa geneli için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa evden eve nakliyat</a> sayfamıza bakabilirsiniz.</p>
+      <p>Yalnızca operatörlü dış cephe asansörü kiralamak istiyorsanız <a href="/yildirim-kiralik-asansor" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör</a> ve <a href="/yildirim-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör fiyatları</a> sayfalarımıza, şehir geneli paketlerimiz için <a href="/bursa-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa asansörlü evden eve nakliyat</a> ana merkez sayfamıza bakabilirsiniz.</p>
       <h2>Yıldırım'ın Dar ve Yokuşlu Mahallelerinde Aktarma &amp; Kamyonet Çözümü</h2>
-      <p><strong>Emirsultan, Mollaarap, Yiğitler, Cumalıkızık, Zümrütevler ve Arabayatağı</strong> gibi Uludağ eteklerindeki dar veya eğimli sokaklarda büyük nakliye kamyonunun bina önüne girmesi her zaman mümkün olmayabilir. Bu adreslerde eşyalarınızı küçük boy kapalı kasa kamyonetimizle güvenle aktarıyor; uygun cephelerde ise 4 noktalı hidrolik denge ayaklarına sahip mobil dış cephe asansörümüzü kurarak hasarsız taşıma sağlıyoruz.</p>
+      <p><strong>Emirsultan, Mollaarap, Yiğitler, Cumalıkızık, Zümrütevler ve Arabayatağı</strong> gibi Uludağ eteklerindeki dar veya eğimli sokaklarda büyük nakliye kamyonunun bina önüne girmesi her zaman mümkün olmayabilir. Bu adreslerde eşyalarınızı küçük boy kapalı kasa kamyonetimizle güvenle aktarıyor; uygun cephelerde ise 4 noktalı hidrolik denge ayaklarına sahip mobil dış cephe asansörümüzü kurarak özenli taşıma sağlıyoruz.</p>
+      <h2>Yıldırım Evden Eve Nakliyat Fiyatları Nasıl Belirlenir? (2027)</h2>
+      <p><strong>Yıldırım evden eve nakliyat fiyatları</strong>; dairenin oda sayısına (1+1, 2+1, 3+1, 4+1), alınacak ve bırakılacak mahalleler arasındaki mesafeye, kat yüksekliğine ve sokağın araç erişim planına göre hesaplanır. Millet Mahallesi ve Erikli'deki yüksek katlı sitelerde 15. kat teleskopik dış cephe kurulumu yapılırken; Teleferik, Mollaarap ve Yeşilyayla gibi dik yokuşlu veya dar sokaklarda kamyonet aktarması gerekip gerekmediği önceden değerlendirilir. Net ve değişmeyen teklif için iki adresin konumunu, kat bilgisini, eşya kapsamını ve sokak/cephe fotoğrafını WhatsApp hattımızdan paylaşmanız yeterlidir.</p>
       <h2>Yıldırım Şehirler Arası, Parça Eşya ve Çeyiz Nakliyesi</h2>
       <p>Yıldırım çıkışlı İstanbul, Ankara, İzmir ve Türkiye geneli 81 il taşınmalarınız için <a href="/bursa-sehirler-arasi-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Bursa şehirler arası evden eve nakliyat</a>, birkaç parça mobilya veya beyaz eşya için <a href="/bursa-merkez-parca-esya-tasima" class="text-primary font-semibold hover:underline">Bursa parça eşya taşıma</a> ve düğün öncesi yeni ev kurulumları için <a href="/bursa-merkez-ceyiz-tasima" class="text-primary font-semibold hover:underline">Bursa çeyiz taşıma</a> sayfalarımızı inceleyebilirsiniz.</p>`;
   } else if (district.slug === "yildirim" && (service.slug === "saatlik-asansor-kiralama" || service.slug === "kiralik-asansor-fiyatlari")) {
@@ -757,9 +759,7 @@ export default function ServicePageClient() {
     }
   }
 
-  if (district.slug === "yildirim" && service.slug === "evden-eve-nakliyat") {
-    htmlContent += `<h2>Yıldırım'da ev taşıma ve asansör planı</h2><p>${district.localNote ?? ""} Yıldırım'da asansör gerekip gerekmediği bina cephesi ve aracın güvenle durabileceği alan incelendikten sonra netleştirilir. Yalnızca asansör kiralama arıyorsanız <a href="/yildirim-kiralik-asansor-fiyatlari" class="text-primary font-semibold hover:underline">Yıldırım kiralık asansör fiyatları ve teklif bilgilerine</a> bakabilirsiniz. Ev taşıma teklifi için alınacak ve bırakılacak adresleri, katları, eşya kapsamını ve tarihi paylaşın.</p>`;
-  } else if (district.slug === "osmangazi" && service.slug === "kiralik-asansor-fiyatlari") {
+  if (district.slug === "osmangazi" && service.slug === "kiralik-asansor-fiyatlari") {
     htmlContent += `<p>Osmangazi'de saatlik veya günlük kullanım için <a href="/osmangazi-saatlik-asansor-kiralama" class="text-primary font-semibold hover:underline">Osmangazi saatlik asansör kiralama</a> seçeneklerine de bakabilirsiniz. Kurulum uygunluğu adres, cephe ve aracın durabileceği alana göre teyit edilir.</p>`;
   }
 

@@ -1354,6 +1354,8 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Yıldırım Dik Yokuş ve Eğimli Sokaklarda Taşıma Rehberi",
     excerpt: "Yıldırım'ın eğimli sokaklarında terazi sabitlemeli mobil dış cephe asansörü. Teleferik, Millet ve Yeşilyayla'da düşme ve kayma riski olmadan hızlı taşının.",
     date: "14 Eylül 2026",
+    updatedAt: "2026-12-28",
+    updatedDisplay: "Aralık 2026 (2027 Güncellemesi)",
     readTime: "7 dk okuma",
     category: "Lokal Rehber",
     author: "Bursa Kiralık Asansör CNC Saha Ekibi",
@@ -1385,6 +1387,10 @@ export const BLOG_POSTS: BlogPost[] = [
       <h2>Uludağ Eteklerinde Taşınırken Yerçekimini Hafife Almayın</h2>
       <p>Uludağ eteklerindeki Yıldırım yokuşlarında, eğimli bir sokakta dik merdivenlerden ağır bir buzdolabını indirmeye çalışmak hem eşya hasarı hem de iş kazası riski taşır. Yıldırım’da taşınmak düz ovada taşınmaya benzemez; 4 noktalı hidrolik denge ayaklarıyla kurulan <a href="/yildirim-evden-eve-nakliyat" class="text-primary font-semibold hover:underline">Yıldırım evden eve nakliyat</a> sistemimizle eğimli sokaklarda güvenli taşıma sunuyoruz.</p>
 
+      <div class="my-6 p-5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-primary/30 text-sm sm:text-base">
+        <strong>Komple Anahtar Teslim Ev Taşıma mı Arıyorsunuz?</strong> Bu rehber Yıldırım yokuşlarında dış cephe kiralık asansör kurulum tekniğini anlatır. Kapalı çelik kasa kamyon (veya dar sokak kamyonet aktarması), marangozlu söküm-montaj, çift kat patpat ambalaj ve mobil asansör dahil tam paket nakliye için doğrudan <a href="/yildirim-evden-eve-nakliyat" class="text-primary font-bold underline">Yıldırım Evden Eve Nakliyat</a> sayfamızı inceleyebilirsiniz.
+      </div>
+
       <p>Yıldırım ilçesi; Teleferik ve Yeşilyayla gibi eğimi yüksek eski mahalleleri ile Millet Mahallesi gibi modern ve geniş bulvarlı yeni yerleşimleri aynı potada eritir. <a href="/yildirim-kiralik-asansor" class="text-primary font-semibold hover:underline">Yıldırım kiralık mobil asansör</a> hizmetimiz, her iki bölgenin coğrafi yapısına uygun ekipman parkuruyla eşyalarınızı sıfır sarsıntıyla hedefine ulaştırır.</p>
 
       <h2>Yıldırım Coğrafyası: Zemin Eğimi, Merdiven Yapısı ve Millet Mahallesi</h2>
@@ -1410,7 +1416,7 @@ export const BLOG_POSTS: BlogPost[] = [
             <tr class="bg-slate-50 dark:bg-slate-800/50">
               <td class="font-bold p-4 border border-slate-200 dark:border-slate-700">İş Kazası & Kayma Tehlikesi</td>
               <td class="p-4 border border-slate-200 dark:border-slate-700">Eğimli zeminde düşme ve bel incinmesi</td>
-              <td class="p-4 border border-slate-200 dark:border-slate-700 font-bold text-emerald-600">Mekanik kilitli çelik rayla sıfır insan riski</td>
+              <td class="p-4 border border-slate-200 dark:border-slate-700 font-bold text-emerald-600">Hidrolik terazili çelik rayla merdivende sırtta taşıma yükü ortadan kalkar</td>
             </tr>
             <tr>
               <td class="font-bold p-4 border border-slate-200 dark:border-slate-700">Eşya Çarpma Oranı</td>
