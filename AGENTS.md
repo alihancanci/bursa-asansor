@@ -24,45 +24,18 @@ This version has breaking changes — APIs, conventions, and file structure may 
 - Microsoft Clarity: `wa8h3s7r2r`
 - All tracking fires via `src/lib/analytics.ts` — never duplicate or remove existing events
 
-## Skill Activation Rules
+## Skill Activation & Token Efficiency Rules
 
-The agent MUST activate the following skills automatically based on task type:
+To prevent wasting 20,000+ tokens per turn, **DO NOT** pre-load 5–8 external `SKILL.md` files on routine edits. Core rules are already embedded below; only read an external `SKILL.md` on-demand when genuinely needed for a specialized audit or unfamiliar framework workflow:
 
-### When Writing or Modifying ANY Code
-1. **Read `node_modules/next/dist/docs/`** before touching any Next.js API — breaking changes are real
-2. Activate `nextjs-best-practices` skill for App Router patterns
-3. Activate `code-reviewer` skill before finalizing — check for performance, security, and accessibility issues
-4. Activate `vibe-code-auditor` if generating large amounts of new code (>100 lines)
-
-### When Working on SEO (Pages, Metadata, Schema, Sitemap)
-1. Activate `seo-audit` skill — every SEO change must pass the crawlability and indexation checklist
-2. Activate `schema-markup` skill — validate schema.org types before deploying
-3. Activate `programmatic-seo` skill for district/service page generation
-4. Ensure every page has: unique `<title>`, unique `<meta description>`, self-referencing canonical, and at least one `LocalBusiness` or service schema
-5. **Never exceed:** title 60 chars, meta description 160 chars, keyword density 1-2%
-
-### When Creating Blog Posts or Landing Pages
-1. Activate `content-creator` skill for structure and tone
-2. Activate `avoid-ai-writing` skill — content must NOT sound AI-generated
-3. Every blog post MUST include: Article schema, visible HTML Q&A headings (`<h2>` + concise direct answers, NO `FAQPage` or `HowTo` JSON-LD per current Google rich-result policy), and minimum 3 internal links to district pages
-4. Target keyword must appear in: H1, first paragraph, one H2, meta title, meta description, and URL slug
-
-### When Making UI/UX Changes
-1. Activate `frontend-design` skill
-2. Activate `mobile-design` skill — this site's primary traffic is mobile
-3. All changes must preserve: dark mode compatibility, `sr-only` AI Fact Sheet div, existing analytics event listeners in `CTASection.tsx`
-4. WhatsApp and Phone CTAs must always remain visible above the fold on mobile
-
-### When Debugging or Fixing Errors
-1. Activate `systematic-debugging` skill FIRST — do not guess, investigate
-2. Activate `debugger` skill for runtime errors
-3. Run `npm run build` to verify before pushing to `main`
-
-### When Planning Multi-Step Work
-1. Activate `writing-plans` skill to create a plan document
-2. Activate `concise-planning` skill for task checklists
-3. Use `task.md` artifact to track progress
-4. Always request user approval before executing plans with 3+ file changes
+- **Next.js / Code Changes:** Check `node_modules/next/dist/docs/` only when touching unfamiliar or breaking Next.js APIs. Optionally load `nextjs-best-practices` or `code-reviewer` only for major architectural changes (>100 lines).
+- **SEO (Pages, Metadata, Schema, Sitemap):** Every page MUST have a unique `<title>` (≤60 chars), unique `<meta description>` (≤155 chars, never truncated mid-phone-number), self-referencing canonical, and valid `LocalBusiness` / `MovingCompany` or `Service` JSON-LD. Optionally load `seo-audit` or `schema-markup` only for full-site audits.
+- **Blog Posts & Landing Pages:** Write natural, field-authentic Turkish prose (no AI clichés; load `avoid-ai-writing` only when auditing long new copy). Every blog post MUST include `Article` JSON-LD, visible HTML Q&A headings (`<h2>` + direct answers, **NO** `FAQPage` or `HowTo` JSON-LD), target keyword in H1/intro/one H2/meta/slug, and ≥3 internal links to district pages.
+- **UI/UX & Mobile:** Primary traffic is mobile. Preserve dark mode compatibility, `sr-only` `data-nosnippet="true"` AI Fact Sheet div, above-the-fold Phone/WhatsApp CTAs, and `CTASection.tsx` analytics handlers.
+- **Debugging & Build:** Investigate root causes directly before guessing (`systematic-debugging` on complex bugs) and run `npm run build` before pushing structural changes to `main`.
+- **Multi-Step Planning & Subagents / Codex:**
+  - Request user approval before executing plans touching 5+ files.
+  - **Low-Token Codex / Subagent Protocol:** Never spawn 3 parallel agents for routine checks. When consulting `codex exec`, pass `--effort low --verbosity low`, provide targeted `git diff` or line ranges (`sed -n 'X,Yp'`), and explicitly forbid reading entire monolithic files unless required.
 
 ## Critical File Map (Never Break These)
 
@@ -110,7 +83,8 @@ Examples:
 
 ## Agent Behavior Expectations
 
-- **Always read the relevant skill SKILL.md** before attempting a complex task
+- **Read targeted line ranges** — use `StartLine`/`EndLine` or `grep` instead of reading 1,500-line files end-to-end
+- **Only load external `SKILL.md` files on-demand** when a task genuinely requires a specialized runbook
 - **Never assume** — check actual file contents before making edits
 - **Verify before commit** — run `npm run build` if structural changes were made
 - **Ask before big changes** — any plan touching 5+ files needs user approval first
